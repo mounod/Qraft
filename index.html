@@ -144,6 +144,8 @@ header #newRound{width:auto;margin:0;text-align:center}
 #nav,.nav-box .section,.nav-box .grid{width:100%;min-width:0}
 .nav-box .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr))}
 .nav-box .num{min-width:0;width:100%}
+.toolbar>label{display:inline-flex;align-items:center;gap:9px}
+.nav-box>.panel{height:var(--nav-height,var(--nav-available-height,calc(100dvh - 180px)));max-height:var(--nav-available-height,calc(100dvh - 180px));flex:none}
 @media(max-width:620px){.nav-box .grid{grid-template-columns:repeat(auto-fill,minmax(25px,1fr))}}
 </style>
 </head>
