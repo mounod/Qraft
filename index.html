@@ -150,6 +150,9 @@ header #newRound{width:auto;margin:0;text-align:center}
 .quick-item h3{font-size:16px}.quick-item .question{margin:10px 0}
 .quick-answer{background:var(--soft);border-radius:7px;padding:10px 12px;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}
 .quick-answer p{margin:4px 0}.quick-item .option{cursor:default;padding:5px 9px;margin:4px 0}
+.stats{position:sticky;top:var(--header-height,64px);z-index:6;background:var(--ground)}
+#questionCard,.quick-item{scroll-margin-top:calc(var(--header-height,64px) + var(--stats-height,42px) + 12px)}
+.nav-track{top:calc(var(--header-height,64px) + var(--stats-height,42px) + 10px)}
 .toolbar>label{display:inline-flex;align-items:center;gap:9px}
 .nav-box>.panel{height:var(--nav-height,var(--nav-available-height,calc(100dvh - 180px)));max-height:var(--nav-available-height,calc(100dvh - 180px));flex:none}
 @media(max-width:620px){.nav-box .grid{grid-template-columns:repeat(auto-fill,minmax(25px,1fr))}}
@@ -195,6 +198,13 @@ header #newRound{width:auto;margin:0;text-align:center}
  .site-footer{padding:7px 10px}
  .more-menu{right:auto;left:0}
 }
+@media(max-width:760px){
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px;padding:3px 2px;margin:0 0 4px}
+ .stats .stat,.stats .stat:nth-child(n+3){display:flex;align-items:baseline;gap:5px;padding:1px 4px;min-width:0}
+ .stats .stat strong{white-space:nowrap}
+ .nav-slot,.nav-slot.custom-height{top:calc(var(--header-height,48px) + var(--stats-height,46px))}
+ #questionCard,.quick-item{scroll-margin-top:calc(var(--header-height,48px) + var(--stats-height,46px) + var(--mobile-nav-height,52px) + 8px)}
+}
 </style>
 </head>
 <body>
@@ -205,7 +215,7 @@ header #newRound{width:auto;margin:0;text-align:center}
 <div class="toolbar"><label>练习卷  <select id="paper"></select></label>
 <button id="newRound">开始新一轮</button><div class="mode-switch" role="group" aria-label="练习模式"><button id="instant" aria-pressed="true">即时判题</button><button id="deferred" aria-pressed="false">统一结算</button><button id="quick" aria-pressed="false">速览模式</button></div>
 <button id="settle" hidden>结算本卷</button></div>
-<div class="actions"><button id="exitPractice">退出练习</button><button id="wrongBook">错题库</button><details class="more"><summary>更多 ▾</summary><div class="more-menu"><button id="history">练习历史</button><button id="backup">导出进度</button><button id="restore">恢复进度</button><button id="clearCache" class="danger">清空缓存</button></div></details></div>
+<div class="actions"><button id="exitPractice">退出练习</button><button id="wrongBook">错题库</button><details class="more"><summary>更多 ▾</summary><div class="more-menu"><button id="managePapers">管理题单</button><button id="history">练习历史</button><button id="backup">导出进度</button><button id="restore">恢复进度</button><button id="clearCache" class="danger">清空缓存</button></div></details></div>
 </div></header>
 <input id="bankFile" type="file" accept=".json,.zip,application/json,application/zip" multiple>
 <input id="backupFile" type="file" accept=".json,application/json">
@@ -219,7 +229,7 @@ header #newRound{width:auto;margin:0;text-align:center}
 <div id="resizeNav" class="resize-handle" role="separator" aria-label="调整题目导航宽度" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" tabindex="0" title="拖动调整导航宽度"></div>
 <article class="card" id="questionCard"></article>
 </div></div>
-<div class="card empty" id="empty"><h2>欢迎使用 Qraft 题测</h2><p>选择已有练习卷继续作答，或导入新的题库。</p><p class="muted">支持 JSON 和 ZIP，题库及进度保存在本机。</p><button class="primary" id="emptyLoad">导入题库</button><div id="welcomeList" class="welcome-list"></div></div>
+<div class="card empty" id="empty"><h2>欢迎使用 Qraft 题测</h2><p>选择已有练习卷继续作答，或导入新的题库。</p><p class="muted">支持 JSON 和 ZIP，题库及进度保存在本机。</p><button class="primary" id="emptyLoad">导入题库</button><button id="welcomeManage">管理题单</button><div id="welcomeList" class="welcome-list"></div></div>
 </main>
  <footer class="site-footer"><div class="footer-links"><span>Qraft 题测</span><button id="contactLink">联系我们</button><button id="authorLink">关于作者</button><button id="friendsLink">友链</button><button id="aboutLink">关于系统</button></div><p id="saveStatus" class="footer-meta"></p><div id="bankControls" class="footer-links" hidden><span id="bankSyncStatus" role="status"></span><button id="checkBanks">检查题库</button><button id="updateBanks" hidden>更新题库</button></div></footer>
 <dialog id="clearDialog" class="settings-dialog"><h2>清空本系统缓存</h2><p class="danger">此操作将删除本机保存的题库、作答进度、练习历史、错题库和页面设置。删除后无法撤销。</p><p class="muted">建议先导出进度，并关闭其他打开本系统的页面。</p><label>输入“清空”以确认<input id="clearPhrase" autocomplete="off"></label><div class="actions"><button id="cancelClear">取消</button><button id="confirmClear" class="danger-btn" disabled>永久清空</button></div></dialog>
@@ -310,8 +320,8 @@ $('bookTab').onclick=()=>openWrongBook();
 $('historyTab').onclick=()=>openHistory();
 function footerInfo(kind){
  const body=el('div'),f=FOOTER_INFO;
- if(kind==='联系我们')body.append(el('p','excerpt',f.contact||'联系作者：moounod@outlook.com'));
- if(kind==='关于作者')body.append(el('p','excerpt',f.author||'GitHub:Mounod'));
+ if(kind==='联系我们')body.append(el('p','excerpt',f.contact||'尚未设置联系方式。'));
+ if(kind==='关于作者')body.append(el('p','excerpt',f.author||'尚未设置作者介绍。'));
  if(kind==='关于系统')body.append(el('p','excerpt','Qraft 题测支持单选、多选、判断和填空判分。程序题仅展示参考内容。'));
  if(kind==='友链'){
   const links=String(f.friends||'').split('\n').filter(Boolean);let count=0;
@@ -499,7 +509,7 @@ window.addEventListener('scroll',()=>{
  quickFrame=requestAnimationFrame(()=>{
   quickFrame=0;if(!quickView)return;
   const items=$('questionCard').querySelectorAll('.quick-item');if(!items.length)return;
-  const threshold=document.querySelector('header').getBoundingClientRect().height+(mobileLayout.matches?$('nav').getBoundingClientRect().height:0)+25;
+  const threshold=document.querySelector('header').getBoundingClientRect().height+$('stats').getBoundingClientRect().height+(mobileLayout.matches?document.querySelector('.nav-slot').getBoundingClientRect().height:0)+35;
   let index=0;for(let i=0;i<items.length;i++){if(items[i].getBoundingClientRect().top>threshold)break;index=i}
   if(index!==quickCursor){quickCursor=index;markQuickNav()}
  })
@@ -588,7 +598,7 @@ async function readZip(file){
 async function readDocuments(files){const docs=[];for(const f of files){if(/\.zip$/i.test(f.name))docs.push(...await readZip(f));else if(/\.json$/i.test(f.name))docs.push({name:f.name,text:await f.text()});else throw Error('请选择 JSON 或 ZIP 文件')}return docs}
 async function importBanks(files){try{const incoming=[];for(const f of await readDocuments(files)){let d;try{d=JSON.parse(f.text.replace(/^\uFEFF/,''))}catch(e){throw Error(f.name+' 不是有效 JSON')}validate(d);incoming.push(...d.papers)}
  const ids=new Set();for(const p of incoming){if(ids.has(p.id))throw Error('导入文件中卷 ID 重复：'+p.id);ids.add(p.id)}
- for(const p of incoming){const i=state.papers.findIndex(x=>x.id===p.id);if(i<0)state.papers.push(p);else if(JSON.stringify(state.papers[i])!==JSON.stringify(p)){const s=session(p.id);state.events.push({time:stamp(),paper:p.id,round:s.round,kind:'题库更新',snapshot:structuredClone(s),oldPaper:state.papers[i]});state.sessions[p.id]={round:s.round+1,cursor:0,answers:{},results:{},revealed:{},settled:false};state.papers[i]=p}}
+  for(const p of incoming){state.ignoredPapers=(state.ignoredPapers||[]).filter(x=>x.id!==p.id);const i=state.papers.findIndex(x=>x.id===p.id);if(i<0)state.papers.push(p);else if(JSON.stringify(state.papers[i])!==JSON.stringify(p)){const s=session(p.id);state.events.push({time:stamp(),paper:p.id,round:s.round,kind:'题库更新',snapshot:structuredClone(s),oldPaper:state.papers[i]});state.sessions[p.id]={round:s.round+1,cursor:0,answers:{},results:{},revealed:{},settled:false};state.papers[i]=p}}
   quickView=false;if(!state.active||!paper()){state.active=incoming[0].id;state.welcome=false;state.lastActive=state.active}save();render();notice('已导入 '+incoming.length+' 套练习卷。')
  }catch(e){notice('导入失败：'+e.message)}}
 let bankSyncBusy=false,hostedUpdates=[];
@@ -611,13 +621,13 @@ async function syncHostedBanks(){
   for(const result of loaded){if(result.status==='rejected'){failed++;firstFailure||=result.reason?.message||'未知错误';continue}
    for(const p of result.value){if(ids.has(p.id))throw Error('清单中存在重复卷 ID');ids.add(p.id);incoming.push(p)}
   }
-  let added=0;
-  for(const p of incoming){const existing=state.papers.find(x=>x.id===p.id);
+  let added=0,skipped=0;
+  for(const p of incoming){if((state.ignoredPapers||[]).some(x=>x.id===p.id)){skipped++;continue}const existing=state.papers.find(x=>x.id===p.id);
    if(!existing){state.papers.push(p);added++}
    else if(JSON.stringify(existing)!==JSON.stringify(p))hostedUpdates.push(p);
   }
   if(added){if(!paper()&&!state.welcome){state.active=state.papers[0].id;state.lastActive=state.active}save();render()}
-  $('bankSyncStatus').textContent='在线题库：新增 '+added+' 套'+(hostedUpdates.length?'，'+hostedUpdates.length+' 套有更新':'')+(failed?'，'+failed+' 个文件加载失败（'+firstFailure+'）':'');
+  $('bankSyncStatus').textContent='在线题库：新增 '+added+' 套'+(skipped?'，已跳过删除的 '+skipped+' 套':'')+(hostedUpdates.length?'，'+hostedUpdates.length+' 套有更新':'')+(failed?'，'+failed+' 个文件加载失败（'+firstFailure+'）':'');
   $('updateBanks').hidden=!hostedUpdates.length;
  }catch(e){$('bankSyncStatus').textContent='在线题库加载失败 · '+e.message+'。已有题库和进度保留。'}
  finally{bankSyncBusy=false;$('checkBanks').disabled=false}
@@ -696,6 +706,42 @@ function openHistory(){
  scope.onchange=kind.onchange=()=>{limit=60;fill()};fill();showDialog('练习历史',body);drawerRefresh=fill
 }
 $('history').onclick=openHistory;
+function deletePaper(id){
+ const p=state.papers.find(x=>x.id===id);if(!p)return;
+ cancelAdvance();state.papers=state.papers.filter(x=>x.id!==id);delete state.sessions[id];
+ state.events=state.events.filter(e=>e.paper!==id);
+ for(const [key,entry] of Object.entries(state.wrongBook||{}))if(entry.paper===id)delete state.wrongBook[key];
+ state.ignoredPapers=(state.ignoredPapers||[]).filter(x=>x.id!==id);state.ignoredPapers.push({id,name:p.name});
+ hostedUpdates=hostedUpdates.filter(x=>x.id!==id);$('updateBanks').hidden=!hostedUpdates.length;
+ if(state.active===id){quickView=false;state.active='';state.welcome=true}
+ if(state.lastActive===id)state.lastActive=state.active||state.papers[0]?.id||'';
+ save();render();notice('已删除题单：'+p.name);
+}
+function openPaperManager(){
+ cancelAdvance();const body=el('div'),list=el('div');body.append(el('p','muted','单独删除题单会同时删除该卷的作答、历史和错题记录。在线题单删除后不会自动重新载入。'),list);
+ function fill(){
+  list.replaceChildren();list.append(el('h3','drawer-group','已载入题单'));
+  if(!state.papers.length)list.append(el('p','muted','暂无已载入题单。'));
+  for(const p of state.papers){
+   const row=el('div','drawer-card'),actions=el('div','actions');row.append(el('strong','',p.name),el('p','muted',p.id+' · '+p.sections.reduce((n,s)=>n+s.questions.length,0)+' 题'));
+   actions.append(button('删除此题单',()=>{
+    actions.replaceChildren(el('span','danger','删除该卷及其记录？'),button('确认删除',()=>{deletePaper(p.id);fill()},'danger-btn'),button('取消',fill));
+   }));row.append(actions);list.append(row)
+  }
+  const ignored=state.ignoredPapers||[];if(ignored.length)list.append(el('h3','drawer-group','已删除的题单'));
+  for(const p of ignored){
+   const row=el('div','drawer-card');row.append(el('strong','',p.name),el('p','muted',p.id));
+   row.append(button('允许再次载入',async()=>{
+    state.ignoredPapers=(state.ignoredPapers||[]).filter(x=>x.id!==p.id);save();fill();
+    if(['http:','https:'].includes(location.protocol)){await syncHostedBanks();fill()}
+    else notice('已允许载入，请手动导入该题单。');
+   }));list.append(row)
+  }
+ }
+ fill();showDialog('管理题单',body);drawerRefresh=fill;
+}
+$('managePapers').onclick=()=>{closeMobileTools();openPaperManager()};
+$('welcomeManage').onclick=openPaperManager;
 function openWrongBook(){
  cancelAdvance();const body=el('div'),tools=el('div','drawer-tools'),search=el('input'),scope=el('select'),list=el('div'),count=el('p','muted'),selection=el('div','selection-tools'),exports=el('div','export-tools'),selected=new Set();
  let visible=[];const include=el('input');include.type='checkbox';const includeLabel=el('label','check');includeLabel.append(include,document.createTextNode('附答案与解析'));
@@ -780,7 +826,7 @@ function updateWorkspaceMeasurements(){
  const padding=parseFloat(shellStyle.paddingTop)+parseFloat(shellStyle.paddingBottom);
  const statsHeight=stats.getBoundingClientRect().height+(parseFloat(statsStyle.marginTop)||0)+(parseFloat(statsStyle.marginBottom)||0);
  navAvailableHeight=Math.max(110,Math.floor(window.innerHeight-headerHeight-footerHeight-padding-statsHeight-14));
- root.style.setProperty('--header-height',headerHeight+'px');root.style.setProperty('--nav-available-height',navAvailableHeight+'px');
+ root.style.setProperty('--header-height',headerHeight+'px');root.style.setProperty('--stats-height',statsHeight+'px');root.style.setProperty('--nav-available-height',navAvailableHeight+'px');
  root.style.setProperty('--mobile-nav-height',document.querySelector('.nav-slot').getBoundingClientRect().height+'px')
 }
 const workspaceObserver=new ResizeObserver(updateWorkspaceMeasurements);
