@@ -150,6 +150,8 @@ header #newRound{width:auto;margin:0;text-align:center}
 .quick-item h3{font-size:16px}.quick-item .question{margin:10px 0}
 .quick-answer{background:var(--soft);border-radius:7px;padding:10px 12px;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}
 .quick-answer p{margin:4px 0}.quick-item .option{cursor:default;padding:5px 9px;margin:4px 0}
+#empty .welcome-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:16px 0}
+#empty .welcome-actions button{margin:0}
 .stats{position:sticky;top:var(--header-height,64px);z-index:6;background:var(--ground)}
 #questionCard,.quick-item{scroll-margin-top:calc(var(--header-height,64px) + var(--stats-height,42px) + 12px)}
 .nav-track{top:calc(var(--header-height,64px) + var(--stats-height,42px) + 10px)}
@@ -229,7 +231,7 @@ header #newRound{width:auto;margin:0;text-align:center}
 <div id="resizeNav" class="resize-handle" role="separator" aria-label="调整题目导航宽度" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" tabindex="0" title="拖动调整导航宽度"></div>
 <article class="card" id="questionCard"></article>
 </div></div>
-<div class="card empty" id="empty"><h2>欢迎使用 Qraft 题测</h2><p>选择已有练习卷继续作答，或导入新的题库。</p><p class="muted">支持 JSON 和 ZIP，题库及进度保存在本机。</p><button class="primary" id="emptyLoad">导入题库</button><button id="welcomeManage">管理题单</button><div id="welcomeList" class="welcome-list"></div></div>
+<div class="card empty" id="empty"><h2>欢迎使用 Qraft 题测</h2><p>选择已有练习卷继续作答，或导入新的题库。</p><p class="muted">支持 JSON 和 ZIP，题库及进度保存在本机。</p><div class="welcome-actions"><button class="primary" id="emptyLoad">导入题库</button><button id="welcomeManage">管理题单</button></div><div id="welcomeList" class="welcome-list"></div></div>
 </main>
  <footer class="site-footer"><div class="footer-links"><span>Qraft 题测</span><button id="contactLink">联系我们</button><button id="authorLink">关于作者</button><button id="friendsLink">友链</button><button id="aboutLink">关于系统</button></div><p id="saveStatus" class="footer-meta"></p><div id="bankControls" class="footer-links" hidden><span id="bankSyncStatus" role="status"></span><button id="checkBanks">检查题库</button><button id="updateBanks" hidden>更新题库</button></div></footer>
 <dialog id="clearDialog" class="settings-dialog"><h2>清空本系统缓存</h2><p class="danger">此操作将删除本机保存的题库、作答进度、练习历史、错题库和页面设置。删除后无法撤销。</p><p class="muted">建议先导出进度，并关闭其他打开本系统的页面。</p><label>输入“清空”以确认<input id="clearPhrase" autocomplete="off"></label><div class="actions"><button id="cancelClear">取消</button><button id="confirmClear" class="danger-btn" disabled>永久清空</button></div></dialog>
@@ -253,7 +255,7 @@ const FOOTER_INFO={
  friends:''
 };
 const labels={blank:'填空',judge:'判断',choice:'单选',multiple:'多选',codefill:'程序填空',fix:'程序改错',prog:'程序设计'};
- let state={schema:1,papers:[],sessions:{},active:'',instant:true,events:[]};
+ let state={schema:1,papers:[],sessions:{},active:'',instant:true,events:[],welcome:true};
  let quickView=false,quickCursor=0,quickFrame=0;
 let storageOK=true;
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
@@ -599,7 +601,7 @@ async function readDocuments(files){const docs=[];for(const f of files){if(/\.zi
 async function importBanks(files){try{const incoming=[];for(const f of await readDocuments(files)){let d;try{d=JSON.parse(f.text.replace(/^\uFEFF/,''))}catch(e){throw Error(f.name+' 不是有效 JSON')}validate(d);incoming.push(...d.papers)}
  const ids=new Set();for(const p of incoming){if(ids.has(p.id))throw Error('导入文件中卷 ID 重复：'+p.id);ids.add(p.id)}
   for(const p of incoming){state.ignoredPapers=(state.ignoredPapers||[]).filter(x=>x.id!==p.id);const i=state.papers.findIndex(x=>x.id===p.id);if(i<0)state.papers.push(p);else if(JSON.stringify(state.papers[i])!==JSON.stringify(p)){const s=session(p.id);state.events.push({time:stamp(),paper:p.id,round:s.round,kind:'题库更新',snapshot:structuredClone(s),oldPaper:state.papers[i]});state.sessions[p.id]={round:s.round+1,cursor:0,answers:{},results:{},revealed:{},settled:false};state.papers[i]=p}}
-  quickView=false;if(!state.active||!paper()){state.active=incoming[0].id;state.welcome=false;state.lastActive=state.active}save();render();notice('已导入 '+incoming.length+' 套练习卷。')
+  quickView=false;if((!state.active||!paper())&&!state.welcome){state.active=incoming[0].id;state.welcome=false;state.lastActive=state.active}save();render();notice('已导入 '+incoming.length+' 套练习卷。')
  }catch(e){notice('导入失败：'+e.message)}}
 let bankSyncBusy=false,hostedUpdates=[];
 async function fetchBankJSON(path){
