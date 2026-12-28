@@ -596,6 +596,7 @@ async function fetchBankJSON(path){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
  try{const response=await fetch(new URL(path,document.baseURI),{cache:'no-cache',signal:controller.signal});
   if(!response.ok)throw Error('HTTP '+response.status);return await response.json();
+ }catch(e){throw Error(path+' · '+(e.name==='AbortError'?'请求超时':e instanceof SyntaxError?'JSON 格式错误':e.message||'请求失败'));
  }finally{clearTimeout(timer)}
 }
 async function syncHostedBanks(){
@@ -604,10 +605,10 @@ async function syncHostedBanks(){
  $('bankSyncStatus').textContent='正在检查在线题库…';hostedUpdates=[];
  try{
   const manifest=await fetchBankJSON('./banks.json');
-  if(!Array.isArray(manifest.files)||!manifest.files.length||manifest.files.some(x=>typeof x!=='string'||!/^banks\/[A-Za-z0-9_-]+\.json$/.test(x))||new Set(manifest.files).size!==manifest.files.length)throw Error('题库清单格式无效');
-  const loaded=await Promise.allSettled(manifest.files.map(async path=>{const doc=await fetchBankJSON('./'+path);validate(doc);return doc.papers}));
-  const incoming=[],ids=new Set();let failed=0;
-  for(const result of loaded){if(result.status==='rejected'){failed++;continue}
+  if(!Array.isArray(manifest.files)||!manifest.files.length||manifest.files.some(x=>typeof x!=='string'||!/^banks\/[\p{L}\p{N}_-]+\.json$/u.test(x))||new Set(manifest.files).size!==manifest.files.length)throw Error('banks.json 清单格式无效，路径应为 banks/name.json');
+  const loaded=await Promise.allSettled(manifest.files.map(async path=>{const doc=await fetchBankJSON('./'+path);try{validate(doc)}catch(e){throw Error(path+' · '+e.message)}return doc.papers}));
+  const incoming=[],ids=new Set();let failed=0,firstFailure='';
+  for(const result of loaded){if(result.status==='rejected'){failed++;firstFailure||=result.reason?.message||'未知错误';continue}
    for(const p of result.value){if(ids.has(p.id))throw Error('清单中存在重复卷 ID');ids.add(p.id);incoming.push(p)}
   }
   let added=0;
@@ -616,9 +617,9 @@ async function syncHostedBanks(){
    else if(JSON.stringify(existing)!==JSON.stringify(p))hostedUpdates.push(p);
   }
   if(added){if(!paper()&&!state.welcome){state.active=state.papers[0].id;state.lastActive=state.active}save();render()}
-  $('bankSyncStatus').textContent='在线题库：新增 '+added+' 套'+(hostedUpdates.length?'，'+hostedUpdates.length+' 套有更新':'')+(failed?'，'+failed+' 个文件加载失败':'');
+  $('bankSyncStatus').textContent='在线题库：新增 '+added+' 套'+(hostedUpdates.length?'，'+hostedUpdates.length+' 套有更新':'')+(failed?'，'+failed+' 个文件加载失败（'+firstFailure+'）':'');
   $('updateBanks').hidden=!hostedUpdates.length;
- }catch(e){$('bankSyncStatus').textContent='在线题库加载失败，已有题库和进度保留。'}
+ }catch(e){$('bankSyncStatus').textContent='在线题库加载失败 · '+e.message+'。已有题库和进度保留。'}
  finally{bankSyncBusy=false;$('checkBanks').disabled=false}
 }
 $('checkBanks').onclick=syncHostedBanks;
