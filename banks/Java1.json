@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "name": "Java 基础题库",
+  "papers": [
+    {
+      "id": "java-basic-2",
+      "no": "JAVA-02",
+      "name": "Java 基础测试（二）",
+      "group": "课程测试",
+      "total": 100,
+      "declaredTotal": 100,
+      "desc": "单选15题 · 判断5题",
+      "sections": [
+        {
+          "key": "choice",
+          "name": "一、单选题",
+          "tip": "共 15 题 · 75.0 分",
+          "questions": [
+            {
+              "id": "java-basic-2-1",
+              "no": 1,
+              "score": 5,
+              "type": "choice",
+              "stem": "在 Java 中，创建类的对象使用的关键字是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "new"
+                },
+                {
+                  "key": "B",
+                  "text": "class"
+                },
+                {
+                  "key": "C",
+                  "text": "this"
+                },
+                {
+                  "key": "D",
+                  "text": "static"
+                }
+              ],
+              "answer": "A",
+              "explain": "使用 new 关键字为对象分配内存并调用构造方法创建实例，例如 Student s = new Student();。"
+            },
+            {
+              "id": "java-basic-2-2",
+              "no": 2,
+              "score": 5,
+              "type": "choice",
+              "stem": "关于构造方法，下列说法正确的是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "构造方法必须有返回值类型"
+                },
+                {
+                  "key": "B",
+                  "text": "构造方法名称必须与类名相同，且没有返回值类型"
+                },
+                {
+                  "key": "C",
+                  "text": "构造方法必须用 void 声明"
+                },
+                {
+                  "key": "D",
+                  "text": "一个类只能有一个构造方法"
+                }
+              ],
+              "answer": "B",
+              "explain": "构造方法名称必须与类名相同，不能写返回值类型（连 void 也不写）；构造方法可以重载，一个类可以有多个构造方法。"
+            },
+            {
+              "id": "java-basic-2-3",
+              "no": 3,
+              "score": 5,
+              "type": "choice",
+              "stem": "Java 中类继承使用哪个关键字？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "extends"
+                },
+                {
+                  "key": "B",
+                  "text": "implements"
+                },
+                {
+                  "key": "C",
+                  "text": "import"
+                },
+                {
+                  "key": "D",
+                  "text": "super"
+                }
+              ],
+              "answer": "A",
+              "explain": "类继承使用 extends；实现接口使用 implements；import 用于导包；super 用于访问父类成员或构造方法。"
+            },
+            {
+              "id": "java-basic-2-4",
+              "no": 4,
+              "score": 5,
+              "type": "choice",
+              "stem": "下列哪项描述的是方法重写（Override）？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "同一类中方法名相同、参数列表不同"
+                },
+                {
+                  "key": "B",
+                  "text": "子类定义与父类方法名、参数列表相同的方法"
+                },
+                {
+                  "key": "C",
+                  "text": "两个类中方法名相同即可"
+                },
+                {
+                  "key": "D",
+                  "text": "方法名不同但参数列表相同"
+                }
+              ],
+              "answer": "B",
+              "explain": "方法重写发生在子类与父类之间，要求方法名、参数列表相同，返回类型兼容，访问权限不能更严格；A 描述的是方法重载（Overload）。"
+            },
+            {
+              "id": "java-basic-2-5",
+              "no": 5,
+              "score": 5,
+              "type": "choice",
+              "stem": "final 修饰的类有什么特点？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "不能被继承"
+                },
+                {
+                  "key": "B",
+                  "text": "不能被实例化"
+                },
+                {
+                  "key": "C",
+                  "text": "只能有一个方法"
+                },
+                {
+                  "key": "D",
+                  "text": "必须实现接口"
+                }
+              ],
+              "answer": "A",
+              "explain": "final 修饰的类不能被继承；final 修饰的方法不能被重写；final 修饰的变量只能赋值一次。"
+            },
+            {
+              "id": "java-basic-2-6",
+              "no": 6,
+              "score": 5,
+              "type": "choice",
+              "stem": "protected 访问修饰符的访问范围是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "只能在本类中访问"
+                },
+                {
+                  "key": "B",
+                  "text": "同包中的类以及不同包中的子类可以访问"
+                },
+                {
+                  "key": "C",
+                  "text": "只能在同一包中访问"
+                },
+                {
+                  "key": "D",
+                  "text": "任何地方都可以访问"
+                }
+              ],
+              "answer": "B",
+              "explain": "protected 允许同包中的类访问，也允许不同包中的子类访问；private 仅本类，默认（包访问）仅同包，public 所有位置。"
+            },
+            {
+              "id": "java-basic-2-7",
+              "no": 7,
+              "score": 5,
+              "type": "choice",
+              "stem": "以下代码的输出结果是？ class A { void f() { System.out.print(\"A\"); } } class B extends A { void f() { System.out.print(\"B\"); } } A a = new B(); a.f();",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "A"
+                },
+                {
+                  "key": "B",
+                  "text": "B"
+                },
+                {
+                  "key": "C",
+                  "text": "AB"
+                },
+                {
+                  "key": "D",
+                  "text": "编译错误"
+                }
+              ],
+              "answer": "B",
+              "explain": "父类引用指向子类对象，调用被重写的方法时发生动态绑定，实际执行的是子类 B 的 f()，因此输出 B。"
+            },
+            {
+              "id": "java-basic-2-8",
+              "no": 8,
+              "score": 5,
+              "type": "choice",
+              "stem": "在子类构造方法中，显式调用父类无参构造方法的语句是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "super();"
+                },
+                {
+                  "key": "B",
+                  "text": "this();"
+                },
+                {
+                  "key": "C",
+                  "text": "parent();"
+                },
+                {
+                  "key": "D",
+                  "text": "super(this);"
+                }
+              ],
+              "answer": "A",
+              "explain": "super() 用于调用父类构造方法，必须放在子类构造方法的第一条语句；this() 调用本类其他构造方法。"
+            },
+            {
+              "id": "java-basic-2-9",
+              "no": 9,
+              "score": 5,
+              "type": "choice",
+              "stem": "关于抽象类，下列说法正确的是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "抽象类可以直接实例化"
+                },
+                {
+                  "key": "B",
+                  "text": "抽象类中只能有抽象方法"
+                },
+                {
+                  "key": "C",
+                  "text": "抽象类不能被实例化，但可以有普通方法和构造方法"
+                },
+                {
+                  "key": "D",
+                  "text": "抽象类必须用 final 修饰"
+                }
+              ],
+              "answer": "C",
+              "explain": "抽象类不能直接 new，但可以定义普通方法、成员变量和构造方法，供子类继承使用；抽象类也不能被 final 修饰。"
+            },
+            {
+              "id": "java-basic-2-10",
+              "no": 10,
+              "score": 5,
+              "type": "choice",
+              "stem": "Java 中一个类可以实现多少个接口？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "只能实现 1 个"
+                },
+                {
+                  "key": "B",
+                  "text": "最多实现 2 个"
+                },
+                {
+                  "key": "C",
+                  "text": "最多实现 3 个"
+                },
+                {
+                  "key": "D",
+                  "text": "可以实现多个"
+                }
+              ],
+              "answer": "D",
+              "explain": "Java 中类只支持单继承（只能继承一个类），但可以实现多个接口，多个接口之间用逗号分隔。"
+            },
+            {
+              "id": "java-basic-2-11",
+              "no": 11,
+              "score": 5,
+              "type": "choice",
+              "stem": "下列哪个属于受检异常（checked exception）？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "NullPointerException"
+                },
+                {
+                  "key": "B",
+                  "text": "IOException"
+                },
+                {
+                  "key": "C",
+                  "text": "ArithmeticException"
+                },
+                {
+                  "key": "D",
+                  "text": "ArrayIndexOutOfBoundsException"
+                }
+              ],
+              "answer": "B",
+              "explain": "IOException 及其子类属于受检异常，必须显式捕获或声明抛出；NullPointerException、ArithmeticException、ArrayIndexOutOfBoundsException 都属于 RuntimeException（非受检异常）。"
+            },
+            {
+              "id": "java-basic-2-12",
+              "no": 12,
+              "score": 5,
+              "type": "choice",
+              "stem": "关于 try-catch-finally 中的 finally 块，下列说法正确的是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "只有发生异常时才执行"
+                },
+                {
+                  "key": "B",
+                  "text": "只有不发生异常时才执行"
+                },
+                {
+                  "key": "C",
+                  "text": "通常无论是否发生异常都会执行"
+                },
+                {
+                  "key": "D",
+                  "text": "finally 中不能写 return 语句"
+                }
+              ],
+              "answer": "C",
+              "explain": "无论 try 中是否发生异常，finally 块通常都会执行（System.exit() 等极端情况除外），常用于释放资源。"
+            },
+            {
+              "id": "java-basic-2-13",
+              "no": 13,
+              "score": 5,
+              "type": "choice",
+              "stem": "下列关于 ArrayList 的说法正确的是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "有序、允许重复元素"
+                },
+                {
+                  "key": "B",
+                  "text": "无序、不允许重复元素"
+                },
+                {
+                  "key": "C",
+                  "text": "是线程安全的"
+                },
+                {
+                  "key": "D",
+                  "text": "底层是链表结构"
+                }
+              ],
+              "answer": "A",
+              "explain": "ArrayList 底层是动态数组，元素有序、允许重复，不是线程安全的；无序且不允许重复的是 HashSet，底层为链表+数组的是 LinkedList。"
+            },
+            {
+              "id": "java-basic-2-14",
+              "no": 14,
+              "score": 5,
+              "type": "choice",
+              "stem": "下列哪个是可变的、线程安全的字符串类？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "String"
+                },
+                {
+                  "key": "B",
+                  "text": "StringBuilder"
+                },
+                {
+                  "key": "C",
+                  "text": "StringBuffer"
+                },
+                {
+                  "key": "D",
+                  "text": "CharSequence"
+                }
+              ],
+              "answer": "C",
+              "explain": "String 不可变；StringBuilder 可变但非线程安全、性能较高；StringBuffer 可变且方法加了同步，是线程安全的。"
+            },
+            {
+              "id": "java-basic-2-15",
+              "no": 15,
+              "score": 5,
+              "type": "choice",
+              "stem": "将 Integer 对象转换为 int 基本类型的过程称为？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "自动装箱"
+                },
+                {
+                  "key": "B",
+                  "text": "自动拆箱"
+                },
+                {
+                  "key": "C",
+                  "text": "强制类型转换"
+                },
+                {
+                  "key": "D",
+                  "text": "序列化"
+                }
+              ],
+              "answer": "B",
+              "explain": "基本类型 → 包装类是自动装箱（如 int → Integer）；包装类 → 基本类型是自动拆箱（如 Integer → int）。"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断题",
+          "tip": "共 5 题 · 25.0 分",
+          "questions": [
+            {
+              "id": "java-basic-2-16",
+              "no": 1,
+              "score": 5,
+              "type": "judge",
+              "stem": "Java 支持类的多重继承，一个类可以同时继承多个类。",
+              "answer": "N",
+              "explain": "错误。Java 的类只支持单继承，一个类只能有一个直接父类；但一个类可以实现多个接口。"
+            },
+            {
+              "id": "java-basic-2-17",
+              "no": 2,
+              "score": 5,
+              "type": "judge",
+              "stem": "子类构造方法中没有显式调用 super() 或 this() 时，编译器会自动插入对父类无参构造方法的调用。",
+              "answer": "Y",
+              "explain": "正确。若子类构造方法首行没有显式写 super(...) 或 this(...)，编译器会自动插入 super()；因此父类必须提供可访问的无参构造方法，否则编译失败。"
+            },
+            {
+              "id": "java-basic-2-18",
+              "no": 3,
+              "score": 5,
+              "type": "judge",
+              "stem": "抽象类中的所有方法都必须是抽象方法。",
+              "answer": "N",
+              "explain": "错误。抽象类可以包含抽象方法，也可以包含普通的具体方法和成员变量，供子类继承复用。"
+            },
+            {
+              "id": "java-basic-2-19",
+              "no": 4,
+              "score": 5,
+              "type": "judge",
+              "stem": "String 是可变类，可以通过方法直接修改字符串内容。",
+              "answer": "N",
+              "explain": "错误。String 是不可变类，对字符串的修改操作会返回新的 String 对象，原对象内容不变。"
+            },
+            {
+              "id": "java-basic-2-20",
+              "no": 5,
+              "score": 5,
+              "type": "judge",
+              "stem": "ArrayList 可以直接存储基本数据类型，例如 ArrayList<int>。",
+              "answer": "N",
+              "explain": "错误。Java 泛型不能使用基本数据类型，必须使用对应的包装类，例如 ArrayList<Integer>；存取时通过自动装箱和拆箱完成转换。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

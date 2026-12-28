@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "name": "Java 基础题库",
+  "papers": [
+    {
+      "id": "java-basic-1",
+      "no": "JAVA-01",
+      "name": "Java 基础测试（一）",
+      "group": "课程测试",
+      "total": 100,
+      "declaredTotal": 100,
+      "desc": "单选15题 · 判断5题",
+      "sections": [
+        {
+          "key": "choice",
+          "name": "一、单选题",
+          "tip": "共 15 题 · 75.0 分",
+          "questions": [
+            {
+              "id": "java-basic-1-1",
+              "no": 1,
+              "score": 5,
+              "type": "choice",
+              "stem": "Java 源程序经过 javac 编译后，生成的字节码文件扩展名是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": ".java"
+                },
+                {
+                  "key": "B",
+                  "text": ".class"
+                },
+                {
+                  "key": "C",
+                  "text": ".exe"
+                },
+                {
+                  "key": "D",
+                  "text": ".obj"
+                }
+              ],
+              "answer": "B",
+              "explain": "javac 将 .java 源文件编译为 .class 字节码文件，之后由 JVM 加载运行。"
+            },
+            {
+              "id": "java-basic-1-2",
+              "no": 2,
+              "score": 5,
+              "type": "choice",
+              "stem": "Java 应用程序的入口方法是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "public static void main(String[] args)"
+                },
+                {
+                  "key": "B",
+                  "text": "public void main()"
+                },
+                {
+                  "key": "C",
+                  "text": "static void Main()"
+                },
+                {
+                  "key": "D",
+                  "text": "public static int main()"
+                }
+              ],
+              "answer": "A",
+              "explain": "Java 程序从 public static void main(String[] args) 方法开始执行，四个要素（public、static、void、String[] 参数）缺一不可。"
+            },
+            {
+              "id": "java-basic-1-3",
+              "no": 3,
+              "score": 5,
+              "type": "choice",
+              "stem": "下列哪个是合法的 Java 标识符？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2value"
+                },
+                {
+                  "key": "B",
+                  "text": "_name"
+                },
+                {
+                  "key": "C",
+                  "text": "class"
+                },
+                {
+                  "key": "D",
+                  "text": "a-b"
+                }
+              ],
+              "answer": "B",
+              "explain": "标识符可以由字母、数字、下划线和美元符号组成，但不能以数字开头，也不能是关键字；class 是关键字，a-b 含有减号。"
+            },
+            {
+              "id": "java-basic-1-4",
+              "no": 4,
+              "score": 5,
+              "type": "choice",
+              "stem": "Java 中 byte 类型的取值范围是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-128～127"
+                },
+                {
+                  "key": "B",
+                  "text": "0～255"
+                },
+                {
+                  "key": "C",
+                  "text": "-32768～32767"
+                },
+                {
+                  "key": "D",
+                  "text": "0～65535"
+                }
+              ],
+              "answer": "A",
+              "explain": "byte 占 1 个字节（8 位），是有符号整数类型，取值范围为 -128～127。"
+            },
+            {
+              "id": "java-basic-1-5",
+              "no": 5,
+              "score": 5,
+              "type": "choice",
+              "stem": "表达式 5 / 2 的结果是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2"
+                },
+                {
+                  "key": "B",
+                  "text": "2.5"
+                },
+                {
+                  "key": "C",
+                  "text": "3"
+                },
+                {
+                  "key": "D",
+                  "text": "2.0"
+                }
+              ],
+              "answer": "A",
+              "explain": "两个 int 相除执行整数除法，结果仍为 int，小数部分被截断，所以 5 / 2 = 2。"
+            },
+            {
+              "id": "java-basic-1-6",
+              "no": 6,
+              "score": 5,
+              "type": "choice",
+              "stem": "表达式 -7 % 3 的结果是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-1"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "-2"
+                },
+                {
+                  "key": "D",
+                  "text": "2"
+                }
+              ],
+              "answer": "A",
+              "explain": "Java 的取余运算结果符号与被除数相同：-7 = 3 × (-2) + (-1)，所以余数为 -1。"
+            },
+            {
+              "id": "java-basic-1-7",
+              "no": 7,
+              "score": 5,
+              "type": "choice",
+              "stem": "表达式 'A' + 1 的结果类型和值是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int 类型，值为 66"
+                },
+                {
+                  "key": "B",
+                  "text": "char 类型，值为 'B'"
+                },
+                {
+                  "key": "C",
+                  "text": "int 类型，值为 65"
+                },
+                {
+                  "key": "D",
+                  "text": "String 类型，值为 \"A1\""
+                }
+              ],
+              "answer": "A",
+              "explain": "char 参与算术运算时会先提升为 int，'A' 的编码值为 65，所以 'A' + 1 得到 int 类型的 66。"
+            },
+            {
+              "id": "java-basic-1-8",
+              "no": 8,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行 int x = 10; int y = x++; 后，y 的值是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "10"
+                },
+                {
+                  "key": "B",
+                  "text": "11"
+                },
+                {
+                  "key": "C",
+                  "text": "9"
+                },
+                {
+                  "key": "D",
+                  "text": "12"
+                }
+              ],
+              "answer": "A",
+              "explain": "x++ 是后缀自增，先把 x 的原值 10 赋给 y，再让 x 自增为 11，因此 y 为 10。"
+            },
+            {
+              "id": "java-basic-1-9",
+              "no": 9,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行 String a = \"hello\"; String b = new String(\"hello\"); 后，a == b 的结果是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "true"
+                },
+                {
+                  "key": "B",
+                  "text": "false"
+                },
+                {
+                  "key": "C",
+                  "text": "编译错误"
+                },
+                {
+                  "key": "D",
+                  "text": "运行时异常"
+                }
+              ],
+              "answer": "B",
+              "explain": "== 比较引用类型时比较地址。a 指向字符串常量池中的对象，b 指向 new 出来的新对象，二者地址不同，结果为 false；a.equals(b) 才为 true。"
+            },
+            {
+              "id": "java-basic-1-10",
+              "no": 10,
+              "score": 5,
+              "type": "choice",
+              "stem": "System.out.println(1 + 2 + \"3\" + 4 + 5); 的输出是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "12345"
+                },
+                {
+                  "key": "B",
+                  "text": "3345"
+                },
+                {
+                  "key": "C",
+                  "text": "33345"
+                },
+                {
+                  "key": "D",
+                  "text": "15"
+                }
+              ],
+              "answer": "B",
+              "explain": "表达式从左到右计算：1+2=3，3+\"3\" 得到字符串 \"33\"，再依次拼接 4 和 5，得到 \"3345\"。"
+            },
+            {
+              "id": "java-basic-1-11",
+              "no": 11,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行以下代码后，x 的值是？ int x = 2; switch (x) { case 1: x += 1; case 2: x += 2; case 3: x += 3; }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2"
+                },
+                {
+                  "key": "B",
+                  "text": "4"
+                },
+                {
+                  "key": "C",
+                  "text": "7"
+                },
+                {
+                  "key": "D",
+                  "text": "5"
+                }
+              ],
+              "answer": "C",
+              "explain": "switch 从匹配的 case 2 开始执行，x 变为 4；由于没有 break，继续穿透执行 case 3，x 再加 3 得 7。"
+            },
+            {
+              "id": "java-basic-1-12",
+              "no": 12,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行 int[] a = new int[5]; System.out.println(a[2]); 的输出是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "2"
+                },
+                {
+                  "key": "C",
+                  "text": "null"
+                },
+                {
+                  "key": "D",
+                  "text": "编译错误"
+                }
+              ],
+              "answer": "A",
+              "explain": "new int[5] 创建的数组元素会被自动初始化为默认值 0，因此 a[2] 输出 0。"
+            },
+            {
+              "id": "java-basic-1-13",
+              "no": 13,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行 int[][] a = new int[3][4]; 后，a.length 的值是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "4"
+                },
+                {
+                  "key": "C",
+                  "text": "12"
+                },
+                {
+                  "key": "D",
+                  "text": "0"
+                }
+              ],
+              "answer": "A",
+              "explain": "二维数组 a 可以看作长度为 3 的一维数组，每个元素是一个长度为 4 的数组；a.length 表示行数 3，a[0].length 才是 4。"
+            },
+            {
+              "id": "java-basic-1-14",
+              "no": 14,
+              "score": 5,
+              "type": "choice",
+              "stem": "表达式 \"Java\".substring(1, 3) 的结果是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "\"Ja\""
+                },
+                {
+                  "key": "B",
+                  "text": "\"av\""
+                },
+                {
+                  "key": "C",
+                  "text": "\"ava\""
+                },
+                {
+                  "key": "D",
+                  "text": "\"Jav\""
+                }
+              ],
+              "answer": "B",
+              "explain": "substring(beginIndex, endIndex) 截取 [beginIndex, endIndex) 区间，包含起始下标 1，不包含结束下标 3，即字符 'a'、'v'，结果为 \"av\"。"
+            },
+            {
+              "id": "java-basic-1-15",
+              "no": 15,
+              "score": 5,
+              "type": "choice",
+              "stem": "执行 String s = \"hello\"; s.toUpperCase(); System.out.println(s); 的输出是？",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "HELLO"
+                },
+                {
+                  "key": "B",
+                  "text": "hello"
+                },
+                {
+                  "key": "C",
+                  "text": "Hello"
+                },
+                {
+                  "key": "D",
+                  "text": "编译错误"
+                }
+              ],
+              "answer": "B",
+              "explain": "String 是不可变对象，toUpperCase() 会返回新字符串，并不会修改原对象 s；没有接收返回值时 s 仍为 \"hello\"。"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断题",
+          "tip": "共 5 题 · 25.0 分",
+          "questions": [
+            {
+              "id": "java-basic-1-16",
+              "no": 1,
+              "score": 5,
+              "type": "judge",
+              "stem": "在 Java 中，== 比较基本数据类型时比较值，比较引用类型时比较是否指向同一个对象。",
+              "answer": "Y",
+              "explain": "正确。基本类型用 == 比较数值；引用类型用 == 比较地址（是否指向同一对象），比较内容应使用 equals()。"
+            },
+            {
+              "id": "java-basic-1-17",
+              "no": 2,
+              "score": 5,
+              "type": "judge",
+              "stem": "Java 的 char 类型采用 Unicode 编码，占 2 个字节。",
+              "answer": "Y",
+              "explain": "正确。Java 的 char 是 16 位无符号类型，占 2 个字节，表示一个 Unicode 码元。"
+            },
+            {
+              "id": "java-basic-1-18",
+              "no": 3,
+              "score": 5,
+              "type": "judge",
+              "stem": "执行 int[] a = new int[3]; 后，可以通过 a[3] 访问数组的第 4 个元素。",
+              "answer": "N",
+              "explain": "错误。数组下标从 0 开始，长度为 3 的数组合法下标是 0、1、2；访问 a[3] 会抛出 ArrayIndexOutOfBoundsException。"
+            },
+            {
+              "id": "java-basic-1-19",
+              "no": 4,
+              "score": 5,
+              "type": "judge",
+              "stem": "在 Java 7 及以上版本中，switch 的表达式可以是 String 类型。",
+              "answer": "Y",
+              "explain": "正确。Java 7 开始 switch 支持 String 类型，另外还支持 byte、short、char、int 及其包装类和枚举类型。"
+            },
+            {
+              "id": "java-basic-1-20",
+              "no": 5,
+              "score": 5,
+              "type": "judge",
+              "stem": "Java 中的 break 语句只能用于循环，不能用于 switch 语句。",
+              "answer": "N",
+              "explain": "错误。break 既可以用于 for、while、do-while 等循环，也可以用于 switch 语句中结束分支、防止 case 穿透。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
