@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch01",
+      "no": "01",
+      "name": "第一章 程序设计入门",
+      "group": "章节分卷",
+      "total": 40.5,
+      "declaredTotal": 40.5,
+      "desc": "填空5题 · 判断2题 · 单选31题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 5 题 · 7.5 分",
+          "questions": [
+            {
+              "id": "9773-blank-7",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "C语言源程序文件的后缀是.C，经过编译之后，生成后缀为.OBJ的【1】文件，经连接生成后缀.EXE的可执行文件。",
+              "blanks": [
+                {
+                  "ans": [
+                    "目标"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "源程序 .C 经编译生成后缀为 .OBJ 的目标文件，再经连接生成 .EXE 可执行文件。"
+            },
+            {
+              "id": "9774-blank-6",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "一个C程序总是从【1】开始执行。",
+              "blanks": [
+                {
+                  "ans": [
+                    "main()",
+                    "main函数",
+                    "main"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "C 程序总是从 main 函数开始执行，无论 main 写在源程序的什么位置。"
+            },
+            {
+              "id": "9774-blank-7",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "C语言源程序的基本单位是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "函数"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "C 语言源程序的基本单位是函数，每个程序由一个或多个函数组成。"
+            },
+            {
+              "id": "9775-blank-7",
+              "no": 4,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "一个C源程序中至少应包括一个【1】函数.",
+              "blanks": [
+                {
+                  "ans": [
+                    "main"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "一个 C 源程序中至少应包含一个 main 函数，程序从 main 开始执行。"
+            },
+            {
+              "id": "9786-blank-8",
+              "no": 5,
+              "score": 1.5,
+              "origNo": "1439",
+              "difficulty": "中",
+              "chapterTag": "第36章",
+              "type": "blank",
+              "stem": "在微机中，字符的比较就是对它们的【1】进行比较。",
+              "blanks": [
+                {
+                  "ans": [
+                    "ASCII码值",
+                    "ASCII码",
+                    "ASCII"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "字符在计算机中按 ASCII 码存储，字符比较大小时比较的就是它们的 ASCII 码值。"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断",
+          "tip": "共 2 题 · 2.0 分",
+          "questions": [
+            {
+              "id": "9774-judge-1",
+              "no": 1,
+              "score": 1,
+              "type": "judge",
+              "stem": "整数 -32100可以赋值给int型和long int型变量。",
+              "answer": "Y",
+              "paperNo": "9774",
+              "explain": "对。-32100 在 int 类型的表示范围内（通常 4 字节约 -21 亿到 21 亿），也可以赋给 long 型变量。"
+            },
+            {
+              "id": "9775-judge-7",
+              "no": 2,
+              "score": 1,
+              "type": "judge",
+              "stem": "#define 和printf 都不是C语句。",
+              "answer": "Y",
+              "paperNo": "9775",
+              "explain": "对。#define 是预处理命令行，不是 C 语句；printf(...) 只是函数调用表达式，加上分号才构成语句，两者本身都不是 C 语句。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "三、单选",
+          "tip": "共 31 题 · 31.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-4",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言程序中必须有的函数是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "#include \"stdio.h\""
+                },
+                {
+                  "key": "B",
+                  "text": "main"
+                },
+                {
+                  "key": "C",
+                  "text": "printf"
+                },
+                {
+                  "key": "D",
+                  "text": "scanf"
+                }
+              ],
+              "answer": "B",
+              "explain": "每个 C 程序必须有且仅有一个 main 函数，程序从 main 开始执行；printf、scanf 是库函数可以不用，#include 是预处理指令而不是函数。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-13",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "C程序的基本结构单位是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "文件"
+                },
+                {
+                  "key": "B",
+                  "text": "语句"
+                },
+                {
+                  "key": "C",
+                  "text": "函数"
+                },
+                {
+                  "key": "D",
+                  "text": "表达式"
+                }
+              ],
+              "answer": "C",
+              "explain": "C 程序的基本结构单位是函数，一个 C 程序由一个或多个函数组成。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-14",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中要求对变量作强制定义的主要理由是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "便于移植"
+                },
+                {
+                  "key": "B",
+                  "text": "便于写文件"
+                },
+                {
+                  "key": "C",
+                  "text": "便于编辑预处理程序的处理"
+                },
+                {
+                  "key": "D",
+                  "text": "便于确定类型和分配空间"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言要求变量先定义后使用，主要是为了便于编译器确定变量的数据类型并为其分配相应大小的存储空间。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-15",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中的标识符只能由字母，数字和下划线三种字符组成， 且第一个字符（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "必须为字母"
+                },
+                {
+                  "key": "B",
+                  "text": "必须为下划线"
+                },
+                {
+                  "key": "C",
+                  "text": "必须为字母或下划线"
+                },
+                {
+                  "key": "D",
+                  "text": "可以是字母，数字和下划线中任一字符"
+                }
+              ],
+              "answer": "C",
+              "explain": "标识符由字母、数字和下划线组成，且第一个字符必须是字母或下划线，不能是数字。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-18",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "能将高级语言编写的源程序转换为目标程序的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "链接程序"
+                },
+                {
+                  "key": "B",
+                  "text": "解释程序"
+                },
+                {
+                  "key": "C",
+                  "text": "编译程序"
+                },
+                {
+                  "key": "D",
+                  "text": "编辑程序"
+                }
+              ],
+              "answer": "C",
+              "explain": "编译程序把高级语言源程序翻译成目标程序；链接程序把目标程序与库连接成可执行程序；解释程序逐条翻译执行，不产生目标程序。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-20",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "结构化程序由三种基本结构组成，三种基本结构组成的算法______。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "可以完成任何复杂的任务"
+                },
+                {
+                  "key": "B",
+                  "text": "只能完成部分复杂的任务"
+                },
+                {
+                  "key": "C",
+                  "text": "只能完成符合结构化的任务"
+                },
+                {
+                  "key": "D",
+                  "text": "只能完成一些简单的任务"
+                }
+              ],
+              "answer": "A",
+              "explain": "结构化定理指出：顺序、选择、循环三种基本结构可以组合实现任何复杂算法。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-24",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列字符序列中，可用作C标识符的一组字符序列是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "S.b，sum，average，_above"
+                },
+                {
+                  "key": "B",
+                  "text": "class，day，lotus_1，2day"
+                },
+                {
+                  "key": "C",
+                  "text": "#md，&12x，month，student_n!"
+                },
+                {
+                  "key": "D",
+                  "text": "D56，r_1_2，name，_st_1"
+                }
+              ],
+              "answer": "D",
+              "explain": "标识符只能由字母、数字、下划线组成且不能数字开头。A 中 S.b 含点号；B 中 2day 数字开头；C 中 #md、&12x、student_n! 含非法字符；D 四项全部合法。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-30",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言源程序文件经过C编译程序编译后生成的目标文件的后缀为",
+              "options": [
+                {
+                  "key": "A",
+                  "text": ".c"
+                },
+                {
+                  "key": "B",
+                  "text": ".obj"
+                },
+                {
+                  "key": "C",
+                  "text": ".exe"
+                },
+                {
+                  "key": "D",
+                  "text": ".bas"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 源程序 .c 经编译后生成目标文件 .obj，连接后生成可执行文件 .exe。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-6",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言源程序的基本单位是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "过程"
+                },
+                {
+                  "key": "B",
+                  "text": "函数"
+                },
+                {
+                  "key": "C",
+                  "text": "子程序"
+                },
+                {
+                  "key": "D",
+                  "text": "标识符"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 语言源程序的基本单位是函数。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-13",
+              "no": 10,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列选项中，合法的C语言关键字是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "VAR"
+                },
+                {
+                  "key": "B",
+                  "text": "cher"
+                },
+                {
+                  "key": "C",
+                  "text": "integer"
+                },
+                {
+                  "key": "D",
+                  "text": "default"
+                }
+              ],
+              "answer": "D",
+              "explain": "default 是 switch 语句中的关键字；VAR、cher、integer 都不在 C 关键字表中。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-17",
+              "no": 11,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下正确的字符串常量是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "\"\\\\\\\""
+                },
+                {
+                  "key": "B",
+                  "text": "'abc'"
+                },
+                {
+                  "key": "C",
+                  "text": "OlympicGames"
+                },
+                {
+                  "key": "D",
+                  "text": "'A'"
+                }
+              ],
+              "answer": "A",
+              "explain": "字符串常量必须用双引号括起来，A 是含转义字符的合法字符串常量；B 用单引号且含多个字符；C 是标识符；D 是字符常量。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-19",
+              "no": 12,
+              "score": 1,
+              "type": "choice",
+              "stem": "C 语言程序的三种基本结构是顺序结构、选择结构和______结构.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "循环"
+                },
+                {
+                  "key": "B",
+                  "text": "递归"
+                },
+                {
+                  "key": "C",
+                  "text": "转移"
+                },
+                {
+                  "key": "D",
+                  "text": "嵌套"
+                }
+              ],
+              "answer": "A",
+              "explain": "C 语言程序的三种基本结构是顺序结构、选择（分支）结构和循环结构。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-4",
+              "no": 13,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下叙述不正确的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "一个C源程序可由一个或多个函数组成"
+                },
+                {
+                  "key": "B",
+                  "text": "一个C源程序必须包含一个main函数"
+                },
+                {
+                  "key": "C",
+                  "text": "C程序的基本组成单位是函数"
+                },
+                {
+                  "key": "D",
+                  "text": "在C程序中，注释说明只能位于一条语句的后面"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言的注释可以写在语句之前、语句之后，也可以单独占一行或多行，放在一对注释符中，并非只能位于一条语句的后面，故 D 叙述不正确。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-12",
+              "no": 14,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下不正确的叙述是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "在C程序中所用的变量必须先定义后使用"
+                },
+                {
+                  "key": "B",
+                  "text": "程序中，APH和aph是两个不同的变量"
+                },
+                {
+                  "key": "C",
+                  "text": "若a和b类型相同，在执行了赋值语句a=b；后b中的值将放入a中，b中的值不变"
+                },
+                {
+                  "key": "D",
+                  "text": "当输入数值数据时，对于整型变量只能输入整型值；对于实型变量只能输入实型值"
+                }
+              ],
+              "answer": "D",
+              "explain": "D 的「只能」过于绝对：整型变量用 %d 读入时，实型变量用 %f 读入时都能自动转换接受相应数值，实型变量也可输入整数。A、B、C 均正确。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-20",
+              "no": 15,
+              "score": 1,
+              "type": "choice",
+              "stem": "一个C语言程序是由（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "一个主程序和若干子程序组成"
+                },
+                {
+                  "key": "B",
+                  "text": "函数组成"
+                },
+                {
+                  "key": "C",
+                  "text": "若干过程组成"
+                },
+                {
+                  "key": "D",
+                  "text": "若干子程序组成"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 语言程序是由一个或多个函数组成的，其中必须有 main 函数。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-30",
+              "no": 16,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列四个选项中，均是C语言关键字的选项是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "auto   enum    include"
+                },
+                {
+                  "key": "B",
+                  "text": "switch  typedef   continue"
+                },
+                {
+                  "key": "C",
+                  "text": "signed  union   scanf"
+                },
+                {
+                  "key": "D",
+                  "text": "if  struct   type"
+                }
+              ],
+              "answer": "B",
+              "explain": "switch、typedef、continue 都是 C 语言关键字。A 中 include 不是关键字；C 中 scanf 是库函数名；D 中 type 不是（应为 typedef）。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9779-choice-8",
+              "no": 17,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下选项中合法的用户标识符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "long"
+                },
+                {
+                  "key": "B",
+                  "text": "_2Test"
+                },
+                {
+                  "key": "C",
+                  "text": "3Dmax"
+                },
+                {
+                  "key": "D",
+                  "text": "A.dat"
+                }
+              ],
+              "answer": "B",
+              "explain": "标识符由字母、数字、下划线组成且不能以数字开头，不能是关键字。_2Test 以下划线开头合法；long 是关键字；3Dmax 以数字开头；A.dat 含点号。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-13",
+              "no": 18,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列正确的标识符是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "_do"
+                },
+                {
+                  "key": "B",
+                  "text": "6a"
+                },
+                {
+                  "key": "C",
+                  "text": "%y"
+                },
+                {
+                  "key": "D",
+                  "text": "a+b"
+                }
+              ],
+              "answer": "A",
+              "explain": "_do 以下划线开头合法；6a 以数字开头；%y 含非法字符 %；a+b 含运算符 +。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-14",
+              "no": 19,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下关于long、int和short类型数据占用内存大小的叙述中正确的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "均占4个字节"
+                },
+                {
+                  "key": "B",
+                  "text": "根据数据的大小来决定所占内存的字节数"
+                },
+                {
+                  "key": "C",
+                  "text": "由用户自己定义"
+                },
+                {
+                  "key": "D",
+                  "text": "由C语言编译系统决定"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言只规定各类型的最小取值范围，具体占用多少字节由编译系统（及目标机器）决定，例如 int 可能是 2 字节或 4 字节。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-15",
+              "no": 20,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列字符序列中，不可用作C语言标识符的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "b70"
+                },
+                {
+                  "key": "B",
+                  "text": "#ab"
+                },
+                {
+                  "key": "C",
+                  "text": "symbol"
+                },
+                {
+                  "key": "D",
+                  "text": "a_1"
+                }
+              ],
+              "answer": "B",
+              "explain": "#ab 含有 # 字符，不属于字母、数字、下划线，不能作标识符；b70、symbol、a_1 都合法。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-16",
+              "no": 21,
+              "score": 1,
+              "type": "choice",
+              "stem": "double x;scanf(\"%lf\",&x);不可以赋值给x变量的常量是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "123"
+                },
+                {
+                  "key": "B",
+                  "text": "100000"
+                },
+                {
+                  "key": "C",
+                  "text": "'A'"
+                },
+                {
+                  "key": "D",
+                  "text": "\"abc\""
+                }
+              ],
+              "answer": "D",
+              "explain": "x 是 double 型变量，不能把字符串常量赋给数值变量，故「abc」不可以；123、100000 是整型常量可转换为 double，'A' 是字符常量（码值 65）也可转换。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-20",
+              "no": 22,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下数据中，不正确的数值或字符常量是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "5L"
+                },
+                {
+                  "key": "C",
+                  "text": "o13"
+                },
+                {
+                  "key": "D",
+                  "text": "9861"
+                }
+              ],
+              "answer": "C",
+              "explain": "o13 既不是合法八进制整数（八进制须以 0 开头，且不能含字母 o），也不是字符常量，写法错误。0 是合法整数，5L 是长整型常量，9861 是合法十进制整数。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-21",
+              "no": 23,
+              "score": 1,
+              "type": "choice",
+              "stem": "在C语言中,int、char和short三种类型数据在内存中所占用的字节数（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "由用用户自己定义"
+                },
+                {
+                  "key": "B",
+                  "text": "均为2个字节"
+                },
+                {
+                  "key": "C",
+                  "text": "是任意的"
+                },
+                {
+                  "key": "D",
+                  "text": "由所用机器的机器字长决定"
+                }
+              ],
+              "answer": "D",
+              "explain": "int、char、short 所占字节数由所用机器的字长和编译系统决定，不同机器可能不同（如 int 为 2 或 4 字节）。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-27",
+              "no": 24,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下标识符中，不能作为合法的C用户定义标识符的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "putchar"
+                },
+                {
+                  "key": "B",
+                  "text": "_double"
+                },
+                {
+                  "key": "C",
+                  "text": "_123"
+                },
+                {
+                  "key": "D",
+                  "text": "INT"
+                }
+              ],
+              "answer": "A",
+              "explain": "putchar 是标准库函数名，已被系统声明并保留，不能再用作自定义标识符（否则会与库函数冲突）。_double、_123、INT 都是合法的用户标识符。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-33",
+              "no": 25,
+              "score": 1,
+              "type": "choice",
+              "stem": "sizeof(float)是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "一个双精度型表达式"
+                },
+                {
+                  "key": "B",
+                  "text": "一个整型表达式"
+                },
+                {
+                  "key": "C",
+                  "text": "一种函数调用"
+                },
+                {
+                  "key": "D",
+                  "text": "一个不合法的表达式"
+                }
+              ],
+              "answer": "B",
+              "explain": "sizeof(float) 是求 float 类型所占字节数的运算，结果是一个整型常量表达式（值为 4），不是函数调用。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-40",
+              "no": 26,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中，char类型数据占（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "1个字节"
+                },
+                {
+                  "key": "B",
+                  "text": "2个字节"
+                },
+                {
+                  "key": "C",
+                  "text": "4个字节"
+                },
+                {
+                  "key": "D",
+                  "text": "8个字节"
+                }
+              ],
+              "answer": "A",
+              "explain": "char 类型数据在内存中占 1 个字节。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9785-choice-24",
+              "no": 27,
+              "score": 1,
+              "origNo": "173",
+              "difficulty": "中",
+              "chapterTag": "第37章",
+              "type": "choice",
+              "stem": "C语言执行程序的开始执行点是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "程序中第一条可以执行语言"
+                },
+                {
+                  "key": "B",
+                  "text": "程序中第一个函数"
+                },
+                {
+                  "key": "C",
+                  "text": "程序中的main函数"
+                },
+                {
+                  "key": "D",
+                  "text": "包含文件中的第一个函数"
+                }
+              ],
+              "answer": "C",
+              "explain": "C 语言程序总是从 main 函数开始执行，main 是程序的入口。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9780-choice-17",
+              "no": 28,
+              "score": 1,
+              "origNo": "3088",
+              "difficulty": "较易",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "下列变量中合法的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "B.C.Tom"
+                },
+                {
+                  "key": "B",
+                  "text": "3a6b"
+                },
+                {
+                  "key": "C",
+                  "text": "_6a7b"
+                },
+                {
+                  "key": "D",
+                  "text": "$ABC"
+                }
+              ],
+              "answer": "C",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-24",
+              "no": 29,
+              "score": 1,
+              "origNo": "631",
+              "difficulty": "中",
+              "chapterTag": "第13章",
+              "type": "choice",
+              "stem": "结构化程序设计所规定的三种基本控制结构是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "输入、处理、输出"
+                },
+                {
+                  "key": "B",
+                  "text": "树形、网形、环形"
+                },
+                {
+                  "key": "C",
+                  "text": "顺序、选择、循环"
+                },
+                {
+                  "key": "D",
+                  "text": "主程序、子程序、函数"
+                }
+              ],
+              "answer": "C",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-31",
+              "no": 30,
+              "score": 1,
+              "origNo": "109",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "C语言中，double类型数据占（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "1个字节"
+                },
+                {
+                  "key": "B",
+                  "text": "2个字节"
+                },
+                {
+                  "key": "C",
+                  "text": "4个字节"
+                },
+                {
+                  "key": "D",
+                  "text": "8个字节"
+                }
+              ],
+              "answer": "D",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-37",
+              "no": 31,
+              "score": 1,
+              "origNo": "99",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "以下标识符中，不能作为合法的C用户定义标识符的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "answer"
+                },
+                {
+                  "key": "B",
+                  "text": "to"
+                },
+                {
+                  "key": "C",
+                  "text": "signed"
+                },
+                {
+                  "key": "D",
+                  "text": "_if"
+                }
+              ],
+              "answer": "C",
+              "paperNo": "9780"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

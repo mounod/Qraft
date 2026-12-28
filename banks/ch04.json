@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch04",
+      "no": "04",
+      "name": "第四章 循环控制结构",
+      "group": "章节分卷",
+      "total": 20,
+      "declaredTotal": 20,
+      "desc": "填空6题 · 单选11题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 6 题 · 9.0 分",
+          "questions": [
+            {
+              "id": "9773-blank-4",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设i,j,k均为int型变量,则执行完下面的for循环后,k的值为【1】. for(i=0,j=10;i<=j;i++,j--) k=i+j;",
+              "blanks": [
+                {
+                  "ans": [
+                    "10"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "循环中 i 从 0 递增、j 从 10 递减，每轮 i+j 都等于 10，k 被反复赋值为 10；当 i=6、j=4 时 i<=j 不再成立，循环结束，k=10。"
+            },
+            {
+              "id": "9774-blank-4",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "以下程序段要求从键盘输入字符,当输入字母为'Y' 时,执行循环体,则括号内应填写【1】.   ch=getchar();  while(ch ____ 'Y')/*在括号中填写*/ ch=getchar();",
+              "blanks": [
+                {
+                  "ans": [
+                    "=="
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "题目要求输入字符为 'Y' 时执行循环体，因此循环条件应写成 ch=='Y'，括号内填 ==。"
+            },
+            {
+              "id": "9787-blank-26",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "以下程序的输出结果为【1】, #include \"stdio.h\" main(){int a;for(a=0;a<10;a++);printf(\"%d\",a);}",
+              "blanks": [
+                {
+                  "ans": [
+                    "10"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "for(a=0;a<10;a++); 循环体为空语句，循环结束后 a 已自增到 10，printf 输出 10。"
+            },
+            {
+              "id": "9787-blank-28",
+              "no": 4,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若所用变量都已正确定义,请填写以下程序段的输出结果【1】. for(i=1;i<=5;i++); printf(\"OK\\n\");",
+              "blanks": [
+                {
+                  "ans": [
+                    "OK"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "for 语句后是分号，空循环执行 5 次后结束，接着执行 printf，输出 OK。"
+            },
+            {
+              "id": "9787-blank-29",
+              "no": 5,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若输入字符串:abcde<回车>,则以下while循环体将执行 【1】 次. While((ch=getchar())=='e') printf(\"*\");",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "第一次 ch=getchar() 读入字符 'a'，条件 ch=='e' 为假，while 循环体一次也不执行，故执行 0 次。"
+            },
+            {
+              "id": "9788-blank-28",
+              "no": 6,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x和y均为int型变量,则以下for循环中的scanf语句最多可执行的次数是【1】.     for (x=0,y=0;y!=123&&x<3;x++)          scanf (\"%d\",&y);",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "x 从 0 开始，条件 y!=123&&x<3。x=0、1、2 时 x<3 成立，最多执行 3 次 scanf；每次读入的 y 若为 123 则条件不成立提前结束，故最多 3 次。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "二、单选",
+          "tip": "共 11 题 · 11.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-5",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "在C语言中，为了结束由while语句构成的循环，while后一对圆括号 中表达式的值应该为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "True"
+                },
+                {
+                  "key": "D",
+                  "text": "非0"
+                }
+              ],
+              "answer": "A",
+              "explain": "while 循环在条件表达式的值为 0（假）时结束，值为非 0（真）时继续循环；C 中没有 True 关键字。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-12",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下程序的运行结果是（）。 main() { int  i=1,sum=0; while(i<10)  sum=sum+1;i++; printf(\"i=%d,sum=%d\",i,sum); }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "i=10,sum=9"
+                },
+                {
+                  "key": "B",
+                  "text": "i=9,sum=9"
+                },
+                {
+                  "key": "C",
+                  "text": "i=2,sum=1"
+                },
+                {
+                  "key": "D",
+                  "text": "运行出现错误"
+                }
+              ],
+              "answer": "D",
+              "explain": "while 后面没有花括号，循环体只有 sum=sum+1; 这一条语句，i 始终为 1，条件 i<10 永远成立，程序陷入死循环，printf 根本不会执行，故选 D。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-21",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "执行语句 for(i=1;i++<4;); 后变量 i 的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "4"
+                },
+                {
+                  "key": "C",
+                  "text": "5"
+                },
+                {
+                  "key": "D",
+                  "text": "不定"
+                }
+              ],
+              "answer": "C",
+              "explain": "循环条件为 i++<4：i=1、2、3 时条件分别判断 1<4、2<4、3<4 均成立；当 i=4 时判断 4<4 为假退出，但 i++ 仍使 i 变为 5，故 i 的值为 5。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-27",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "t为int类型，进人下面的循环之前，t的值为0 while( t=1 ) { ……} 则以下叙述中正确的是______。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "循环控制表达式的值为0"
+                },
+                {
+                  "key": "B",
+                  "text": "循环控制表达式的值为1"
+                },
+                {
+                  "key": "C",
+                  "text": "循环控制表达式不合法"
+                },
+                {
+                  "key": "D",
+                  "text": "以上说法都不对"
+                }
+              ],
+              "answer": "B",
+              "explain": "while(t=1) 中是赋值而不是判断：每次把 1 赋给 t，表达式的值恒为 1（真），循环永远不会结束；因此循环控制表达式的值为 1。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-29",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下for循环的执行次数是 for(x=0,y=0;(y=123)&&(x<4);x++);（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "是无限循环"
+                },
+                {
+                  "key": "B",
+                  "text": "循环次数不定"
+                },
+                {
+                  "key": "C",
+                  "text": "4次"
+                },
+                {
+                  "key": "D",
+                  "text": "3次"
+                }
+              ],
+              "answer": "C",
+              "explain": "条件 (y=123)&&(x<4) 中 (y=123) 恒为真，能否循环取决于 x<4。x 从 0 开始每次加 1，x=0、1、2、3 时条件成立，共执行 4 次；x=4 时退出。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-7",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "若i为整型变量，则以下循环执行次数是（）。 for(i=2;i==0;) printf(\"%d\",i--);",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "无限次"
+                },
+                {
+                  "key": "B",
+                  "text": "0次"
+                },
+                {
+                  "key": "C",
+                  "text": "1次"
+                },
+                {
+                  "key": "D",
+                  "text": "2次"
+                }
+              ],
+              "answer": "B",
+              "explain": "for(i=2; i==0; ) 先判断条件 i==0，而 i=2，条件一开始就为假，循环体一次也不执行。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-12",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列程序的输出为（）。 main() {  int  y=10; while(y--); printf(\"y=%d\\n\",y); }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "y=0"
+                },
+                {
+                  "key": "B",
+                  "text": "while构成无限循环"
+                },
+                {
+                  "key": "C",
+                  "text": "y=1"
+                },
+                {
+                  "key": "D",
+                  "text": "y=-1"
+                }
+              ],
+              "answer": "D",
+              "explain": "y 初值 10，条件 y-- 依次判断 10、9、…、1 都为真；当 y 变为 0 时判断 0 为假退出，但 y-- 仍使 y 减为 -1，故输出 y=-1。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-30",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中while和do-while循环的主要区别是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "While的循环控制条件比do-while的循环控制条件严格"
+                },
+                {
+                  "key": "B",
+                  "text": "do-while的循环体至少无条件执行一次"
+                },
+                {
+                  "key": "C",
+                  "text": "do-while允许从外部转到循环体内"
+                },
+                {
+                  "key": "D",
+                  "text": "do-while循环体不能是复合语句"
+                }
+              ],
+              "answer": "B",
+              "explain": "while 先判断条件再执行循环体，循环体可能一次也不执行；do-while 先执行一次循环体再判断条件，循环体至少执行一次。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-28",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "对 for(表达式1; ;表达式3) 可理解为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "for(表达式1;0;表达式3)"
+                },
+                {
+                  "key": "B",
+                  "text": "for(表达式1;1;表达式3)"
+                },
+                {
+                  "key": "C",
+                  "text": "for(表达式1;表达式1;表达式3)"
+                },
+                {
+                  "key": "D",
+                  "text": "for(表达式1;表达式3;表达式3)"
+                }
+              ],
+              "answer": "B",
+              "explain": "for(表达式1; ; 表达式3) 省略了循环条件，C 语言规定条件省略时的默认值为 1（恒真），等价于 for(表达式1; 1; 表达式3)。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9788-choice-18",
+              "no": 10,
+              "score": 1,
+              "type": "choice",
+              "stem": "设j和k都是int类型，则for循环语句 for(j=0,k=-1;k=1;j++,k++) printf(\"****\\n\");（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "循环结束的条件不合法"
+                },
+                {
+                  "key": "B",
+                  "text": "是无限循环"
+                },
+                {
+                  "key": "C",
+                  "text": "循环体一次也不执行"
+                },
+                {
+                  "key": "D",
+                  "text": "循环体只执行一次"
+                }
+              ],
+              "answer": "B",
+              "explain": "for(j=0,k=-1; k=1; j++,k++) 中循环条件是赋值表达式 k=1，其值恒为 1（真），每次判断都成立，循环永不结束，是无限循环。",
+              "paperNo": "9788"
+            },
+            {
+              "id": "9780-choice-7",
+              "no": 11,
+              "score": 1,
+              "origNo": "3105",
+              "difficulty": "中",
+              "chapterTag": "第17章",
+              "type": "choice",
+              "stem": "以下程序的执行结果是main() \n  { int  x = 0, s = 0;\n    while( !x != 0 ) s += ++x;\n    printf( \"%d \",s ); }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "语法错误"
+                },
+                {
+                  "key": "D",
+                  "text": ".无限循环"
+                }
+              ],
+              "answer": "B",
+              "paperNo": "9780"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

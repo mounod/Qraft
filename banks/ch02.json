@@ -1,0 +1,1811 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch02",
+      "no": "02",
+      "name": "第二章 顺序结构",
+      "group": "章节分卷",
+      "total": 102,
+      "declaredTotal": 102,
+      "desc": "填空40题 · 判断5题 · 单选37题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 40 题 · 60.0 分",
+          "questions": [
+            {
+              "id": "9773-blank-2",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若s是int型变量,且s=6,则下面表达式的值是【1】. s%2+(s+1)%2",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "s%2 即 6%2=0，(s+1)%2 即 7%2=1，两者相加 0+1=1。"
+            },
+            {
+              "id": "9773-blank-8",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若a,b和c均是int型变量,则计算表达式 a=(b=4)+(c=2) 后,a值为【1】, b值为【2】,c值为【3】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                },
+                {
+                  "ans": [
+                    "4"
+                  ]
+                },
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "赋值从右向左：b=4、c=2，括号内两个子表达式的值分别为 4 和 2，故 a=4+2=6，b=4，c=2。"
+            },
+            {
+              "id": "9774-blank-3",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x;  x=-3+4%5-6,  则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "-5"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "先算 4%5=4，再从左到右：-3+4-6=-5。"
+            },
+            {
+              "id": "9774-blank-9",
+              "no": 4,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若有以下定义,则计算表达式y+=y-=m*=y后的y值是【1】. int m=5,y=2;",
+              "blanks": [
+                {
+                  "ans": [
+                    "-16"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "复合赋值从右向左：先 m*=y 得 m=5*2=10；再 y-=10 得 y=2-10=-8；最后 y+=(-8) 得 y=-8+(-8)=-16。"
+            },
+            {
+              "id": "9775-blank-3",
+              "no": 5,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设(k=a=5,b=3,a*b),则k值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "5"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "逗号表达式从左到右执行，先算 k=a=5，使 k=5；后面的 b=3、a*b 不影响 k 的值，故 k=5。"
+            },
+            {
+              "id": "9775-blank-4",
+              "no": 6,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知x=2,y=2 则表达式x*=y+8的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "20"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "x*=y+8 等价于 x=x*(y+8)=2*(2+8)=20。"
+            },
+            {
+              "id": "9779-blank-3",
+              "no": 7,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设w=5;w+= -2;则w的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "w+=-2 等价于 w=w+(-2)=5-2=3。"
+            },
+            {
+              "id": "9779-blank-4",
+              "no": 8,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若有定义:int a=10,b=9,c=8;接着顺序执行下列语句后,变量b中的值是 【1】 . c=(a-=(b-5)); c=(a%11)+(b=3);",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "先执行 c=(a-=(b-5))：b-5=9-5=4，a=10-4=6，c=6；再执行 c=(a%11)+(b=3)：a%11=6%11=6，b=3，括号内 b=3 的值为 3，c=9。变量 b 最终为 3。"
+            },
+            {
+              "id": "9779-blank-6",
+              "no": 9,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x;  x=(3+4)%5-6,  则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "-4"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "先算括号 3+4=7，再 7%5=2，最后 2-6=-4，故 x=-4。"
+            },
+            {
+              "id": "9779-blank-7",
+              "no": 10,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2;z=++x+1; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "z=++x+1 中先执行 ++x 使 x 由 2 变为 3，再算 3+1=4 赋给 z；x 的值为 3。"
+            },
+            {
+              "id": "9779-blank-9",
+              "no": 11,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "执行下面两个语句,输出的结果是【1】,char c1=97,c2=98;printf(\"%d %c\",c1,c2);//字母a的ASCII码是97",
+              "blanks": [
+                {
+                  "ans": [
+                    "97 b"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "c1=97 按 %d 输出整数 97；c2=98 按 %c 输出对应字符 'b'；中间有空格，故结果为 97 b。"
+            },
+            {
+              "id": "9779-blank-10",
+              "no": 12,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "getchar()函数只能接收一个【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "字符"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "getchar() 函数从键盘输入缓冲区读取一个字符，只能接收单个字符。"
+            },
+            {
+              "id": "9779-blank-11",
+              "no": 13,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x和y均为int型变量,且x=1,y=2,则表达式1.0+x/y的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1.0",
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "x/y 两边都是整型，执行整除 1/2=0；再算 1.0+0=1.0（填 1.0 或 1 均可）。"
+            },
+            {
+              "id": "9779-blank-12",
+              "no": 14,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int a=1,b=2,c=3;  执行语句a += b *= c;后a的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "7"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "a += b *= c 从右向左：b=b*c=2*3=6，a=a+b=1+6=7。"
+            },
+            {
+              "id": "9779-blank-13",
+              "no": 15,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知x=3,y=2,则表达式x*=y+8的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "30"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "x *= y+8 等价于 x=x*(y+8)=3*(2+8)=30。"
+            },
+            {
+              "id": "9779-blank-14",
+              "no": 16,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设 x 的值为15,n 的值为2,则表达式 x%=(n+3) 运算后 x 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "x%=(n+3) 即 x=x%(2+3)=15%5=0。"
+            },
+            {
+              "id": "9779-blank-15",
+              "no": 17,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=13,b=6,  a/b的十进制数值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "a、b 均为整型，a/b 执行整数除法，13/6 商为 2，余数舍去，值为 2。"
+            },
+            {
+              "id": "9779-blank-16",
+              "no": 18,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x的值为15,n的值为2,则表达式x%=(n+=3)运算后x的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "先算括号 n+=3 得 n=2+3=5；再 x=x%5=15%5=0。"
+            },
+            {
+              "id": "9779-blank-17",
+              "no": 19,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设 int x=1/4;则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "1 和 4 都是整型，1/4 整除结果为 0，故 x=0。"
+            },
+            {
+              "id": "9779-blank-18",
+              "no": 20,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "表达式 i++ 相当于表达式【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "i=i+1",
+                    "i=1+i"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "i++ 是后置自增，使用 i 的原值后使 i 自增 1，相当于 i=i+1。"
+            },
+            {
+              "id": "9779-blank-19",
+              "no": 21,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "输入整型变量a的值. int a; scanf(\"%d\",【1】);",
+              "blanks": [
+                {
+                  "ans": [
+                    "&a"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "scanf 读入整型变量需要用取地址符 & 取得变量 a 的地址，故填 &a。"
+            },
+            {
+              "id": "9779-blank-21",
+              "no": 22,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "执行下列语句的结果是【1】,a=3;printf(\"%d,\",++a);printf(\"%d\",a++);",
+              "blanks": [
+                {
+                  "ans": [
+                    "4,4",
+                    "4 , 4"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "a=3；++a 先自增为 4 再输出 4；a++ 先输出当前值 4 再自增为 5。故输出 4,4。"
+            },
+            {
+              "id": "9779-blank-22",
+              "no": 23,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若a是int型变量,则计算表达式 a=25/3%3 后a的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "25/3 整除为 8，8%3=2，故 a=2。"
+            },
+            {
+              "id": "9779-blank-23",
+              "no": 24,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=13,b=6,  a%b的十进制数值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "a%b 求 13 除以 6 的余数，13=6×2+1，余数为 1。"
+            },
+            {
+              "id": "9779-blank-24",
+              "no": 25,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x;  x=3*4%-5/6,  则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "3*4%-5/6 按从左到右：3*4=12，12%-5=2（余数符号随被除数），2/6=0，故 x=0。"
+            },
+            {
+              "id": "9779-blank-25",
+              "no": 26,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若 char w,int x,float y,double z;则表达式w*x+z-y的结果为【1】类型.",
+              "blanks": [
+                {
+                  "ans": [
+                    "double",
+                    "双精度"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "char 与 int 运算结果提升为 int，再与 double 型 z 运算、并减去 float 型 y，最终类型提升为 double（双精度型）。"
+            },
+            {
+              "id": "9779-blank-26",
+              "no": 27,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2;z=x++-1; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "z=x++-1 中先取 x 的原值 2 参与运算，z=1；随后 x 自增为 3，故 x=3。"
+            },
+            {
+              "id": "9779-blank-27",
+              "no": 28,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2;x*=y=z=4; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "8"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "x*=y=z=4 从右向左：z=4，y=4，x=x*4=2*4=8。"
+            },
+            {
+              "id": "9779-blank-29",
+              "no": 29,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 i=5.6;写出语句 a=(int)i; 执行后变量 i 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "5.6"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "(int)i 只是把 i 的值强制转换为整型 5 赋给 a，i 本身的类型和值不变，仍为 5.6。"
+            },
+            {
+              "id": "9779-blank-30",
+              "no": 30,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设 x 的值为15,n 的值为2,则表达式 x*=n+3 运算后 x 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "75"
+                  ]
+                }
+              ],
+              "paperNo": "9779",
+              "explain": "x*=n+3 等价于 x=x*(2+3)=15*5=75。"
+            },
+            {
+              "id": "9787-blank-31",
+              "no": 31,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设k=(a=2,b=3,a*b),则k 的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "k=(a=2,b=3,a*b) 是逗号表达式，值为最后一个式子 a*b=2×3=6，故 k=6。"
+            },
+            {
+              "id": "9788-blank-32",
+              "no": 32,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "逗号表达式(a=3*5，a*4)，a+5的值为【1】。",
+              "blanks": [
+                {
+                  "ans": [
+                    "20"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "逗号表达式从左到右：a=3*5 得 a=15；a*4=60；最后 a+5=15+5=20，故整个表达式值为 20。"
+            },
+            {
+              "id": "9780-blank-8",
+              "no": 33,
+              "score": 1.5,
+              "origNo": "662",
+              "difficulty": "较难",
+              "chapterTag": "第15章",
+              "type": "blank",
+              "stem": "int x=2;z=-x+++1; 则z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "-1"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-11",
+              "no": 34,
+              "score": 1.5,
+              "origNo": "663",
+              "difficulty": "中",
+              "chapterTag": "第15章",
+              "type": "blank",
+              "stem": "int x=2;z=++x+1; 则z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "4"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-20",
+              "no": 35,
+              "score": 1.5,
+              "origNo": "656",
+              "difficulty": "较难",
+              "chapterTag": "第14章",
+              "type": "blank",
+              "stem": "int x;  x=-3+4%-5*3,  则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "9"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-22",
+              "no": 36,
+              "score": 1.5,
+              "origNo": "653",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "blank",
+              "stem": "int x;  x=-3+4*5-6,  则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "11"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-23",
+              "no": 37,
+              "score": 1.5,
+              "origNo": "1135",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "blank",
+              "stem": "已知 i=5,写出语句 a=i++; 执行后整型变量a的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "5"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-25",
+              "no": 38,
+              "score": 1.5,
+              "origNo": "659",
+              "difficulty": "中",
+              "chapterTag": "第15章",
+              "type": "blank",
+              "stem": "int x=2;z=x++-1; 则z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-26",
+              "no": 39,
+              "score": 1.5,
+              "origNo": "1143",
+              "difficulty": "中",
+              "chapterTag": "第16章",
+              "type": "blank",
+              "stem": "在C语言中,格式输入操作是由库函数【1】完成的,格式输出操作是由库函数【2】完成的.",
+              "blanks": [
+                {
+                  "ans": [
+                    "scanf"
+                  ]
+                },
+                {
+                  "ans": [
+                    "printf"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-blank-29",
+              "no": 40,
+              "score": 1.5,
+              "origNo": "661",
+              "difficulty": "较难",
+              "chapterTag": "第15章",
+              "type": "blank",
+              "stem": "int x=2;z=-x+++1; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9780"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断",
+          "tip": "共 5 题 · 5.0 分",
+          "questions": [
+            {
+              "id": "9773-judge-1",
+              "no": 1,
+              "score": 1,
+              "type": "judge",
+              "stem": "语句scanf(\"%7.2f\",&a);是一个合法的scanf函数。",
+              "answer": "N",
+              "paperNo": "9773",
+              "explain": "错。scanf 的格式说明中可以指定宽度（如 %7f），但不能指定小数位数，%7.2f 不是合法的 scanf 格式。"
+            },
+            {
+              "id": "9773-judge-4",
+              "no": 2,
+              "score": 1,
+              "type": "judge",
+              "stem": "表达式 (j=3, j++) 的值是4.",
+              "answer": "N",
+              "paperNo": "9773",
+              "explain": "错。逗号表达式的值为最后一个表达式的值，j++ 的值是自增前的 3，整个表达式值为 3，运算后 j 变为 4。"
+            },
+            {
+              "id": "9773-judge-6",
+              "no": 3,
+              "score": 1,
+              "type": "judge",
+              "stem": "若有定义和语句： int a;char c;float f;scanf(\"%d,%c,%f\",&a,&c,&f); 若通过键盘输入： 10,A,12.5,则a=10,c='A',f=12.5.",
+              "answer": "Y",
+              "paperNo": "9773",
+              "explain": "对。格式串中 %d、%c、%f 之间用逗号分隔，输入 10,A,12.5 时恰好匹配，a=10、c='A'、f=12.5。"
+            },
+            {
+              "id": "9773-judge-10",
+              "no": 4,
+              "score": 1,
+              "type": "judge",
+              "stem": "x*=y+8 等价于 x=x*(y+8)。",
+              "answer": "Y",
+              "paperNo": "9773",
+              "explain": "对。复合赋值运算符的优先级很低，x*=y+8 等价于 x=x*(y+8)，右侧整体参与运算。"
+            },
+            {
+              "id": "9775-judge-10",
+              "no": 5,
+              "score": 1,
+              "type": "judge",
+              "stem": "a=(b=4)+(c=6) 是一个合法的赋值表达式。",
+              "answer": "Y",
+              "paperNo": "9775",
+              "explain": "对。括号内 b=4、c=6 是合法赋值表达式，整体 a=(b=4)+(c=6) 也是合法的赋值表达式。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "三、单选",
+          "tip": "共 37 题 · 37.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-1",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "C 语言中以下几种运算符的优先次序（）的排列是正确的。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "由高到低为:!,&&,||,算术运算符,赋值运算符"
+                },
+                {
+                  "key": "B",
+                  "text": "由高到低为:!,算术运算符,关系运算符,&&,||,赋值运算符"
+                },
+                {
+                  "key": "C",
+                  "text": "由高到低为:算术运算符,关系运算符,赋值运算符,!,&&,||"
+                },
+                {
+                  "key": "D",
+                  "text": "由高到低为:算术运算符,关系运算符,!,&&,||,赋值运算符"
+                }
+              ],
+              "answer": "B",
+              "explain": "优先级由高到低为：逻辑非 ! → 算术运算符 → 关系运算符 → 逻辑与 && → 逻辑或 || → 赋值运算符。A 把 && 排在算术运算符之前；C 把赋值运算符排得太高；D 把 ! 放到了关系运算符之后，均错误。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-11",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "若变量已正确定义并赋值，下面符合C语言语法的表达式是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a:=b+1"
+                },
+                {
+                  "key": "B",
+                  "text": "a=b=c+2"
+                },
+                {
+                  "key": "C",
+                  "text": "int 18.5%3"
+                },
+                {
+                  "key": "D",
+                  "text": "a=a+7=c+b"
+                }
+              ],
+              "answer": "B",
+              "explain": "a=b=c+2 是连续赋值，赋值从右向左结合，语法正确。A 中 := 不是 C 的运算符；C 把类型名和变量定义混入表达式且 % 不能用于小数；D 中 a+7 是表达式不能作左值。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-26",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下运算符中，优先级最高的运算符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "||"
+                },
+                {
+                  "key": "B",
+                  "text": "%"
+                },
+                {
+                  "key": "C",
+                  "text": "!"
+                },
+                {
+                  "key": "D",
+                  "text": "=="
+                }
+              ],
+              "answer": "C",
+              "explain": "单目逻辑非 ! 优先级最高，其次是算术运算符 %，然后是关系运算符 ==，最后是逻辑或 ||。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-3",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "在C语言中，要求运算数必须是整型的运算符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "^"
+                },
+                {
+                  "key": "B",
+                  "text": "%"
+                },
+                {
+                  "key": "C",
+                  "text": "!"
+                },
+                {
+                  "key": "D",
+                  "text": ">"
+                }
+              ],
+              "answer": "B",
+              "explain": "取余运算符 % 要求两个操作数都是整型；! 和 > 可以作用于实型数据。按题意选 B。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-9",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "若变量已正确定义,执行语句scanf(\"%d,%d,%d \",&k1,&k2,&k3);时,___是正确的输入",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2030,40"
+                },
+                {
+                  "key": "B",
+                  "text": "20 30 40"
+                },
+                {
+                  "key": "C",
+                  "text": "20, 30 40"
+                },
+                {
+                  "key": "D",
+                  "text": "20,30,40"
+                }
+              ],
+              "answer": "D",
+              "explain": "格式串「%d,%d,%d」中三个 %d 之间都有逗号，输入时必须用逗号分隔三个整数，故 20,30,40 正确。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-24",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "设a为整型变量，初值为12，执行完语句a+=a-=a*a后，a的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "552"
+                },
+                {
+                  "key": "B",
+                  "text": "144"
+                },
+                {
+                  "key": "C",
+                  "text": "264"
+                },
+                {
+                  "key": "D",
+                  "text": "-264"
+                }
+              ],
+              "answer": "D",
+              "explain": "a=12，先算最内层 a*a=144；a-=144 得 a=12-144=-132；再 a+=a 即 a=-132+(-132)=-264。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-16",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列表达式中，可作为C合法表达式的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "[3,2,1,0]"
+                },
+                {
+                  "key": "B",
+                  "text": "(3,2,1,0)"
+                },
+                {
+                  "key": "C",
+                  "text": "3=2=1=0"
+                },
+                {
+                  "key": "D",
+                  "text": "3/2/1/0"
+                }
+              ],
+              "answer": "B",
+              "explain": "(3,2,1,0) 是合法的逗号表达式，值为最后一个式子 0。A 用方括号不是表达式；C 中 3 是常量，不能作赋值号左值；D 中最后一步除以 0 非法。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-23",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "已知字符'A'的ASCⅡ代码值是65,字符变量c1的值是'A',c2的值是'D'.执行语句printf(\"%d,%d\",c1,c2-2);后,输出结果是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "A,B"
+                },
+                {
+                  "key": "B",
+                  "text": "A,68"
+                },
+                {
+                  "key": "C",
+                  "text": "65,66"
+                },
+                {
+                  "key": "D",
+                  "text": "65,68"
+                }
+              ],
+              "answer": "C",
+              "explain": "%d 按十进制整数输出字符变量的 ASCII 码：c1='A' 输出 65；c2='D' 的码值为 68，c2-2=66，故输出 65,66。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9779-choice-5",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "执行下列语句后，a和b的值分别为（）。 int a,b; a=1+'a'; b=2+7%-4-'A';",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-63,-64"
+                },
+                {
+                  "key": "B",
+                  "text": "98,-60"
+                },
+                {
+                  "key": "C",
+                  "text": "1,-60"
+                },
+                {
+                  "key": "D",
+                  "text": "79,78"
+                }
+              ],
+              "answer": "B",
+              "explain": "a=1+'a'=1+97=98；b=2+7%-4-'A'，先算 7%-4=3，再从左到右 2+3-65=-60。故 a=98，b=-60。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-6",
+              "no": 10,
+              "score": 1,
+              "type": "choice",
+              "stem": "已知字母a的ASCII十进制代码为97，则执行下列语句后的输出结果为（）。 char a='a';  a--; printf(\"%d,%c\\n\",a+'2'-'0',a+'3'-'0');",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "b,c"
+                },
+                {
+                  "key": "B",
+                  "text": "a--运算不合法,故有语法错"
+                },
+                {
+                  "key": "C",
+                  "text": "98,c"
+                },
+                {
+                  "key": "D",
+                  "text": "格式描述和输出项不匹配,输出无定值"
+                }
+              ],
+              "answer": "C",
+              "explain": "a='a'=97，a-- 后 a=96。a+'2'-'0'=96+50-48=98，按 %d 输出 98；a+'3'-'0'=96+51-48=99，按 %c 输出字符 99 即 'c'。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-7",
+              "no": 11,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列程序的输出结果是（）。 main() {char c1=97,c2=98; printf(\"%d %c\",c1,c2); }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "97 98"
+                },
+                {
+                  "key": "B",
+                  "text": "97 b"
+                },
+                {
+                  "key": "C",
+                  "text": "a 98"
+                },
+                {
+                  "key": "D",
+                  "text": "a b"
+                }
+              ],
+              "answer": "B",
+              "explain": "c1=97 按 %d 输出 97；c2=98 按 %c 输出 ASCII 码 98 对应的字符 'b'，故输出 97 b。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-9",
+              "no": 12,
+              "score": 1,
+              "type": "choice",
+              "stem": "设变量a是整型，f是实型，i是双精度型，则表达式10+'a'+i*f值的 数据类型为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int"
+                },
+                {
+                  "key": "B",
+                  "text": "float"
+                },
+                {
+                  "key": "C",
+                  "text": "double"
+                },
+                {
+                  "key": "D",
+                  "text": "不确定"
+                }
+              ],
+              "answer": "C",
+              "explain": "10+'a' 为 int 型，i 为 double 型，i*f 结果提升为 double，再相加结果仍为 double 型。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-10",
+              "no": 13,
+              "score": 1,
+              "type": "choice",
+              "stem": "设有说明:char c; int x; double z;则表达式c*x+z值的数据类型为",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "float"
+                },
+                {
+                  "key": "B",
+                  "text": "int"
+                },
+                {
+                  "key": "C",
+                  "text": "char"
+                },
+                {
+                  "key": "D",
+                  "text": "double"
+                }
+              ],
+              "answer": "D",
+              "explain": "c*x 中 char 与 int 都提升为 int，结果为 int；再加上 double 型 z，结果自动提升为 double。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-12",
+              "no": 14,
+              "score": 1,
+              "type": "choice",
+              "stem": "若变量已正确定义且 k 的值是 4,计算表达式 ( j =4, k--) 后,j和k的值为",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "j=3, k=3"
+                },
+                {
+                  "key": "B",
+                  "text": "j=3, k=4"
+                },
+                {
+                  "key": "C",
+                  "text": "j=4, k=4"
+                },
+                {
+                  "key": "D",
+                  "text": "j=4, k=3"
+                }
+              ],
+              "answer": "D",
+              "explain": "逗号表达式从左到右：先 j=4，j 变为 4；再算 k--，表达式值为 k 的原值 4，随后 k 自减为 3。故 j=4，k=3。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-18",
+              "no": 15,
+              "score": 1,
+              "type": "choice",
+              "stem": "设变量定义为\"int a, b;\",执行下列语句时,输入_____,则a和b的值都是10. scanf(\"a=%d, b=%d\",&a, &b);",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "10 10"
+                },
+                {
+                  "key": "B",
+                  "text": "10, 10"
+                },
+                {
+                  "key": "C",
+                  "text": "a=10  b=10"
+                },
+                {
+                  "key": "D",
+                  "text": "a=10, b=10"
+                }
+              ],
+              "answer": "D",
+              "explain": "格式串为 a=%d, b=%d，输入时必须原样写出 a=、逗号、空格和 b=，因此应输入 a=10, b=10。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-19",
+              "no": 16,
+              "score": 1,
+              "type": "choice",
+              "stem": "若变量均已正确定义并赋值,以下合法的C语言赋值语句是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "x=n/2.5;"
+                },
+                {
+                  "key": "B",
+                  "text": "x==5;"
+                },
+                {
+                  "key": "C",
+                  "text": "x+n=I;"
+                },
+                {
+                  "key": "D",
+                  "text": "5=x=4+1;"
+                }
+              ],
+              "answer": "A",
+              "explain": "x=n/2.5; 是合法赋值语句。B 中 == 是关系运算不是赋值；C 中 x+n 是表达式不能作左值；D 中 5 是常量不能作左值。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-22",
+              "no": 17,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下运算符中，优先级最高的运算符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "*="
+                },
+                {
+                  "key": "B",
+                  "text": ">="
+                },
+                {
+                  "key": "C",
+                  "text": "(类型)"
+                },
+                {
+                  "key": "D",
+                  "text": "+"
+                }
+              ],
+              "answer": "C",
+              "explain": "单目逻辑非 ! 优先级最高，其次是算术运算符 %，然后是关系运算符 ==，最后是逻辑或 ||。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-24",
+              "no": 18,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有以下程序： main() { int k=2,i=2,m; m=(k+=i*=k); printf(\"%d,%d\\n\",m,i); } 执行后的输出结果是______。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "8，6"
+                },
+                {
+                  "key": "B",
+                  "text": "8，3"
+                },
+                {
+                  "key": "C",
+                  "text": "6，4"
+                },
+                {
+                  "key": "D",
+                  "text": "7，4"
+                }
+              ],
+              "answer": "C",
+              "explain": "m=(k+=i*=k)：先算 i*=k 即 i=i*k=2*2=4，值为 4；再 k+=4 得 k=2+4=6；m=6。最后 i=4，m=6，输出 6,4。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-25",
+              "no": 19,
+              "score": 1,
+              "type": "choice",
+              "stem": "若以下变量均是整型，且num=sum=7;则计算表达式sum=num++, sum++,++num后sum的值为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "7"
+                },
+                {
+                  "key": "B",
+                  "text": "8"
+                },
+                {
+                  "key": "C",
+                  "text": "9"
+                },
+                {
+                  "key": "D",
+                  "text": "10"
+                }
+              ],
+              "answer": "B",
+              "explain": "逗号表达式从左到右依次执行：sum=num++（num 原值 7 赋给 sum，sum=7，num=8）；sum++（sum=8）；++num（num=9）。最终 sum=8。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-28",
+              "no": 20,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下不符合C语言语法的赋值语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "j++;"
+                },
+                {
+                  "key": "B",
+                  "text": "j=j=5;"
+                },
+                {
+                  "key": "C",
+                  "text": "k=2*4,k*4;"
+                },
+                {
+                  "key": "D",
+                  "text": "y=float(j);"
+                }
+              ],
+              "answer": "D",
+              "explain": "y=float(j); 中把类型名当函数名使用是错误的，正确强制类型转换写法为 y=(float)j;。A 自增运算、B 连续赋值、C 逗号表达式均为合法语句。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-30",
+              "no": 21,
+              "score": 1,
+              "type": "choice",
+              "stem": "若a为int类型，且其值为3，则执行完表达式a+=a-=a*a后，a的 值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-3"
+                },
+                {
+                  "key": "B",
+                  "text": "9"
+                },
+                {
+                  "key": "C",
+                  "text": "-12"
+                },
+                {
+                  "key": "D",
+                  "text": "6"
+                }
+              ],
+              "answer": "C",
+              "explain": "a=3，先算 a*a=9；a-=9 得 a=3-9=-6；再 a+=(-6) 得 a=-6+(-6)=-12。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-31",
+              "no": 22,
+              "score": 1,
+              "type": "choice",
+              "stem": "若已定义x和y为double类型，则表达式x=1,y=x+3/2 的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "1"
+                },
+                {
+                  "key": "B",
+                  "text": "2"
+                },
+                {
+                  "key": "C",
+                  "text": "2.0"
+                },
+                {
+                  "key": "D",
+                  "text": "2.5"
+                }
+              ],
+              "answer": "C",
+              "explain": "逗号表达式值为最后一个式子 y=x+3/2 的值。x=1，3/2 整除得 1，y=1+1=2，由于 y 是 double 型，输出为 2.0。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-32",
+              "no": 23,
+              "score": 1,
+              "type": "choice",
+              "stem": "设有 int x=11; 则表达式 (x++ * 1/3) 的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "4"
+                },
+                {
+                  "key": "C",
+                  "text": "11"
+                },
+                {
+                  "key": "D",
+                  "text": "12"
+                }
+              ],
+              "answer": "A",
+              "explain": "(x++ * 1/3)：x++ 取原值 11 参与运算，11*1=11，11/3 整除得 3，故表达式值为 3，运算后 x=12。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-34",
+              "no": 24,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下符合C语言语法的赋值表达式是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "d=9+e+f=d+9"
+                },
+                {
+                  "key": "B",
+                  "text": "d=9+e,f=d+9"
+                },
+                {
+                  "key": "C",
+                  "text": "d=9+e,e++,d+9"
+                },
+                {
+                  "key": "D",
+                  "text": "d=9+e++=d+7"
+                }
+              ],
+              "answer": "B",
+              "explain": "B 中 d=9+e 是合法赋值，逗号后又是一个赋值 f=d+9，整体是合法表达式。A、D 中赋值号左边分别是 e+f、e++ 等表达式，非法；C 中 e++、d+9 构成逗号表达式，但不是赋值表达式。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-35",
+              "no": 25,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列程序的输出结果为（）。 main() {int m=7,n=4; float  a=38.4,b=6.4,x; x=m/2+n*a/b+1/2; printf(\"%f\\n\",x); }",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "27.000000"
+                },
+                {
+                  "key": "B",
+                  "text": "27.500000"
+                },
+                {
+                  "key": "C",
+                  "text": "28.000000"
+                },
+                {
+                  "key": "D",
+                  "text": "28.500000"
+                }
+              ],
+              "answer": "A",
+              "explain": "x=m/2+n*a/b+1/2：m/2 整除得 3；n*a/b 即 4*38.4/6.4=153.6/6.4=24.0；1/2 整除得 0；x=3+24.0+0=27.0，输出 27.000000。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-36",
+              "no": 26,
+              "score": 1,
+              "type": "choice",
+              "stem": "设a=12，且a定义为整型变量。执行语句a+=a-=a*=a;后a的值为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "12"
+                },
+                {
+                  "key": "B",
+                  "text": "144"
+                },
+                {
+                  "key": "C",
+                  "text": "0"
+                },
+                {
+                  "key": "D",
+                  "text": "132"
+                }
+              ],
+              "answer": "C",
+              "explain": "a=12，从右向左计算：先 a*=a 得 a=144；再 a-=a，即 a=144-144=0；最后 a+=a，即 a=0+0=0。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-37",
+              "no": 27,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列程序段的输出结果为（）。 float x=213.82631; printf(\"%3d\",(int)x);",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "213.82"
+                },
+                {
+                  "key": "B",
+                  "text": "213.83"
+                },
+                {
+                  "key": "C",
+                  "text": "213"
+                },
+                {
+                  "key": "D",
+                  "text": "3.8"
+                }
+              ],
+              "answer": "C",
+              "explain": "先算 (int)x 把 213.82631 截断取整为 213；再按 %3d 输出整数 213。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9779-choice-39",
+              "no": 28,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中运算对象必须是整型的运算符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "%="
+                },
+                {
+                  "key": "B",
+                  "text": "/"
+                },
+                {
+                  "key": "C",
+                  "text": "="
+                },
+                {
+                  "key": "D",
+                  "text": "〈="
+                }
+              ],
+              "answer": "A",
+              "explain": "%= 是求余赋值，两侧运算数都必须是整型；/ 和 = 可用于实型，<= 是关系运算，可用于实型。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9787-choice-2",
+              "no": 29,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列运算符中优先级最高的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "<"
+                },
+                {
+                  "key": "B",
+                  "text": "+"
+                },
+                {
+                  "key": "C",
+                  "text": "&&"
+                },
+                {
+                  "key": "D",
+                  "text": "!="
+                }
+              ],
+              "answer": "B",
+              "explain": "算术运算符 + 的优先级高于关系运算符 <、!= 和逻辑运算符 &&，故选 B。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-5",
+              "no": 30,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下关于运算符优先顺序的描述中正确的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "关系运算符<算术运算符<赋值运算符<逻辑运算符"
+                },
+                {
+                  "key": "B",
+                  "text": "逻辑运算符<关系运算符<算术运算符<赋值运算符"
+                },
+                {
+                  "key": "C",
+                  "text": "赋值运算符<逻辑运算符<关系运算符<算术运算符"
+                },
+                {
+                  "key": "D",
+                  "text": "算术运算符<关系运算符<赋值运算符<逻辑运算符"
+                }
+              ],
+              "answer": "C",
+              "explain": "运算符优先级由低到高：赋值运算符 < 逻辑运算符（&&、||）< 关系运算符 < 算术运算符，故选 C。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-6",
+              "no": 31,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下运算符中，优先级最高的运算符是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "="
+                },
+                {
+                  "key": "B",
+                  "text": "!="
+                },
+                {
+                  "key": "C",
+                  "text": "*(乘号)"
+                },
+                {
+                  "key": "D",
+                  "text": "()"
+                }
+              ],
+              "answer": "D",
+              "explain": "单目逻辑非 ! 优先级最高，其次是算术运算符 %，然后是关系运算符 ==，最后是逻辑或 ||。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9780-choice-5",
+              "no": 32,
+              "score": 1,
+              "origNo": "582",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "若有定义:int a=7;float x=2.5,y=4.7;\n则表达式x+a%3*(int)(x+y)%2/4的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2.500000"
+                },
+                {
+                  "key": "B",
+                  "text": "2.750000"
+                },
+                {
+                  "key": "C",
+                  "text": "3.500000"
+                },
+                {
+                  "key": "D",
+                  "text": "0.000000"
+                }
+              ],
+              "answer": "A",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-13",
+              "no": 33,
+              "score": 1,
+              "origNo": "504",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "执行以下程序段后，输出结果和a的值是（）。\nint a=10;\nprintf(\"%d\",a++);",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "10 和  10"
+                },
+                {
+                  "key": "B",
+                  "text": "10 和 11"
+                },
+                {
+                  "key": "C",
+                  "text": "11 和  10"
+                },
+                {
+                  "key": "D",
+                  "text": "11 和 11"
+                }
+              ],
+              "answer": "B",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-15",
+              "no": 34,
+              "score": 1,
+              "origNo": "3565",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "下列关于单目运算符++、--的叙述中正确的是______。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "它们的运算对象可以是任何变量和常量"
+                },
+                {
+                  "key": "B",
+                  "text": "它们的运算对象可以是char型变量和int型变量，但不能是float型变量"
+                },
+                {
+                  "key": "C",
+                  "text": "它们的运算对象可以是int型变量，但不能是double型变量和float型变量"
+                },
+                {
+                  "key": "D",
+                  "text": "它们的运算对象可以是char型变量、int型变量和float型变量"
+                }
+              ],
+              "answer": "D",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-19",
+              "no": 35,
+              "score": 1,
+              "origNo": "3138",
+              "difficulty": "中",
+              "chapterTag": "第15章",
+              "type": "choice",
+              "stem": "若int a=2,则执行完表达式a-=a+=a*a后,a的值是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-8"
+                },
+                {
+                  "key": "B",
+                  "text": "-4"
+                },
+                {
+                  "key": "C",
+                  "text": "-2"
+                },
+                {
+                  "key": "D",
+                  "text": "0"
+                }
+              ],
+              "answer": "D",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-20",
+              "no": 36,
+              "score": 1,
+              "origNo": "123",
+              "difficulty": "中",
+              "chapterTag": "第17章",
+              "type": "choice",
+              "stem": "执行下列程序后，其输出结果是（）。\nmain()\n{int  a=9;\n a+=a-=a+a;\n printf(\"%d\\n\",a);\n}",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "18"
+                },
+                {
+                  "key": "B",
+                  "text": "9"
+                },
+                {
+                  "key": "C",
+                  "text": "-18"
+                },
+                {
+                  "key": "D",
+                  "text": "-9"
+                }
+              ],
+              "answer": "C",
+              "paperNo": "9780"
+            },
+            {
+              "id": "9780-choice-34",
+              "no": 37,
+              "score": 1,
+              "origNo": "3089",
+              "difficulty": "中",
+              "chapterTag": "第14章",
+              "type": "choice",
+              "stem": "整型变量x=1,y=3,经下列计算后,x的值不等于6的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "x=(x=1+2,x*2)"
+                },
+                {
+                  "key": "B",
+                  "text": "x=y>2?6:5"
+                },
+                {
+                  "key": "C",
+                  "text": "x=9-(--y)-(y--)"
+                },
+                {
+                  "key": "D",
+                  "text": "x=y*4/2"
+                }
+              ],
+              "answer": "C",
+              "paperNo": "9780"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

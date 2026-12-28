@@ -1,0 +1,854 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch07",
+      "no": "07",
+      "name": "第七章 指针",
+      "group": "章节分卷",
+      "total": 35.5,
+      "declaredTotal": 35.5,
+      "desc": "填空9题 · 单选22题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 9 题 · 13.5 分",
+          "questions": [
+            {
+              "id": "9773-blank-6",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "在c程序中,只能给指针赋NULL值和【1】值.",
+              "blanks": [
+                {
+                  "ans": [
+                    "地址",
+                    "指针"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "指针变量存放的是地址，只能赋 NULL（空指针）或某个变量的地址值，不能赋普通整数或字符。"
+            },
+            {
+              "id": "9774-blank-5",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设变量定义为\"int x=3, *p=&x;\",设变量x的地址为2000,则*p=【1】,&(*p)=【2】(填数字)",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                },
+                {
+                  "ans": [
+                    "2000"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "*p 即变量 x 的值，为 3；&(*p) 就是 x 的地址 &x，已知为 2000。"
+            },
+            {
+              "id": "9775-blank-5",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若有定义:int a[3][2]={2,4,6,8,10,12};,则*(a[1]+1)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "8"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "二维数组 a[3][2] 按行存放：a[1] 是第二行首地址，a[1]+1 指向 a[1][1]，*(a[1]+1)=a[1][1]=8。"
+            },
+            {
+              "id": "9785-blank-16",
+              "no": 4,
+              "score": 1.5,
+              "origNo": "1558",
+              "difficulty": "较难",
+              "chapterTag": "第51章",
+              "type": "blank",
+              "stem": "执行以下程序段后, s的值是【1】int a[]={5,3,7,2,1,5,3,10},s=0,k;    for(k=0;k<8;k+=2)      s+=*(a+k);",
+              "blanks": [
+                {
+                  "ans": [
+                    "16"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "k 取 0、2、4、6，s=*(a+0)+*(a+2)+*(a+4)+*(a+6)=a[0]+a[2]+a[4]+a[6]=5+7+1+3=16。"
+            },
+            {
+              "id": "9785-blank-17",
+              "no": 5,
+              "score": 1.5,
+              "origNo": "1549",
+              "difficulty": "中",
+              "chapterTag": "第51章",
+              "type": "blank",
+              "stem": "若有以下定义和语句:      int a[4]={0,1,2,3},*p;      p=&a[2];      则*(--p)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "p=&a[2]；--p 使 p 先自减指向 a[1]，*(--p)=a[1]=1。"
+            },
+            {
+              "id": "9786-blank-5",
+              "no": 6,
+              "score": 1.5,
+              "origNo": "502",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "blank",
+              "stem": "执行语句char s[3]=\"ab\",*p;p=s;*(p+2)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "'\\0'",
+                    "\\0",
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "char s[3]=「ab」 中 s[0]='a'、s[1]='b'、s[2]=结束符；p=s，*(p+2)=s[2]，即空字符，填 0 或空字符。"
+            },
+            {
+              "id": "9786-blank-14",
+              "no": 7,
+              "score": 1.5,
+              "origNo": "324",
+              "difficulty": "中",
+              "chapterTag": "第51章",
+              "type": "blank",
+              "stem": "执行下列语句后,*(p+1)的值是【1】. char  s[3]=\"ab\",*p; p=s;",
+              "blanks": [
+                {
+                  "ans": [
+                    "b",
+                    "'b'"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "p=s 指向 s[0]，*(p+1)=s[1]='b'，填 b（或 'b'）。"
+            },
+            {
+              "id": "9786-blank-16",
+              "no": 8,
+              "score": 1.5,
+              "origNo": "540",
+              "difficulty": "较难",
+              "chapterTag": "第51章",
+              "type": "blank",
+              "stem": "若有以下定义和语句:  int a[5]={1,3,5,7,9},*p; p=&a[2];  则++(*p)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "p=&a[2] 指向 a[2]=5；++(*p) 使 a[2] 自增 1，值为 6。"
+            },
+            {
+              "id": "9786-blank-17",
+              "no": 9,
+              "score": 1.5,
+              "origNo": "1444",
+              "difficulty": "易",
+              "chapterTag": "第49章",
+              "type": "blank",
+              "stem": "指针是代表内存中的一个存储单元的【1】。",
+              "blanks": [
+                {
+                  "ans": [
+                    "地址"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "指针代表内存中一个存储单元的地址，指针变量中存放的是地址。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "二、单选",
+          "tip": "共 22 题 · 22.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-2",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "经过下列的语句 int j,a[10],*p;定义后，下列语句中合法的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "p=p+2;"
+                },
+                {
+                  "key": "B",
+                  "text": "p=a[5];"
+                },
+                {
+                  "key": "C",
+                  "text": "p=a[2]+2;"
+                },
+                {
+                  "key": "D",
+                  "text": "p=&(j+2);"
+                }
+              ],
+              "answer": "A",
+              "explain": "p 是指针变量，p=p+2 是指针加整数，类型合法。B、C 把整型值（a[5]、a[2]+2）直接赋给指针，类型不匹配；D 中 j+2 是表达式，不能取地址。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-10",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有定义：char  *p1,*p2,*p3,*p4,ch; 则不能正确赋值的程序语句为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "p1=&ch; scanf(\"%c\",p1);"
+                },
+                {
+                  "key": "B",
+                  "text": "p2=(char *)malloc(1);scanf(\"%c\",p2);"
+                },
+                {
+                  "key": "C",
+                  "text": "*p3=getchar();"
+                },
+                {
+                  "key": "D",
+                  "text": "p4=&ch;*p4=getchar();"
+                }
+              ],
+              "answer": "C",
+              "explain": "p3 定义后没有赋初值，是野指针，*p3=getchar() 会向未知地址写入数据，属于错误用法。A、B、D 都先让指针指向了合法存储单元（ch 或 malloc 分配的空间）。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-22",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列语句定义pf为指向float类型变量f的指针,_____是正确的.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "float  f, *pf = f;"
+                },
+                {
+                  "key": "B",
+                  "text": "float  f, *pf = &f;"
+                },
+                {
+                  "key": "C",
+                  "text": "float  *pf = &f, f;"
+                },
+                {
+                  "key": "D",
+                  "text": "float  f, pf"
+                }
+              ],
+              "answer": "B",
+              "explain": "float f, *pf=&f; 表示定义实型变量 f，同时定义指向 float 的指针 pf 并让它指向 f。A 中把 f 的值当地址；C 中 f 未定义就取地址；D 缺少指针定义形式。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-4",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "int (*p)[6]; 它的含义为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "具有6个元素的一维数组"
+                },
+                {
+                  "key": "B",
+                  "text": "定义了一个指向具有6个元素的一维数组的指针变量"
+                },
+                {
+                  "key": "C",
+                  "text": "指向整型指针变量"
+                },
+                {
+                  "key": "D",
+                  "text": "指向6个整数中的一个的地址"
+                }
+              ],
+              "answer": "B",
+              "explain": "int (*p)[6] 中 p 先与 * 结合，说明 p 是指针，指向一个含有 6 个 int 元素的一维数组，即数组指针。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-14",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "int a[10]={1,2,3,4,5,6,7,8};int *p;p=&a[5];p[-3]的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2"
+                },
+                {
+                  "key": "B",
+                  "text": "3"
+                },
+                {
+                  "key": "C",
+                  "text": "4"
+                },
+                {
+                  "key": "D",
+                  "text": "不一定"
+                }
+              ],
+              "answer": "B",
+              "explain": "p=&a[5]，p[-3] 等价于 *(p-3)，即 a[5-3]=a[2]=3。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-16",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "若已定义x为int类型变量，下列语句中说明指针变量p的正确语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int p=&x;"
+                },
+                {
+                  "key": "B",
+                  "text": "int *p=x;"
+                },
+                {
+                  "key": "C",
+                  "text": "int *p=&x;"
+                },
+                {
+                  "key": "D",
+                  "text": "*p=*x;"
+                }
+              ],
+              "answer": "C",
+              "explain": "定义指向整型变量 x 的指针应写 int *p=&x;。A 缺少 *；B 把 x 的值赋给指针；D 中 *x 不是合法表达式。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-26",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有如下定义和语句,且0<=i<5,下面(    )是对数值为3数组元素的引用 int a[]={1,2,3,4,5},*p,i; p=a;",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "*(a+2)"
+                },
+                {
+                  "key": "B",
+                  "text": "a[p-3]"
+                },
+                {
+                  "key": "C",
+                  "text": "p+2"
+                },
+                {
+                  "key": "D",
+                  "text": "a+3"
+                }
+              ],
+              "answer": "A",
+              "explain": "数组 a={1,2,3,4,5}，下标从 0 开始，数值 3 是 a[2]。*(a+2) 等价于 a[2]=3；B 中 p 未赋值且下标非法；C、D 得到的是地址。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-10",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有int a[10]={0,1,2,3,4,5,6,7,8,9},*p=a;则输出结果不为5 的语句为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "printf(\"%d\",*(a+5));"
+                },
+                {
+                  "key": "B",
+                  "text": "printf(\"%d\",p[5]);"
+                },
+                {
+                  "key": "C",
+                  "text": "printf(\"%d\",*(p+5));"
+                },
+                {
+                  "key": "D",
+                  "text": "printf(\"%d\",*p[5]);"
+                }
+              ],
+              "answer": "D",
+              "explain": "p=a 使 p 指向 a[0]。A、B、C 分别是 *(a+5)、p[5]、*(p+5)，都等价于 a[5]=5；D 中 p[5] 已经是整型值 a[5]，不能再对它使用 * 解引用，写法错误。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-17",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "设有说明int (*ptr)[M];其中标识符ptr是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "M个指向整型变量的指针"
+                },
+                {
+                  "key": "B",
+                  "text": "指向M个整型变量的函数指针"
+                },
+                {
+                  "key": "C",
+                  "text": "一个指向具有M个整型元素的一维数组的指针"
+                },
+                {
+                  "key": "D",
+                  "text": "具有M个指针元素的一维指针数组，每个元素都只能指向整型量"
+                }
+              ],
+              "answer": "C",
+              "explain": "int (*ptr)[M] 中括号先与 * 结合，ptr 是指针，指向含有 M 个整型元素的一维数组，属于数组指针。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-27",
+              "no": 10,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有说明:int i, j=2,*p=&i;,则能完成i=j赋值功能的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "i=*p;"
+                },
+                {
+                  "key": "B",
+                  "text": "*p=*&j;"
+                },
+                {
+                  "key": "C",
+                  "text": "i=&j;"
+                },
+                {
+                  "key": "D",
+                  "text": "i=**p;"
+                }
+              ],
+              "answer": "B",
+              "explain": "p=&i 使 *p 就是 i。*p=*&j 中 *&j 等价于 j，因此该语句等价于 i=j。A 是 i=i；C 把地址赋给整型 i，类型错误；D 中 **p 非法。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9785-choice-29",
+              "no": 11,
+              "score": 1,
+              "origNo": "3099",
+              "difficulty": "较难",
+              "chapterTag": "第51章",
+              "type": "choice",
+              "stem": "若有以下定义和语句:\nint  a[10]={1,2,3,4,5,6,7,8,9,10}, *p=a;\n不能表示a数组元素的表达式是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "*p"
+                },
+                {
+                  "key": "B",
+                  "text": "a[9]"
+                },
+                {
+                  "key": "C",
+                  "text": "*p++"
+                },
+                {
+                  "key": "D",
+                  "text": "a[*p-a]"
+                }
+              ],
+              "answer": "D",
+              "explain": "A 中 *p 即 a[0]=1；B 中 a[9] 是数组元素；C 中 *p++ 先取 *p 即 a[0]，都是数组元素。D 中 *p=a[0]=1，*p-a 是用整数 1 减去数组首地址，类型不合法，不能表示数组元素。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-31",
+              "no": 12,
+              "score": 1,
+              "origNo": "709",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "若定义:int a=511,*b=&a;, 则printf(\"%d\\n\",*b);的输出结果为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "无确定值"
+                },
+                {
+                  "key": "B",
+                  "text": "a的地址"
+                },
+                {
+                  "key": "C",
+                  "text": "512"
+                },
+                {
+                  "key": "D",
+                  "text": "511"
+                }
+              ],
+              "answer": "D",
+              "explain": "b=&a 使指针 b 指向 a，*b 就是 a 的值，即 511。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-32",
+              "no": 13,
+              "score": 1,
+              "origNo": "704",
+              "difficulty": "中",
+              "chapterTag": "第49章",
+              "type": "choice",
+              "stem": "变量的指针，其含义是指该变量的（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "值"
+                },
+                {
+                  "key": "B",
+                  "text": "地址"
+                },
+                {
+                  "key": "C",
+                  "text": "名"
+                },
+                {
+                  "key": "D",
+                  "text": "一个标志"
+                }
+              ],
+              "answer": "B",
+              "explain": "变量的指针就是该变量在内存中的地址，指针变量用来存放这个地址。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-33",
+              "no": 14,
+              "score": 1,
+              "origNo": "3167",
+              "difficulty": "较易",
+              "chapterTag": "第49章",
+              "type": "choice",
+              "stem": "下列关于指针定义的描述,___________是错误的",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "指针是一种变量,该变量用来存放某个变量的地址值的"
+                },
+                {
+                  "key": "B",
+                  "text": "指针是一种变量,该变量用来存放某个变量的值"
+                },
+                {
+                  "key": "C",
+                  "text": "指针变量的类型与它所指向的变量类型一致"
+                },
+                {
+                  "key": "D",
+                  "text": "指针变量的命名规则与标识符相同"
+                }
+              ],
+              "answer": "B",
+              "explain": "指针是一种专门存放变量地址的变量，而不是存放变量的值，故 B 错误；A、C、D 的描述正确。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-34",
+              "no": 15,
+              "score": 1,
+              "origNo": "194",
+              "difficulty": "中",
+              "chapterTag": "第51章",
+              "type": "choice",
+              "stem": "若有下列定义，则对a数组元素地址的正确引用是（）。\nint a[5],*p=a;",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "&a[5]"
+                },
+                {
+                  "key": "B",
+                  "text": "p+2"
+                },
+                {
+                  "key": "C",
+                  "text": "a++"
+                },
+                {
+                  "key": "D",
+                  "text": "&a"
+                }
+              ],
+              "answer": "B",
+              "explain": "p=a 使 p 指向 a[0]，p+2 表示 a[2] 的地址，是数组元素地址。A 中 &a[5] 越界；C 中数组名 a 不能被修改；D 中 &a 是整个数组的地址（类型为 int(*)[5]），不是某一个元素的地址。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-35",
+              "no": 16,
+              "score": 1,
+              "origNo": "188",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "两个指针变量不可以（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "相加"
+                },
+                {
+                  "key": "B",
+                  "text": "比较"
+                },
+                {
+                  "key": "C",
+                  "text": "相减"
+                },
+                {
+                  "key": "D",
+                  "text": "指向同一地址"
+                }
+              ],
+              "answer": "A",
+              "explain": "两个指针变量可以比较大小、可以相减（求间隔元素个数）、可以指向同一地址；但两个地址相加没有实际意义，C 语言不允许指针相加。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-38",
+              "no": 17,
+              "score": 1,
+              "origNo": "702",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "对于基本类型相同的两个指针变量之间，不能进行的运算是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "<"
+                },
+                {
+                  "key": "B",
+                  "text": "="
+                },
+                {
+                  "key": "C",
+                  "text": "+"
+                },
+                {
+                  "key": "D",
+                  "text": "-"
+                }
+              ],
+              "answer": "C",
+              "explain": "同类型指针之间可以进行关系运算（<）、赋值（=）和相减（-），但不能进行加法（+）运算，指针相加没有意义。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-40",
+              "no": 18,
+              "score": 1,
+              "origNo": "3104",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "设变量定义为\"int x, *p=&x;\",则&(*p)相当于",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "p"
+                },
+                {
+                  "key": "B",
+                  "text": "*p"
+                },
+                {
+                  "key": "C",
+                  "text": "x"
+                },
+                {
+                  "key": "D",
+                  "text": "*(&x)"
+                }
+              ],
+              "answer": "A",
+              "explain": "p=&x 时，*p 就是 x，所以 &(*p) 就是 &x，即 p。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-41",
+              "no": 19,
+              "score": 1,
+              "origNo": "3125",
+              "difficulty": "较难",
+              "chapterTag": "第51章",
+              "type": "choice",
+              "stem": "若有定义int a[10],*p=a;,则p+5表示",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "元素a[5]的地址"
+                },
+                {
+                  "key": "B",
+                  "text": "元素a[5]的值"
+                },
+                {
+                  "key": "C",
+                  "text": "元素a[6]的地址"
+                },
+                {
+                  "key": "D",
+                  "text": "元素a[6]的值"
+                }
+              ],
+              "answer": "A",
+              "explain": "p=a 指向 a[0]，p+5 指向 a[5]，表示元素 a[5] 的地址，而不是它的值。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9786-choice-35",
+              "no": 20,
+              "score": 1,
+              "origNo": "712",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "若有说明:int n=2,*p=&n,*q=p;，则以下非法的赋值语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "p=q;"
+                },
+                {
+                  "key": "B",
+                  "text": "*p=*q;"
+                },
+                {
+                  "key": "C",
+                  "text": "n=*q;"
+                },
+                {
+                  "key": "D",
+                  "text": "p=n;"
+                }
+              ],
+              "answer": "D",
+              "explain": "p=n 是把整型变量 n 的值赋给指针变量 p，类型不匹配，非法。A 指针间赋值、B 通过指针赋值、C 把 *q 赋给 n 都合法。",
+              "paperNo": "9786"
+            },
+            {
+              "id": "9786-choice-38",
+              "no": 21,
+              "score": 1,
+              "origNo": "707",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "若有说明:int *p1,*p2,m=5,n;以下均是正确赋值语句的选项是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "p1=&m;p2=&p1"
+                },
+                {
+                  "key": "B",
+                  "text": "p1=&m;p2=&n;*p1=*p2;"
+                },
+                {
+                  "key": "C",
+                  "text": "p1=&m;p2=p1;"
+                },
+                {
+                  "key": "D",
+                  "text": "p1=&m;*p2=*p1;"
+                }
+              ],
+              "answer": "C",
+              "explain": "C 中 p1=&m 使 p1 指向 m，p2=p1 使 p2 也指向 m，都是合法赋值。A 中 p2=&p1 类型不匹配；B 中 *p2=*p1 时 p2 指向未初始化的 n，虽语法可过但使用不确定值；D 中 *p2 时 p2 未初始化，是野指针。",
+              "paperNo": "9786"
+            },
+            {
+              "id": "9786-choice-42",
+              "no": 22,
+              "score": 1,
+              "origNo": "207",
+              "difficulty": "中",
+              "chapterTag": "第50章",
+              "type": "choice",
+              "stem": "执行下列语句后的结果为（）。\nint x=3,y;\nint *px=&x;\ny=*px++;",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "x=3,y=4"
+                },
+                {
+                  "key": "B",
+                  "text": "x=3,y=3"
+                },
+                {
+                  "key": "C",
+                  "text": "x=4,y=4"
+                },
+                {
+                  "key": "D",
+                  "text": "x=3,y不知"
+                }
+              ],
+              "answer": "B",
+              "explain": "y=*px++ 先取 *px 的值（即 x=3）赋给 y，然后 px 自增指向下一个位置；x 本身未被修改，故 x=3，y=3。",
+              "paperNo": "9786"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

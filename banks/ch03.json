@@ -1,0 +1,1491 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch03",
+      "no": "03",
+      "name": "第三章 选择结构",
+      "group": "章节分卷",
+      "total": 97,
+      "declaredTotal": 97,
+      "desc": "填空48题 · 判断1题 · 单选24题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 48 题 · 72.0 分",
+          "questions": [
+            {
+              "id": "9773-blank-1",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式!a<e的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "先算 !a：a=10 非零，逻辑非得 0；再算 0<e，即 0<0，为假，所以整个表达式值为 0。"
+            },
+            {
+              "id": "9773-blank-9",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "假设所有变量都为整型,表达式(a=2,b=5,a>b?a++:b++,a+b)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "8"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "逗号表达式从左到右计算，整体值为最后一个式子 a+b。先 a=2、b=5；a>b 不成立，执行 b++（先取值 5 再自增为 6）；最后 a+b=2+6=8。"
+            },
+            {
+              "id": "9774-blank-2",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=y=z=2;x=y==z; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "先执行 x=y=z=2，使 x、y、z 都为 2；再执行 x=y==z，先判断 y==z 即 2==2，值为 1，赋给 x，故 x=1。"
+            },
+            {
+              "id": "9774-blank-8",
+              "no": 4,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=12,写出表达式 (0<a)&&(a<2) 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "a=12 时，0<a 为真（1），a<2 为假（0），1&&0=0。"
+            },
+            {
+              "id": "9775-blank-2",
+              "no": 5,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=4,y=z=2;z=x==(y=z); 则z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "先算括号内 y=z，把 z 的初值 2 赋给 y；再判断 x==2 即 4==2，为假，值为 0，赋给 z，故 z=0。"
+            },
+            {
+              "id": "9775-blank-9",
+              "no": 6,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "假设有条件 int x=1,y=2,z=3;则表达式z+=x>y?++x:++y的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "z += (x>y ? ++x : ++y)，x=1、y=2 时 x>y 为假，执行 ++y 得 y=3，条件表达式值为 3，z=3+3=6。"
+            },
+            {
+              "id": "9787-blank-1",
+              "no": 7,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x||y+z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "先算 y+z=3+4=7（非 0 为真），x=2 非 0 为真，两者逻辑或结果为 1。"
+            },
+            {
+              "id": "9787-blank-2",
+              "no": 8,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设a=3,b=4,c=5,则表达式!(a+b)+c-1&&b+c/2的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a+b=7，!7=0；0+c-1=0+5-1=4（真）；b+c/2=4+2=6（真）；4&&6 结果为 1。"
+            },
+            {
+              "id": "9787-blank-3",
+              "no": 9,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=2&&2||5>1,x的值 为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "2&&2 两边都是非 0，结果为 1；5>1 为真，1||1 结果为 1。"
+            },
+            {
+              "id": "9787-blank-4",
+              "no": 10,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式  a*b&&c  的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a*b=10*15=150（真），c=1（真），150&&1 结果为 1。"
+            },
+            {
+              "id": "9787-blank-5",
+              "no": 11,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "表达式3&&0 的值是【1】",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "3 为真，0 为假，真&&假 结果为 0。"
+            },
+            {
+              "id": "9787-blank-6",
+              "no": 12,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式!(x+y)>z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "x+y=5，!5=0；0>z 即 0>4 为假，结果为 0。"
+            },
+            {
+              "id": "9787-blank-7",
+              "no": 13,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "x=5,y=8时,c语言表达式5-2>=x-1<=y-2的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "先算关系运算：5-2>=x-1 即 3>=4，为假得 0；再算 0<=y-2 即 0<=6，为真得 1，表达式值为 1。"
+            },
+            {
+              "id": "9787-blank-8",
+              "no": 14,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=3,b=2,c=1;时,执行以下程序段后 c=【1】.  if(a>b)  a=b;  if(b>c) b=c; else c=b; c=a;",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a=3、b=2、c=1。if(a>b) 成立，a=b 得 a=2；if(b>c) 即 2>1 成立，b=c 得 b=1，else 不执行；最后 c=a=2。"
+            },
+            {
+              "id": "9787-blank-10",
+              "no": 15,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=3,b=2,c=1;时,执行以下程序段后 a=【1】.  if(a>b)  a=b;  if(b>c) b=c; else c=b; c=a;",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "执行过程同上：if(a>b) 后 a=2；if(b>c) 后 b=1；c=a 得 c=2。故 a=2。"
+            },
+            {
+              "id": "9787-blank-11",
+              "no": 16,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设a,b,c,t为整型变量,初值为a=3,b=4,c=5,执行完语句t=!(a+b)+c-1&&b+c/2 后,t的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a=3,b=4,c=5：!(a+b)=!7=0；0+c-1=4；b+c/2=4+2=6；4&&6 结果为 1，t=1。"
+            },
+            {
+              "id": "9787-blank-12",
+              "no": 17,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=13,b=6,  !a的十进制数值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a=13 非 0，!a 为 0。"
+            },
+            {
+              "id": "9787-blank-13",
+              "no": 18,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=1,b=2,c=3时,执行以下程序段后b=【1】.  if (a>c)  b=a;    a=c;    c=b;",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a=1、b=2、c=3：if(a>c) 即 1>3 不成立，跳过 b=a；接着 a=c 得 a=3；c=b 得 c=2。b 始终为 2。"
+            },
+            {
+              "id": "9787-blank-14",
+              "no": 19,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "c语言表达式!(4>=6)&&(3<=7)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "4>=6 为假得 0，!0=1；3<=7 为真得 1；1&&1 结果为 1。"
+            },
+            {
+              "id": "9787-blank-15",
+              "no": 20,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x+y>z&&y==z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "x+y>z 即 5>4 为真得 1；y==z 即 3==4 为假得 0；1&&0 结果为 0。"
+            },
+            {
+              "id": "9787-blank-16",
+              "no": 21,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "为了避免嵌套条件语句的二义性,C语言规定else与其前面最近的【1】语句配对.",
+              "blanks": [
+                {
+                  "ans": [
+                    "if"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "C 语言规定 else 总是与它前面最近的、尚未配对的 if 配对，以避免嵌套条件语句的二义性。"
+            },
+            {
+              "id": "9787-blank-17",
+              "no": 22,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "表达式18 && 53 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "18 和 53 都是非 0 值（真），真&&真 结果为 1。"
+            },
+            {
+              "id": "9787-blank-18",
+              "no": 23,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=62,表达式x>=60&&x<70||x==1的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "x>=60 即 62>=60 为真得 1，x<70 为真；先算 && 得 1，再与 x==1（假）逻辑或，1||0 结果为 1。"
+            },
+            {
+              "id": "9787-blank-20",
+              "no": 24,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "执行下列语句后,b 的十进制值是【1】. int x=240,y=15,b; char z='A'; b=(( x && y ) && ( z < 'a' ));",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "x&&y 即 240&&15 为真，'A'<'a'（65<97）为真，再相与结果为 1，故 b 的十进制值为 1。"
+            },
+            {
+              "id": "9787-blank-21",
+              "no": 25,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=1,b=2,c=3时,执行以下程序段后a=【1】.  if (a>c)  b=a;    a=c;    c=b;",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a=1、b=2、c=3：if(a>c) 即 1>3 不成立，不执行 b=a；接着 a=c 得 a=3；c=b 得 c=2。"
+            },
+            {
+              "id": "9787-blank-22",
+              "no": 26,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x+y&&x==y的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "x+y=5 非 0 为真；x==y 即 2==3 为假得 0；1&&0 结果为 0。"
+            },
+            {
+              "id": "9787-blank-23",
+              "no": 27,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=1,b=2,c=3时,执行以下程序段后c=【1】.  if (a>c)  b=a;    a=c;    c=b;",
+              "blanks": [
+                {
+                  "ans": [
+                    "2"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "if(a>c) 即 1>3 不成立，跳过 b=a；然后 a=c 得 a=3；c=b 得 c=2，故 c=2。"
+            },
+            {
+              "id": "9787-blank-24",
+              "no": 28,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式 a+b>10||a+b<0的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "a+b=25，25>10 为真得 1；25<0 为假得 0；1||0 结果为 1。"
+            },
+            {
+              "id": "9787-blank-25",
+              "no": 29,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=2,z=0; 则表达式x==y>z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9787",
+              "explain": "先算关系运算 >：y>z 即 2>0 为真得 1；再算 ==：x==1 即 2==1 为假，结果为 0。"
+            },
+            {
+              "id": "9788-blank-1",
+              "no": 30,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式c==b>e的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "先算 b>e 即 15>0 为真得 1；再算 c==1 即 1==1 为真，结果为 1。"
+            },
+            {
+              "id": "9788-blank-3",
+              "no": 31,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=2,表达式x>=60==1的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "先算 x>=60 即 2>=60 为假得 0；再算 0==1，为假，结果为 0。"
+            },
+            {
+              "id": "9788-blank-4",
+              "no": 32,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=72,表达式x=(x>=60)的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "先算括号内 x>=60 即 72>=60 为真得 1，再赋给 x，故表达式值为 1。"
+            },
+            {
+              "id": "9788-blank-5",
+              "no": 33,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式(c==b)>e的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "先算 c==b 即 1==15 为假得 0；再算 0>e 即 0>0 为假，结果为 0。"
+            },
+            {
+              "id": "9788-blank-6",
+              "no": 34,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x+y>!z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "!z 即 !4=0；x+y=5，5>0 为真，结果为 1。"
+            },
+            {
+              "id": "9788-blank-7",
+              "no": 35,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设a,b,t 为整型变量,初值为a=7,b=9,执行完语句t=(a>b)?a:b后,t 的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "9"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a=7、b=9，a>b 为假，条件表达式取冒号后的 b，t=9。"
+            },
+            {
+              "id": "9788-blank-9",
+              "no": 36,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=13,b=6,  a||b的十进制数值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a=13、b=6 都非 0（真），逻辑或结果为 1。"
+            },
+            {
+              "id": "9788-blank-10",
+              "no": 37,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x+y&&z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "x+y=5 非 0 为真，z=4 非 0 也为真，逻辑与结果为 1。"
+            },
+            {
+              "id": "9788-blank-11",
+              "no": 38,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=10,则表达式a++&&e++&&c++的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a++ 取 a=10 为真；e++ 取 e=10 为真；c++ 取 c=1 为真；三者相与结果为 1。"
+            },
+            {
+              "id": "9788-blank-12",
+              "no": 39,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=y=4,z=2;x=y==z; 则x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "先算 y==z 即 4==2，为假得 0，再赋给 x，故 x=0。"
+            },
+            {
+              "id": "9788-blank-13",
+              "no": 40,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式x+y>z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "x+y=5，5>z 即 5>4 为真，结果为 1。"
+            },
+            {
+              "id": "9788-blank-14",
+              "no": 41,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知a=13,b=6,  a&&b的十进制数值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a=13、b=6 都非 0，逻辑与结果为 1。"
+            },
+            {
+              "id": "9788-blank-15",
+              "no": 42,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设a=3,b=4,c=4,则表达式a+b>c&&b==c&&a||b+c&&b==c的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a+b=7>c=4 为真得 1；b==c 即 4==4 为真得 1；1&&1=1，再 &&a 得 1；b+c 非 0 且 b==c 为真也得 1；最后 1||1=1。"
+            },
+            {
+              "id": "9788-blank-16",
+              "no": 43,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "当a=3,b=2,c=1;时,执行以下程序段后 b=【1】.  if(a>b)  a=b;  if(b>c) b=c; else c=b; c=a;",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a=3、b=2、c=1。if(a>b) 成立，a=b 使 a=2；if(b>c) 即 2>1 成立，b=c 使 b=1，else 不执行；最后 c=a=2。故 b=1。"
+            },
+            {
+              "id": "9788-blank-17",
+              "no": 44,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "int x=2,y=3,z=4; 则表达式!x+y>z的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "!x 即 !2=0；0+y=3；3>z 即 3>4 为假，结果为 0。"
+            },
+            {
+              "id": "9788-blank-18",
+              "no": 45,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=4<4-!0,x的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "!0=1，4-1=3；再算 4<3，为假得 0，故 x=0。"
+            },
+            {
+              "id": "9788-blank-20",
+              "no": 46,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "设x=(5>1)+2,x的值 为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "5>1 为真得 1，1+2=3，故 x=3。"
+            },
+            {
+              "id": "9788-blank-23",
+              "no": 47,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "C语言表达式!(3<6)||(4<9)的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "1"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "3<6 为真得 1，!1=0；4<9 为真得 1；0||1 结果为 1。"
+            },
+            {
+              "id": "9788-blank-24",
+              "no": 48,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "已知 a=10,b=15,c=1,d=2,e=0,则表达式a++&&e++&&c++的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9788",
+              "explain": "a++ 取 a=10 为真；e++ 取 e=0 为假，&& 短路，后面的 c++ 不再执行，整个表达式值为 0。"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断",
+          "tip": "共 1 题 · 1.0 分",
+          "questions": [
+            {
+              "id": "9773-judge-7",
+              "no": 1,
+              "score": 1,
+              "type": "judge",
+              "stem": "关系运算符<= 与 == 的优先级相同。",
+              "answer": "N",
+              "paperNo": "9773",
+              "explain": "错。关系运算符中 <、<=、>、>= 属同一级，优先级高于 == 和 !=，因此 <= 的优先级高于 ==。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "三、单选",
+          "tip": "共 24 题 · 24.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-6",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "经过以下语句定义后，表达式z+=x>y?++x:++y的值为（）。 int x=1,y=2,z=3;",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2"
+                },
+                {
+                  "key": "B",
+                  "text": "3"
+                },
+                {
+                  "key": "C",
+                  "text": "6"
+                },
+                {
+                  "key": "D",
+                  "text": "5"
+                }
+              ],
+              "answer": "C",
+              "explain": "条件运算符优先级低，等价于 z += (x>y ? ++x : ++y)。x=1、y=2，x>y 为假，执行 ++y 使 y=3，条件表达式值为 3，故 z=3+3=6。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-8",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有条件表达式 (exp)?a++:b--，则以下表达式中能完全等价于 表达式(exp)的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "(exp==0)"
+                },
+                {
+                  "key": "B",
+                  "text": "(exp!=0)"
+                },
+                {
+                  "key": "C",
+                  "text": "(exp==1)"
+                },
+                {
+                  "key": "D",
+                  "text": "(exp!=1)"
+                }
+              ],
+              "answer": "B",
+              "explain": "条件表达式 exp ? a++ : b-- 判断的是 exp 的值是否为非 0：非 0 取 a++，为 0 取 b--，因此与 (exp!=0) 完全等价。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-16",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "main() {int x=1,a=0,b=0; switch (x) { case  0: b++; case  1: a++; case  2: a++;b++;}                     printf(\"a=%d,b=%d\",a,b); }该程序的输出结果是( )",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2,1"
+                },
+                {
+                  "key": "B",
+                  "text": "1,1"
+                },
+                {
+                  "key": "C",
+                  "text": "1,0"
+                },
+                {
+                  "key": "D",
+                  "text": "2,2"
+                }
+              ],
+              "answer": "A",
+              "explain": "x=1 匹配 case 1：执行 a++ 后 a=1；case 1 后没有 break，继续执行 case 2：a++ 得 a=2，b++ 得 b=1。所以输出 a=2,b=1。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-1",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下常量中，能够代表逻辑\"真\"值的常量是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "\\0'"
+                },
+                {
+                  "key": "B",
+                  "text": "0"
+                },
+                {
+                  "key": "C",
+                  "text": "'0'"
+                },
+                {
+                  "key": "D",
+                  "text": "NULL"
+                }
+              ],
+              "answer": "C",
+              "explain": "字符 '0' 的 ASCII 码是 48，是非 0 值，表示逻辑真；而空字符（值为 0）、0、NULL 的值都是 0，表示假。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-8",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "在C语言中，if语句后的一对圆括号中，用以决定分支的流程的表 达式（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "只能用逻辑表达式"
+                },
+                {
+                  "key": "B",
+                  "text": "只能用关系表达式"
+                },
+                {
+                  "key": "C",
+                  "text": "只能用逻辑表达式或关系表达式"
+                },
+                {
+                  "key": "D",
+                  "text": "可用任意表达式"
+                }
+              ],
+              "answer": "D",
+              "explain": "if 后一对圆括号内可以是任意表达式，只要其值非 0 就执行 if 分支，值为 0 就执行 else 分支，不限于逻辑或关系表达式。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-20",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "执行下列程序段后,m的值是________. int w=2,x=3,y=4,z=5,m; m=(w<x)?w:x; m=(m<y)?m:y; m=(m<z)?m:z;",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "4"
+                },
+                {
+                  "key": "B",
+                  "text": "3"
+                },
+                {
+                  "key": "C",
+                  "text": "5"
+                },
+                {
+                  "key": "D",
+                  "text": "2"
+                }
+              ],
+              "answer": "D",
+              "explain": "m=(w<x)?w:x：2<3 为真，m=2；m=(m<y)?m:y：2<4 为真，m=2；m=(m<z)?m:z：2<5 为真，m=2。最终 m=2。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-3",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "int a=3,b=2,c=1; if(a>b>c)a=b; else a=c; 则a的值为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "2"
+                },
+                {
+                  "key": "C",
+                  "text": "1"
+                },
+                {
+                  "key": "D",
+                  "text": "0"
+                }
+              ],
+              "answer": "C",
+              "explain": "a=3、b=2、c=1。if(a>b>c) 按从左到右计算：a>b 得 1，1>c 即 1>1 为假，条件不成立，执行 else 分支 a=c=1。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-11",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "在C语言中，能代表逻辑值\"真\"的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "True"
+                },
+                {
+                  "key": "B",
+                  "text": "大于0的数"
+                },
+                {
+                  "key": "C",
+                  "text": "非0整数"
+                },
+                {
+                  "key": "D",
+                  "text": "非0的数"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言判断真假的标准是「0 为假，非 0 为真」，因此任意非 0 的数（正数、负数、实数）都可表示逻辑真；True 不是 C 的关键字。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-15",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "如果int a=2,b=3,c=0,下列描述正确的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a>b!=c和a>(b!=c)的执行顺序是一样的"
+                },
+                {
+                  "key": "B",
+                  "text": "!a!=(b!=c)表达式的值为1"
+                },
+                {
+                  "key": "C",
+                  "text": "a||(b=c)执行后b的值为0"
+                },
+                {
+                  "key": "D",
+                  "text": "a&&b>c的结果为假"
+                }
+              ],
+              "answer": "B",
+              "explain": "A：a>b!=c 先算 a>b 得 1，再 1!=c 得 1；而 a>(b!=c) 先算 b!=c 得 1，再 a>1 得 1，两者结合顺序不同。B：!a=0，b!=c 即 3!=0=1，0!=1 为 1，正确。C：a||(b=c) 中 a=2 为真，短路后 b 仍为 3。D：a&&b>c 即 2&&(3>0)=2&&1=真。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-25",
+              "no": 10,
+              "score": 1,
+              "type": "choice",
+              "stem": "已知x=43，ch='A'，y=0;则表达式(x>=y&&ch<'B'&&!y)的值是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "语法错"
+                },
+                {
+                  "key": "C",
+                  "text": "1"
+                },
+                {
+                  "key": "D",
+                  "text": "\"假\""
+                }
+              ],
+              "answer": "C",
+              "explain": "x>=y 即 43>=0 为真（1），ch<'B' 即 'A'<'B' 为真（1），!y 即 !0 为真（1），三者逻辑与结果为 1（真）。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9779-choice-23",
+              "no": 11,
+              "score": 1,
+              "type": "choice",
+              "stem": "判断char型变量cl是否为小写字母的正确表达式是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "'a'<=cl<='z'"
+                },
+                {
+                  "key": "B",
+                  "text": "(cl>=a)&&(cl<=z)"
+                },
+                {
+                  "key": "C",
+                  "text": "('a'>=cl)||('z'<=cl)"
+                },
+                {
+                  "key": "D",
+                  "text": "(cl>='a')&&(cl<='z')"
+                }
+              ],
+              "answer": "D",
+              "explain": "判断字符变量 cl 是否为小写字母必须同时满足 cl>='a' 和 cl<='z'，用逻辑与连接，写作 (cl>='a')&&(cl<='z')。A 是连续比较，在 C 中含义错误；B 中 a、z 没加引号成了变量名；C 逻辑错误。",
+              "paperNo": "9779"
+            },
+            {
+              "id": "9785-choice-19",
+              "no": 12,
+              "score": 1,
+              "origNo": "555",
+              "difficulty": "中",
+              "chapterTag": "第44章",
+              "type": "choice",
+              "stem": "选择结构中的条件与循环结构中循环成立的条件，\n在写法上可以是任一表达式，但其值只能被判断为\"真\"或\"假\"。\n哪个数作为逻辑\"假\"值（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "-1"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "非零的数"
+                },
+                {
+                  "key": "D",
+                  "text": "0"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言中逻辑假的值是 0，任何非 0 值（包括 -1、1、非零实数）都判为真。因此作为逻辑「假」值的是 0。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9787-choice-1",
+              "no": 13,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列各m的值中，能使m%3==2&&m%5==3&&m%7==2为真的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "8"
+                },
+                {
+                  "key": "B",
+                  "text": "23"
+                },
+                {
+                  "key": "C",
+                  "text": "17"
+                },
+                {
+                  "key": "D",
+                  "text": "6"
+                }
+              ],
+              "answer": "B",
+              "explain": "把各选项代入验证：23%3=2、23%5=3、23%7=2，三个条件同时成立，故选 B。8%3=2 但 8%5=3 不成立；17%3=2 但 17%5=2；6%3=0。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-3",
+              "no": 14,
+              "score": 1,
+              "type": "choice",
+              "stem": "int a=1,b=2,c=3; if(a>b)a=b; if(a>c)a=c; 则a的值为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "1"
+                },
+                {
+                  "key": "B",
+                  "text": "2"
+                },
+                {
+                  "key": "C",
+                  "text": "3"
+                },
+                {
+                  "key": "D",
+                  "text": "不一定"
+                }
+              ],
+              "answer": "A",
+              "explain": "a=1、b=2、c=3。if(a>b) 即 1>2 不成立，不执行；if(a>c) 即 1>3 不成立，不执行；a 仍为 1。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-7",
+              "no": 15,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列运算符中，不属于关系运算符的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "<"
+                },
+                {
+                  "key": "B",
+                  "text": ">"
+                },
+                {
+                  "key": "C",
+                  "text": ">="
+                },
+                {
+                  "key": "D",
+                  "text": "!"
+                }
+              ],
+              "answer": "D",
+              "explain": "关系运算符包括 <、>、<=、>=、==、!=；! 是逻辑非运算符，属于单目逻辑运算符，不属于关系运算符。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-8",
+              "no": 16,
+              "score": 1,
+              "type": "choice",
+              "stem": "执行下列语句后的输出为（）。 int j=-1; if(j<=1) printf(\"****\\n\"); else     printf(\"%%%%\\n\");",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "****"
+                },
+                {
+                  "key": "B",
+                  "text": "%%%%"
+                },
+                {
+                  "key": "C",
+                  "text": "%%%%c"
+                },
+                {
+                  "key": "D",
+                  "text": "有错,执行不正确"
+                }
+              ],
+              "answer": "A",
+              "explain": "j=-1，条件 j<=1 成立（-1<=1 为真），执行 printf 输出 ****。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-10",
+              "no": 17,
+              "score": 1,
+              "type": "choice",
+              "stem": "为了避免在嵌套的条件语句 if-else 中产生二义性，C语言规定: else子句总是与（）配对。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "缩排位置相同的if"
+                },
+                {
+                  "key": "B",
+                  "text": "其之前最近的if"
+                },
+                {
+                  "key": "C",
+                  "text": "其之后最近的if"
+                },
+                {
+                  "key": "D",
+                  "text": "同一行上的if"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 语言规定：else 子句总是与它前面最近的、尚未被配对的 if 配对，而不是按缩进对齐配对。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-11",
+              "no": 18,
+              "score": 1,
+              "type": "choice",
+              "stem": "能正确表示逻辑关系:\" a≥10或a≤0 \"的C语言表达式是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a>=10 or a<=0"
+                },
+                {
+                  "key": "B",
+                  "text": "a>=0 | a<=10"
+                },
+                {
+                  "key": "C",
+                  "text": "a>=10 && a<=0"
+                },
+                {
+                  "key": "D",
+                  "text": "a>=10 || a<=0"
+                }
+              ],
+              "answer": "D",
+              "explain": "「a≥10 或 a≤0」中「或」用逻辑或运算符 || 表示，关系分别为 a>=10 和 a<=0，故表达式为 a>=10 || a<=0。A 中 or 不是 C 运算符；B 中 | 是按位或；C 用的是逻辑与 &&。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-12",
+              "no": 19,
+              "score": 1,
+              "type": "choice",
+              "stem": "为了避免在嵌套的条件语句if-else中产生二义性,C语言规定:else总与(  )配对",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "缩排位置相同的if"
+                },
+                {
+                  "key": "B",
+                  "text": "其之前最近的未配对的if"
+                },
+                {
+                  "key": "C",
+                  "text": "其之后最近的if"
+                },
+                {
+                  "key": "D",
+                  "text": "同一行上的if"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 语言规定 else 总是与它之前最近的、尚未配对的 if 配对，以免嵌套 if-else 产生二义性。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9787-choice-13",
+              "no": 20,
+              "score": 1,
+              "type": "choice",
+              "stem": "设a、b、c、d、m、n均为int型变量，且a=5、b=6、c=7、d=8、m=2、n=2， 则逻辑表达式(m=a>b)&&(n=c>d)运算后，n的值为______。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "2"
+                },
+                {
+                  "key": "D",
+                  "text": "3"
+                }
+              ],
+              "answer": "C",
+              "explain": "a=5、b=6，a>b 为假（0），所以 m=a>b 得 m=0，&& 左边为假，右边 (n=c>d) 不再执行（短路），n 保持原值 2。",
+              "paperNo": "9787"
+            },
+            {
+              "id": "9788-choice-8",
+              "no": 21,
+              "score": 1,
+              "type": "choice",
+              "stem": "若x=2,y=3则x||y的结果是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "0"
+                },
+                {
+                  "key": "B",
+                  "text": "1"
+                },
+                {
+                  "key": "C",
+                  "text": "2"
+                },
+                {
+                  "key": "D",
+                  "text": "3"
+                }
+              ],
+              "answer": "B",
+              "explain": "x=2、y=3 都非 0（真），逻辑或 || 的结果只有 0 或 1，故为 1。",
+              "paperNo": "9788"
+            },
+            {
+              "id": "9788-choice-9",
+              "no": 22,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下不正确的if语句形式是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "if(x>y&&x!=y);"
+                },
+                {
+                  "key": "B",
+                  "text": "if(x==y) x+=y;"
+                },
+                {
+                  "key": "C",
+                  "text": "if(x!=y) scanf(\"%d\",&x) else scanf(\"%d\",&y);"
+                },
+                {
+                  "key": "D",
+                  "text": "if(x<y) {x++;y++;}"
+                }
+              ],
+              "answer": "C",
+              "explain": "C 中 if(x!=y) scanf(...) 后面缺少分号，紧接着写 else 造成语法错误。A 中 if(...); 是合法空语句；B、D 均为合法 if 形式。",
+              "paperNo": "9788"
+            },
+            {
+              "id": "9788-choice-12",
+              "no": 23,
+              "score": 1,
+              "type": "choice",
+              "stem": "C语言中,逻辑\"真\"等价于",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "大于零的数"
+                },
+                {
+                  "key": "B",
+                  "text": "非零的数"
+                },
+                {
+                  "key": "C",
+                  "text": "大于零的整数"
+                },
+                {
+                  "key": "D",
+                  "text": "非零的整数"
+                }
+              ],
+              "answer": "B",
+              "explain": "C 语言中逻辑真等价于「非 0」，包括负数和实数，不限于大于 0 或整数。",
+              "paperNo": "9788"
+            },
+            {
+              "id": "9788-choice-13",
+              "no": 24,
+              "score": 1,
+              "type": "choice",
+              "stem": "假设所有变量均为整型，表达式:a=2,b=5,a>b?a++:b++,a+b的值 是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "7"
+                },
+                {
+                  "key": "B",
+                  "text": "8"
+                },
+                {
+                  "key": "C",
+                  "text": "9"
+                },
+                {
+                  "key": "D",
+                  "text": "2"
+                }
+              ],
+              "answer": "B",
+              "explain": "逗号表达式从左到右：a=2，b=5；a>b 即 2>5 为假，执行 b++（取 5，b 变为 6）；最后 a+b=2+6=8。",
+              "paperNo": "9788"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

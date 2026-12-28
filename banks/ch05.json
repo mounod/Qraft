@@ -1,0 +1,1190 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch05",
+      "no": "05",
+      "name": "第五章 数组",
+      "group": "章节分卷",
+      "total": 58,
+      "declaredTotal": 58,
+      "desc": "填空16题 · 判断8题 · 单选26题",
+      "sections": [
+        {
+          "key": "blank",
+          "name": "一、填空",
+          "tip": "共 16 题 · 24.0 分",
+          "questions": [
+            {
+              "id": "9773-blank-3",
+              "no": 1,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "字符串的结束标志是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "\\0",
+                    "'\\0'",
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "C 语言规定字符串以空字符作为结束标志，写作反斜杠加 0（ASCII 码为 0），填「空字符」或 0 也可。"
+            },
+            {
+              "id": "9773-blank-10",
+              "no": 2,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "C语言中,数组名是一个不可变的【1】量,不能对它进行加减和赋值运算.",
+              "blanks": [
+                {
+                  "ans": [
+                    "地址",
+                    "指针"
+                  ]
+                }
+              ],
+              "paperNo": "9773",
+              "explain": "数组名代表数组首元素的地址，是一个地址常量，不能被赋值，也不能做自增自减运算。"
+            },
+            {
+              "id": "9774-blank-1",
+              "no": 3,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "求字符串长度的库函数是【1】,只写函数名即可.",
+              "blanks": [
+                {
+                  "ans": [
+                    "strlen"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "求字符串长度用库函数 strlen，它从首地址开始数到结束符之前的字符个数。"
+            },
+            {
+              "id": "9774-blank-10",
+              "no": 4,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若有以下数组a,数组元素:a[0]~a[9],其值为  9  4  12  8  2  10  7  5  1  3 该数组的元素中,数值最小的元素的下标值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "8"
+                  ]
+                }
+              ],
+              "paperNo": "9774",
+              "explain": "数组元素依次为 9,4,12,8,2,10,7,5,1,3，最小值是 1，位于下标 8。"
+            },
+            {
+              "id": "9775-blank-1",
+              "no": 5,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "C程序在执行过程中,不检查数组下标是否【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "越界"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "C 语言对数组下标不做越界检查，编译和运行时都不会检查下标是否越界，需由程序员自行保证。"
+            },
+            {
+              "id": "9775-blank-8",
+              "no": 6,
+              "score": 1.5,
+              "type": "blank",
+              "stem": "若有以下数组a,数组元素:a[0]~a[9],其值为  9  4  12  8  2  10  7  5  1  3 该数组中下标最大的元素的值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "3"
+                  ]
+                }
+              ],
+              "paperNo": "9775",
+              "explain": "数组元素 a[0] 到 a[9]，下标最大的是 a[9]，其值为 3。"
+            },
+            {
+              "id": "9785-blank-1",
+              "no": 7,
+              "score": 1.5,
+              "origNo": "341",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "blank",
+              "stem": "定义int a[2][3];表示数组a中的元素个数是【1】个.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "二维数组 int a[2][3] 有 2 行 3 列，元素个数为 2×3=6 个。"
+            },
+            {
+              "id": "9785-blank-2",
+              "no": 8,
+              "score": 1.5,
+              "origNo": "1539",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "blank",
+              "stem": "数组char a[2]中的所有元素是a[1]和【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "a[0]"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "数组 a[2] 有两个元素，下标为 0 和 1，即 a[0] 和 a[1]，故填 a[0]。"
+            },
+            {
+              "id": "9785-blank-3",
+              "no": 9,
+              "score": 1.5,
+              "origNo": "1533",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "blank",
+              "stem": "若有以下数组a,数组元素:a[0]~a[9],其值为  9  4  12  8  2  10  7  5  1  3 该数组可用的最大下标值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "9"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "数组 a[0]~a[9] 共 10 个元素，最大下标是 9。"
+            },
+            {
+              "id": "9785-blank-5",
+              "no": 10,
+              "score": 1.5,
+              "origNo": "340",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "blank",
+              "stem": "C语言中,二维数组在内存中的存放方式为按【1】优先存放.",
+              "blanks": [
+                {
+                  "ans": [
+                    "行",
+                    "行序"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "C 语言中二维数组在内存中按行优先（行序为主序）连续存放，即先存第一行，再存第二行。"
+            },
+            {
+              "id": "9785-blank-7",
+              "no": 11,
+              "score": 1.5,
+              "origNo": "1134",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "blank",
+              "stem": "若有定义:char s[ ]=\"china\"; 则编译系统为数组s开辟【1】个字节的内存单元.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "字符串「china」有 5 个字符，末尾还要存一个结束符，共占 5+1=6 个字节。"
+            },
+            {
+              "id": "9785-blank-8",
+              "no": 12,
+              "score": 1.5,
+              "origNo": "327",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "blank",
+              "stem": "执行语句char str[81]=\"abcdef\";后,字符串str结束标志存储在str[【1】] (在括号内填写下标值)中.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9785",
+              "explain": "str 中存放 a、b、c、d、e、f 共 6 个字符，分别在下标 0~5，结束符存放在 str[6] 中。"
+            },
+            {
+              "id": "9786-blank-1",
+              "no": 13,
+              "score": 1.5,
+              "origNo": "345",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "blank",
+              "stem": "字符串比较的库函数是【1】,只写函数名即可.",
+              "blanks": [
+                {
+                  "ans": [
+                    "strcmp"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "比较两个字符串大小用库函数 strcmp，按 ASCII 码逐字符比较。"
+            },
+            {
+              "id": "9786-blank-3",
+              "no": 14,
+              "score": 1.5,
+              "origNo": "346",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "blank",
+              "stem": "合并字符串的库函数是【1】,只写函数名即可.",
+              "blanks": [
+                {
+                  "ans": [
+                    "strcat"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "合并（连接）两个字符串用库函数 strcat，把第二个字符串接到第一个字符串末尾。"
+            },
+            {
+              "id": "9786-blank-4",
+              "no": 15,
+              "score": 1.5,
+              "origNo": "1527",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "blank",
+              "stem": "int a[3][3]={{1,2,3},{4,5,6},{7,8,9}};其中a[1][2]的值为【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "6"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "a[1][2] 表示第 2 行第 3 列的元素，第二行是 {4,5,6}，下标从 0 开始，a[1][2]=6。"
+            },
+            {
+              "id": "9786-blank-7",
+              "no": 16,
+              "score": 1.5,
+              "origNo": "332",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "blank",
+              "stem": "若有以下数组a,数组元素:a[0]~a[9],其值为  9  4  12  8  2  10  7  5  1  3 该数组可用的最小下标值是【1】.",
+              "blanks": [
+                {
+                  "ans": [
+                    "0"
+                  ]
+                }
+              ],
+              "paperNo": "9786",
+              "explain": "数组元素 a[0]~a[9]，可用的最小下标是 0。"
+            }
+          ]
+        },
+        {
+          "key": "judge",
+          "name": "二、判断",
+          "tip": "共 8 题 · 8.0 分",
+          "questions": [
+            {
+              "id": "9773-judge-2",
+              "no": 1,
+              "score": 1,
+              "type": "judge",
+              "stem": "两个字符串中的字符个数相同时才能进行字符串大小的比较",
+              "answer": "N",
+              "paperNo": "9773",
+              "explain": "错。strcmp 按字符逐个比较，遇到不同字符或字符串结束符即停止，两个字符串长度可以不同（如 abc 与 abd）。"
+            },
+            {
+              "id": "9773-judge-5",
+              "no": 2,
+              "score": 1,
+              "type": "judge",
+              "stem": "char c[]=\"Very Good\"; 是一个合法的为字符串数组赋值的语句。",
+              "answer": "Y",
+              "paperNo": "9773",
+              "explain": "对。用字符串常量给字符数组初始化是合法的，数组长度自动确定为 10（9 个字符加结束符）。"
+            },
+            {
+              "id": "9773-judge-9",
+              "no": 3,
+              "score": 1,
+              "type": "judge",
+              "stem": "如果有一个字符串，其中第十个字符为'\\n'，则此字符串的 有效字符为9个。",
+              "answer": "N",
+              "paperNo": "9773",
+              "explain": "错。第 10 个字符是换行符（反斜杠 n），它是字符串中的有效字符，只是显示时换行；字符串的有效字符为 10 个，结束符另算。"
+            },
+            {
+              "id": "9774-judge-6",
+              "no": 4,
+              "score": 1,
+              "type": "judge",
+              "stem": "int a[3][4]={{1},{5},{9}}; 它的作用是将数组各行第一列 的元素赋初值，其余元素值为0。",
+              "answer": "Y",
+              "paperNo": "9774",
+              "explain": "对。二维数组按行初始化，{{1},{5},{9}} 使每行只有第一列被赋值为 1、5、9，其余元素自动补 0。"
+            },
+            {
+              "id": "9774-judge-8",
+              "no": 5,
+              "score": 1,
+              "type": "judge",
+              "stem": "C语言中只能逐个引用数组元素而不能一次引用整个数组。",
+              "answer": "Y",
+              "paperNo": "9774",
+              "explain": "对。C 语言中数组不能整体参与运算、赋值或输入输出（初始化、sizeof 等少数场合除外），只能逐个引用数组元素。"
+            },
+            {
+              "id": "9775-judge-1",
+              "no": 6,
+              "score": 1,
+              "type": "judge",
+              "stem": "如果想使一个数组中全部元素的值为0，可以写成 int a[10]={0*10};",
+              "answer": "Y",
+              "paperNo": "9775",
+              "explain": "对。int a[10]={0*10}; 中 0*10 的值为 0，只给 a[0] 赋初值 0，其余元素自动全部初始化为 0，故全部元素为 0。"
+            },
+            {
+              "id": "9779-judge-1",
+              "no": 7,
+              "score": 1,
+              "type": "judge",
+              "stem": "若有定义和语句： int a[3][3]={{3,5},{8,9},{12,35}},i,sum=0; for(i=0;i<3;i++) sum+=a[i][2-i];则sum=21.",
+              "answer": "Y",
+              "paperNo": "9779",
+              "explain": "对。数组 int a[3][3]={{3,5},{8,9},{12,35}} 按行补 0 后为：第一行 3,5,0；第二行 8,9,0；第三行 12,35,0。sum=a[0][2]+a[1][1]+a[2][0]=0+9+12=21。"
+            },
+            {
+              "id": "9785-judge-3",
+              "no": 8,
+              "score": 1,
+              "origNo": "1112",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "judge",
+              "stem": "字符处理函数strcpy(str1,str2)的功能是把字符串1接到字符串2的后面.",
+              "answer": "N",
+              "paperNo": "9785",
+              "explain": "错。strcpy(str1,str2) 的功能是把字符串 str2 复制到 str1 中（覆盖原内容）；把字符串接到后面的是 strcat。"
+            }
+          ]
+        },
+        {
+          "key": "choice",
+          "name": "三、单选",
+          "tip": "共 26 题 · 26.0 分",
+          "questions": [
+            {
+              "id": "9773-choice-9",
+              "no": 1,
+              "score": 1,
+              "type": "choice",
+              "stem": "以下不能正确进行字符串赋初值的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "char str[5]=\"good!\";"
+                },
+                {
+                  "key": "B",
+                  "text": "char str[]=\"good!\";"
+                },
+                {
+                  "key": "C",
+                  "text": "char *str=\"good!\";"
+                },
+                {
+                  "key": "D",
+                  "text": "char str[5]={'g','o','o','d',0};"
+                }
+              ],
+              "answer": "A",
+              "explain": "字符串「good!」含 5 个字符和 1 个结束符，共需 6 个字节，char str[5] 放不下，初始化会越界；B 自动确定长度、C 用字符指针指向字符串常量、D 用字符逐个初始化均正确。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-19",
+              "no": 2,
+              "score": 1,
+              "type": "choice",
+              "stem": "下列说法中错误的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "一个数组只允许存储同种类型的变量"
+                },
+                {
+                  "key": "B",
+                  "text": "如果在对数组进行初始化时,给定的数据元素个数比数组元素个数少时,多余的数组元素会被自动初始化为最后一个给定元素的值"
+                },
+                {
+                  "key": "C",
+                  "text": "数组的名称其实是数组在内存中的首地址"
+                },
+                {
+                  "key": "D",
+                  "text": "当数组名作为参数被传递给某个函数时,原数组中的元素的值可能被修改"
+                }
+              ],
+              "answer": "B",
+              "explain": "对数组部分初始化时，未明确给出初值的元素会被自动初始化为 0，而不是最后一个给定元素的值，故 B 错误。其余三项关于数组元素类型相同、数组名为首地址、数组作实参可修改原元素的说法均正确。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-23",
+              "no": 3,
+              "score": 1,
+              "type": "choice",
+              "stem": "下面判断正确的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "char *a=\"china\";等价于 char *a;*a=\"china\";"
+                },
+                {
+                  "key": "B",
+                  "text": "char str[10]={\"china\"};等价于char str[10];str[]={\"china\"};"
+                },
+                {
+                  "key": "C",
+                  "text": "char *s=\"china\";等价于 char *s;s=\"china\";"
+                },
+                {
+                  "key": "D",
+                  "text": "char c[4]=\"abc\",d[4]=\"abc\";等价于 char c[4]=d[4]=\"abc\";"
+                }
+              ],
+              "answer": "C",
+              "explain": "char *s=「china」; 是定义字符指针 s 并让它指向字符串常量「china」的首地址，等价于先定义 char *s; 再执行 s=「china」;。A 中 *a 是字符不能放字符串；B 语法错误；D 不能对数组名连续赋值。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-choice-25",
+              "no": 4,
+              "score": 1,
+              "type": "choice",
+              "stem": "判断两个字符串是否相等,正确的表达方式是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "while(s1= =s2)"
+                },
+                {
+                  "key": "B",
+                  "text": "while(s1=s2)"
+                },
+                {
+                  "key": "C",
+                  "text": "while(strcmp(s1,s2)= =0)"
+                },
+                {
+                  "key": "D",
+                  "text": "while(strcmp(s1,s2)=0)"
+                }
+              ],
+              "answer": "C",
+              "explain": "字符串比较要用 strcmp 函数，两串相等时 strcmp 返回 0，所以条件应写 strcmp(s1,s2)==0。A 中 = = 多了空格不合法；B 是赋值；D 是赋值表达式，值与是否相等无关。",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-choice-11",
+              "no": 5,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有说明: int a[3][4]={0};则下面正确的叙述是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "只有元素a[0][0]可得到初值0"
+                },
+                {
+                  "key": "B",
+                  "text": "此说明语句不正确"
+                },
+                {
+                  "key": "C",
+                  "text": "数组a中各元素都可得到初值,但其值不一定为0"
+                },
+                {
+                  "key": "D",
+                  "text": "数组a中每个元素均可得到初值0"
+                }
+              ],
+              "answer": "D",
+              "explain": "int a[3][4]={0}; 属于部分初始化，第一个元素给 0，其余元素也自动全部补 0，因此每个元素都为 0。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-18",
+              "no": 6,
+              "score": 1,
+              "type": "choice",
+              "stem": "char a1[]=\"abc\",a2[80]=\"1234\";将a1串连接到a2串后面的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "strcat(a2,a1);"
+                },
+                {
+                  "key": "B",
+                  "text": "strcpy(a2,a1);"
+                },
+                {
+                  "key": "C",
+                  "text": "strcat(a1,a2);"
+                },
+                {
+                  "key": "D",
+                  "text": "strcpy(a1,a2);"
+                }
+              ],
+              "answer": "A",
+              "explain": "strcat(目的串, 源串) 把源串连接到目的串末尾，要把 a1 接到 a2 后面应写 strcat(a2,a1)；strcpy 是覆盖复制。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-choice-28",
+              "no": 7,
+              "score": 1,
+              "type": "choice",
+              "stem": "假定int类型变量占用两个字节，其有定义:int x[10]={0,2,4};， 则数组x在内存中所占字节数是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "6"
+                },
+                {
+                  "key": "C",
+                  "text": "10"
+                },
+                {
+                  "key": "D",
+                  "text": "20"
+                }
+              ],
+              "answer": "D",
+              "explain": "数组长度在定义时确定为 10，每个 int 占 2 字节，共占 10×2=20 字节，与初始化了几个元素无关。",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-choice-19",
+              "no": 8,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有说明 int a[3][4];则a数组元素的非法引用是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a[0][2*1]"
+                },
+                {
+                  "key": "B",
+                  "text": "a[1][3]"
+                },
+                {
+                  "key": "C",
+                  "text": "a[4-2][0]"
+                },
+                {
+                  "key": "D",
+                  "text": "a[0][4]"
+                }
+              ],
+              "answer": "D",
+              "explain": "int a[3][4] 的第一维下标取 0~2，第二维下标取 0~3。a[0][4] 的第二维下标 4 越界，非法；A、B、C 下标都在范围内。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-choice-26",
+              "no": 9,
+              "score": 1,
+              "type": "choice",
+              "stem": "若有说明:int a[10];则对a数组元素的正确引用是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a[10]"
+                },
+                {
+                  "key": "B",
+                  "text": "a[3,5]"
+                },
+                {
+                  "key": "C",
+                  "text": "a(5)"
+                },
+                {
+                  "key": "D",
+                  "text": "a[10-10]"
+                }
+              ],
+              "answer": "D",
+              "explain": "a[10-10] 即 a[0]，下标合法。A 中 a[10] 越界；B 中 a[3,5] 的下标是逗号表达式，值为 5，不是正确的一维下标写法；C 用圆括号错误。",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9785-choice-1",
+              "no": 10,
+              "score": 1,
+              "origNo": "652",
+              "difficulty": "中",
+              "chapterTag": "第36章",
+              "type": "choice",
+              "stem": "在C语言中，引用数组元素时，其数组下标的数据类型允许是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "整型常量"
+                },
+                {
+                  "key": "B",
+                  "text": "整型表达式"
+                },
+                {
+                  "key": "C",
+                  "text": "整型常量或整型表达式"
+                },
+                {
+                  "key": "D",
+                  "text": "任何类型的表达式"
+                }
+              ],
+              "answer": "C",
+              "explain": "数组元素的下标可以是整型常量，也可以是值为整数的整型表达式（如 a[i+1]、a[2*3]），不能是实型等其他类型。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-2",
+              "no": 11,
+              "score": 1,
+              "origNo": "643",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "choice",
+              "stem": "以下对一维数组a全部元素赋初值为0的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int a[10]=(0,0,0,0,0)"
+                },
+                {
+                  "key": "B",
+                  "text": "int a[10]={};"
+                },
+                {
+                  "key": "C",
+                  "text": "int a[]={0};"
+                },
+                {
+                  "key": "D",
+                  "text": "int a[10]={10*1};"
+                }
+              ],
+              "answer": "C",
+              "explain": "A 用圆括号初始化错误；B 中空初始化列表在传统 C 中不合法；D 中 int a[10]={10*1}; 只使 a[0]=10，其余为 0。C 中 int a[]={0}; 定义的数组所有元素（仅一个）为 0，符合「全部元素为 0」。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-3",
+              "no": 12,
+              "score": 1,
+              "origNo": "517",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "若char a[10];已正确定义，以下语句中不能从键盘上给a数组的\n所有元素输入值的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "gets(a);"
+                },
+                {
+                  "key": "B",
+                  "text": "scanf(\"%s\",a);"
+                },
+                {
+                  "key": "C",
+                  "text": "for(i=0;i<10;i++)a[i]=getchar();"
+                },
+                {
+                  "key": "D",
+                  "text": "a=getchar();"
+                }
+              ],
+              "answer": "D",
+              "explain": "a 是数组名，代表地址常量，不能被赋值，a=getchar() 不合法且不能给整个数组输入。gets(a)、scanf(%s,a) 可整串输入，for 循环可逐个元素输入。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-4",
+              "no": 13,
+              "score": 1,
+              "origNo": "3093",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "已定义两个字符数组a,b,则以下正确的输入格式\n是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "scanf(\"%s%s\", a, b);"
+                },
+                {
+                  "key": "B",
+                  "text": "get(a, b);"
+                },
+                {
+                  "key": "C",
+                  "text": "scanf(\"%s%s\", &a, &b);"
+                },
+                {
+                  "key": "D",
+                  "text": "gets(\"a\"),gets(\"b\");"
+                }
+              ],
+              "answer": "A",
+              "explain": "scanf 输入字符串时，数组名本身就是地址，格式串中用 %s 即可，正确写法为 scanf(%s%s, a, b)；B 中 get 不是标准输入函数；C 中 a、b 已是地址，再加 & 错误；D 中 gets 的参数不应带引号。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-5",
+              "no": 14,
+              "score": 1,
+              "origNo": "3121",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "下列字符数组长度为5的是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "char  a[]={'h', 'a', 'b', 'c', 'd'};"
+                },
+                {
+                  "key": "B",
+                  "text": "char b[]= {'h', 'a', 'b', 'c', 'd', '\\0'};"
+                },
+                {
+                  "key": "C",
+                  "text": "char    c[10]= {'h', 'a', 'b', 'c', 'd'};"
+                },
+                {
+                  "key": "D",
+                  "text": "char   d[6]= {'h', 'a', 'b', 'c', '\\0' };"
+                }
+              ],
+              "answer": "A",
+              "explain": "A 中字符数组由 5 个字符初始化且无结束符，长度为 5；B 有 5 个字符加结束符，长度 6；C 显式指定长度 10；D 显式指定长度 6。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-6",
+              "no": 15,
+              "score": 1,
+              "origNo": "635",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "choice",
+              "stem": "若有说明:int a[][3]={1,2,3,4,5,6,7};则a数组第一维的大小是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "2"
+                },
+                {
+                  "key": "B",
+                  "text": "3"
+                },
+                {
+                  "key": "C",
+                  "text": "4"
+                },
+                {
+                  "key": "D",
+                  "text": "无确定值"
+                }
+              ],
+              "answer": "B",
+              "explain": "int a[][3]={1,2,3,4,5,6,7}; 按每行 3 个元素分配，7 个初值占 3 行（第三行只有 7，其余补 0），第一维大小为 3。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-7",
+              "no": 16,
+              "score": 1,
+              "origNo": "703",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "choice",
+              "stem": "若有以下的定义:int t[3][2];能正确表示t数组元素地址的表达式是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "&t[3][2]"
+                },
+                {
+                  "key": "B",
+                  "text": "t[3]"
+                },
+                {
+                  "key": "C",
+                  "text": "&t[1]"
+                },
+                {
+                  "key": "D",
+                  "text": "t[2]"
+                }
+              ],
+              "answer": "D",
+              "explain": "t[2] 是二维数组第 3 行的数组名，表示该行首元素的地址。A 中 t[3][2] 越界；B 中 t[3] 行下标越界；C 中 &t[1] 是指向一行的数组指针，不是元素地址。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-9",
+              "no": 17,
+              "score": 1,
+              "origNo": "516",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "static char str[10]=\"China\";数组元素个数为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "5"
+                },
+                {
+                  "key": "B",
+                  "text": "6"
+                },
+                {
+                  "key": "C",
+                  "text": "9"
+                },
+                {
+                  "key": "D",
+                  "text": "10"
+                }
+              ],
+              "answer": "D",
+              "explain": "static char str[10] 明确指定了数组长度为 10，元素个数就是 10，与初始化字符串的长度无关，未用到的元素自动为 0。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-10",
+              "no": 18,
+              "score": 1,
+              "origNo": "640",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "choice",
+              "stem": "以下对二维数组a的正确说明是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int a[3][]"
+                },
+                {
+                  "key": "B",
+                  "text": "float a(3,4)"
+                },
+                {
+                  "key": "C",
+                  "text": "double a[1][4]"
+                },
+                {
+                  "key": "D",
+                  "text": "float a(3)(4)"
+                }
+              ],
+              "answer": "C",
+              "explain": "C 中 double a[1][4] 是合法的二维数组定义。A 中第二维及以后不能省略；B、D 用圆括号定义数组非法。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-12",
+              "no": 19,
+              "score": 1,
+              "origNo": "165",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "choice",
+              "stem": "下列定义数组的语句中正确的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "#define size 10  char  str1[size],str2[size+2];"
+                },
+                {
+                  "key": "B",
+                  "text": "char str[];"
+                },
+                {
+                  "key": "C",
+                  "text": "int num['10'];"
+                },
+                {
+                  "key": "D",
+                  "text": "int n=5; int a[n][n+2];"
+                }
+              ],
+              "answer": "A",
+              "explain": "A 中 #define size 10 是宏定义，预处理后变为 char str1[10], str2[12]; 合法。B 中数组未给长度；C 中字符常量作下标不合法；D 中用变量 n 定义数组长度在传统 C 中不允许。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-13",
+              "no": 20,
+              "score": 1,
+              "origNo": "656",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "choice",
+              "stem": "以下数组定义中不正确的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int a[2][3];"
+                },
+                {
+                  "key": "B",
+                  "text": "int b[][3]={0,1,2,3};"
+                },
+                {
+                  "key": "C",
+                  "text": "int c[100][100]={0};"
+                },
+                {
+                  "key": "D",
+                  "text": "int d[3][]={{1,2},{1,2,3},{1,2,3,4}};"
+                }
+              ],
+              "answer": "D",
+              "explain": "定义二维及多维数组时，只有第一维可以省略，第二维及以后的长度必须明确给出。D 中 int d[3][] 省略了第二维，不合法。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-14",
+              "no": 21,
+              "score": 1,
+              "origNo": "642",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "choice",
+              "stem": "在C语言中，一维数组的定义方式为:类型说明符数组名（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "[常量表达式]"
+                },
+                {
+                  "key": "B",
+                  "text": "[整型表达式]"
+                },
+                {
+                  "key": "C",
+                  "text": "[整型常量]或[整型表达式]"
+                },
+                {
+                  "key": "D",
+                  "text": "[整型常量]"
+                }
+              ],
+              "answer": "D",
+              "explain": "一维数组定义的一般形式为「类型说明符 数组名[常量表达式]」，方括号内必须是整型常量（常量表达式），不能是变量或含变量的表达式。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9785-choice-15",
+              "no": 22,
+              "score": 1,
+              "origNo": "513",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "choice",
+              "stem": "int a[10];合法的数组元素的最小下标值为（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "10"
+                },
+                {
+                  "key": "B",
+                  "text": "9"
+                },
+                {
+                  "key": "C",
+                  "text": "1"
+                },
+                {
+                  "key": "D",
+                  "text": "0"
+                }
+              ],
+              "answer": "D",
+              "explain": "C 语言数组下标从 0 开始，int a[10] 的合法下标为 0~9，最小下标为 0。",
+              "paperNo": "9785"
+            },
+            {
+              "id": "9786-choice-7",
+              "no": 23,
+              "score": 1,
+              "origNo": "514",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "char a[10];不能将字符串\"abc\"存储在数组中的是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "strcpy(a,\"abc\");"
+                },
+                {
+                  "key": "B",
+                  "text": "a[0]=0;strcat(a,\"abc\");"
+                },
+                {
+                  "key": "C",
+                  "text": "a=\"abc\";"
+                },
+                {
+                  "key": "D",
+                  "text": "int i;for(i=0;i<3;i++)a[i]=i+97;a[i]=0;"
+                }
+              ],
+              "answer": "C",
+              "explain": "数组名 a 是地址常量，不能被赋值，a=「abc」 语法错误。strcpy 可复制字符串；B 先置 a[0]=0 形成空串，再用 strcat 拼接可行；D 逐字符赋值并补结束符也可行。",
+              "paperNo": "9786"
+            },
+            {
+              "id": "9786-choice-9",
+              "no": 24,
+              "score": 1,
+              "origNo": "644",
+              "difficulty": "中",
+              "chapterTag": "第33章",
+              "type": "choice",
+              "stem": "以下对一维整型数组a的正确说明是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int a(10);"
+                },
+                {
+                  "key": "B",
+                  "text": "int n=10,a[n];"
+                },
+                {
+                  "key": "C",
+                  "text": "int n; scanf(\"%d\",&n); int a[n];"
+                },
+                {
+                  "key": "D",
+                  "text": "#define SIZE 10  (换行)  int a[SIZE];"
+                }
+              ],
+              "answer": "D",
+              "explain": "D 用宏定义常量 SIZE 作数组长度，预处理后为 int a[10]; 合法。A 用圆括号错误；B、C 用变量作数组长度，在传统 C 中不允许（数组长度必须是常量表达式）。",
+              "paperNo": "9786"
+            },
+            {
+              "id": "9786-choice-13",
+              "no": 25,
+              "score": 1,
+              "origNo": "3095",
+              "difficulty": "中",
+              "chapterTag": "第35章",
+              "type": "choice",
+              "stem": "函数调用:strcat(strcpy(str1,str2),str3)的功能是",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "将串str1复制到串str2中后再连接到串str3之后"
+                },
+                {
+                  "key": "B",
+                  "text": "将串str1连接到串str2之后再复制到串str3之后"
+                },
+                {
+                  "key": "C",
+                  "text": "将串str2连接到串str1之后再将串str1复制到串str3中"
+                },
+                {
+                  "key": "D",
+                  "text": "将串str2复制到串str1中后再将串str3连接到串str1之后"
+                }
+              ],
+              "answer": "D",
+              "explain": "先执行内层 strcpy(str1,str2)，把 str2 复制到 str1 中；再执行 strcat(str1,str3)，把 str3 连接到 str1 后面。故选 D。",
+              "paperNo": "9786"
+            },
+            {
+              "id": "9786-choice-15",
+              "no": 26,
+              "score": 1,
+              "origNo": "639",
+              "difficulty": "中",
+              "chapterTag": "第34章",
+              "type": "choice",
+              "stem": "以下能正确定义数组并正确赋初值的语句是（）。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "int N=5,b[N][N];"
+                },
+                {
+                  "key": "B",
+                  "text": "int a[1][2]={{1},{3}};"
+                },
+                {
+                  "key": "C",
+                  "text": "int c[2][]={{1,2},{3,4}};"
+                },
+                {
+                  "key": "D",
+                  "text": "int d[3][2]={{1,2},{34}};"
+                }
+              ],
+              "answer": "D",
+              "explain": "D 中 int d[3][2]={{1,2},{34}}; 合法，第二行只给 34，其余元素补 0。A 用变量 N 定义数组长度不合法；B 中数组只有 1 行 2 列，却给了两行初值，越界；C 中第二维不能省略。",
+              "paperNo": "9786"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

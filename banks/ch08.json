@@ -1,0 +1,734 @@
+{
+  "version": 1,
+  "name": "C语言作业与练习卷",
+  "papers": [
+    {
+      "id": "ch08",
+      "no": "08",
+      "name": "程序填空、程序改错、程序设计",
+      "group": "章节分卷",
+      "total": 188,
+      "declaredTotal": 188,
+      "desc": "程序填空9题 · 程序改错8题 · 程序设计4题",
+      "sections": [
+        {
+          "key": "codefill",
+          "name": "一、程序填空",
+          "tip": "共 9 题 · 72.0 分",
+          "questions": [
+            {
+              "id": "9773-codefill-1",
+              "no": 1,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：在歌星大奖赛中，有10个评委为参赛的选手打分，分数为\n1~100分。选手最后得分为：去掉一个最高分和一个最低分\n后其余8个分数的平均值。请编写一个程序实现。\n-------------------------------------------------------*/\n#include<stdio.h>\nvoid main()\n{\nint score,i,max,min,sum;\nmax=-32768;\nmin=32767;\nsum=0;\nfor(i=1;i<=10;i++)\n{\nprintf(\"input number %d=\",i);\n/***********SPACE***********/\nscanf(\"%d\",[[1]]);\nsum+=score;\n/***********SPACE***********/\nif([[2]]) max=score;\n/***********SPACE***********/\nif([[3]])  min=score;\n}\nprintf(\"Canceled max score:%d\\nCanceled min score:%d\\n\",max,min);\n/***********SPACE***********/\nprintf(\"Average score:%d\\n\",[[4]]);\n}",
+              "topic": "在歌星大奖赛中，有10个评委为参赛的选手打分，分数为\n1~100分。选手最后得分为：去掉一个最高分和一个最低分\n后其余8个分数的平均值。请编写一个程序实现。",
+              "blanks": [
+                {
+                  "ans": [
+                    "&score"
+                  ]
+                },
+                {
+                  "ans": [
+                    "score>max",
+                    "max<score"
+                  ]
+                },
+                {
+                  "ans": [
+                    "score<min",
+                    "min>score"
+                  ]
+                },
+                {
+                  "ans": [
+                    "(sum-max-min)/8",
+                    "(sum -max - min )/8",
+                    "(sum-max-min)/(i-3)"
+                  ]
+                }
+              ],
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-codefill-2",
+              "no": 2,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：以每行5个数来输出300以内能被7或17整除的偶数，并求出\n其和。\n-------------------------------------------------------*/\n#include <stdio.h>\n#include <conio.h>\nmain()\n{\nint i,n,sum;\nsum=0;\n/***********SPACE***********/\n[[1]];\n/***********SPACE***********/\nfor(i=1; [[2]] ;i++)\n/***********SPACE***********/\nif([[3]])\nif(i%2==0)\n{\nsum=sum+i;\nn++;\nprintf(\"%6d\",i);\n/***********SPACE***********/\nif([[4]])\nprintf(\"\\n\");\n}\nprintf(\"\\ntotal=%d\",sum);\n}",
+              "topic": "以每行5个数来输出300以内能被7或17整除的偶数，并求出\n其和。",
+              "blanks": [
+                {
+                  "ans": [
+                    "n=0"
+                  ]
+                },
+                {
+                  "ans": [
+                    "i<=300",
+                    "i<300",
+                    "300>=i",
+                    "300>i"
+                  ]
+                },
+                {
+                  "ans": [
+                    "i%7 == 0 || i%17 == 0",
+                    "!(i%7)||!(i%17)",
+                    "!(i%17)||!(i%7)",
+                    "!(i%7&&i%17)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "n%5 == 0",
+                    "!(n%5)",
+                    "n/5*5==n"
+                  ]
+                }
+              ],
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-codefill-1",
+              "no": 3,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：找出数组中最大值和此元素的下标，数组元素的值由键盘\n输入。\n-------------------------------------------------------*/\n#include <stdio.h>\nvoid main()\n{\nint a[10],*p,*s,i;\nfor(i=0;i<10;i++)\n/***********SPACE***********/\nscanf(\"%d\", [[1]]);\n/***********SPACE***********/\nfor(p=a,s=a;[[2]]<10;p++)\n/***********SPACE***********/\nif(*p[[3]]*s) s=p;\n/***********SPACE***********/\nprintf(\"max=%d,index=%d\\n\",[[4]],s-a);\n}",
+              "topic": "找出数组中最大值和此元素的下标，数组元素的值由键盘\n输入。",
+              "blanks": [
+                {
+                  "ans": [
+                    "a + i",
+                    "&a[i]"
+                  ]
+                },
+                {
+                  "ans": [
+                    "p-a"
+                  ]
+                },
+                {
+                  "ans": [
+                    ">"
+                  ]
+                },
+                {
+                  "ans": [
+                    "*s"
+                  ]
+                }
+              ],
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-codefill-2",
+              "no": 4,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：将s所指字符串的正序和反序进行连接，形成一个新串放在t\n所指的数组中。\n例如：当s串为\"ABCD\"时，则t串的内容应为\"ABCDDCBA\"。\n-------------------------------------------------------*/\n#include  <conio.h>\n#include  <stdio.h>\n#include  <string.h>\nvoid fun (char  *s, char  *t)\n{\nint   i, d;\n/***********SPACE***********/\nd = [[1]];\n/***********SPACE***********/\nfor (i = 0; i<d; [[2]])\nt[i] = s[i];\nfor (i = 0; i<d; i++)\n/***********SPACE***********/\nt[[[3]]] = s[d-1-i];\n/***********SPACE***********/\nt[[[4]]] ='\\0';\n}\nmain()\n{\nchar  s[100], t[100];\nprintf(\"\\nPlease enter string S:\"); scanf(\"%s\", s);\nfun(s, t);\nprintf(\"\\nThe result is: %s\\n\", t);\n}",
+              "topic": "将s所指字符串的正序和反序进行连接，形成一个新串放在t\n所指的数组中。\n例如：当s串为\"ABCD\"时，则t串的内容应为\"ABCDDCBA\"。",
+              "blanks": [
+                {
+                  "ans": [
+                    "strlen(s)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "i++",
+                    "i=i+1",
+                    "i+=1",
+                    "++i"
+                  ]
+                },
+                {
+                  "ans": [
+                    "d+i",
+                    "i+d"
+                  ]
+                },
+                {
+                  "ans": [
+                    "2*d",
+                    "d*2",
+                    "i+d",
+                    "d+i",
+                    "2*strlen(s)",
+                    "strlen(s)*2"
+                  ]
+                }
+              ],
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-codefill-1",
+              "no": 5,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：输入某年某月某日，判断这一天是这一年的第几天？\n-------------------------------------------------------*/\n#include <stdio.h>\nmain()\n{\nint day,month,year,sum,leap;\nprintf(\"\\nplease input year,month,day\\n\");\nscanf(\"%d,%d,%d\",&year,&month,&day);\nswitch(month)\n{\ncase 1:sum=0;break;\ncase 2:sum=31;break;\ncase 3:sum=59;break;\n/***********SPACE***********/\ncase 4:[[1]];break;\ncase 5:sum=120;break;\ncase 6:sum=151;break;\ncase 7:sum=181;break;\ncase 8:sum=212;break;\ncase 9:sum=243;break;\ncase 10:sum=273;break;\ncase 11:sum=304;break;\ncase 12:sum=334;break;\ndefault:printf(\"data error\");break;\n}\n/***********SPACE***********/\n[[2]];\n/***********SPACE***********/\nif(year%400==0||([[3]])\nleap=1;\nelse\nleap=0;\n/***********SPACE***********/\nif([[4]])\nsum++;\nprintf(\"it is the %dth day.\",sum);\n}",
+              "topic": "输入某年某月某日，判断这一天是这一年的第几天？",
+              "blanks": [
+                {
+                  "ans": [
+                    "sum=90"
+                  ]
+                },
+                {
+                  "ans": [
+                    "sum=sum+day",
+                    "sum= sum + day",
+                    "sum+=day",
+                    "sum += day"
+                  ]
+                },
+                {
+                  "ans": [
+                    "year%4 == 0 && year%100 != 0)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "leap==1&&month>2",
+                    "leap == 1 && month>2",
+                    "leap == 1 && 2<month",
+                    "leap&&month>2",
+                    "leap && month > 2"
+                  ]
+                }
+              ],
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-codefill-2",
+              "no": 6,
+              "score": 8,
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：建立一个如下的二维数组，并按以下格式输出。\n1 0 0 0 1\n0 1 0 1 0\n0 0 1 0 0\n0 1 0 1 0\n1 0 0 0 1\n-------------------------------------------------------*/\n#include <stdio.h>\nvoid main()\n{\nint a[5][5]={0},*p[5],i,j;\nfor(i=0;i<5;i++)\n/***********SPACE***********/\np[i]=[[1]];\nfor(i=0;i<5;i++)\n{\n/***********SPACE***********/\n*([[2]]+i)=1;\n/***********SPACE***********/\n*(p[i]+5-([[3]]))=1;\n}\nfor(i=0;i<5;i++)\n{\nfor(j=0;j<5;j++)printf(\"%2d\",p[i][j]);\n/***********SPACE***********/\n[[4]];\n}\n}",
+              "topic": "建立一个如下的二维数组，并按以下格式输出。\n1 0 0 0 1\n0 1 0 1 0\n0 0 1 0 0\n0 1 0 1 0\n1 0 0 0 1",
+              "blanks": [
+                {
+                  "ans": [
+                    "&a[i][0]",
+                    "a[i]",
+                    "*(a+i)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "p[i]",
+                    "a[i]",
+                    "*(a+i)",
+                    "*(p+i)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "i+1",
+                    "1+i"
+                  ]
+                },
+                {
+                  "ans": [
+                    "putchar('\\n')",
+                    "printf(\"\\n\")"
+                  ]
+                }
+              ],
+              "paperNo": "9775"
+            },
+            {
+              "id": "9790-codefill-1",
+              "no": 7,
+              "score": 8,
+              "origNo": "15",
+              "difficulty": "中",
+              "chapterTag": "第1章",
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：分别求出一批非零整数中的偶数、奇数的平均值，用零作\n为终止标记。\n-------------------------------------------------------*/\n#include <stdio.h>\nmain()\n{\nint x,i=0,j=0;\nfloat s1=0,s2=0,av1,av2;\nscanf(\"%d\",&x);\n/***********SPACE***********/\nwhile([[1]])\n{\nif(x%2==0)\n{\ns1=s1+x;\ni++;\n}\n/***********SPACE***********/\n[[2]]\n{\ns2=s2+x;\nj++;\n}\n/***********SPACE***********/\n[[3]];\n}\nif(i!=0)\nav1=s1/i;\nelse\nav1=0;\nif(j!=0)\n/***********SPACE***********/\n[[4]] ;\nelse\nav2=0;\nprintf(\"oushujunzhi:%7.2f,jishujunzhi:%7.2f\\n\",av1,av2);\n}",
+              "topic": "分别求出一批非零整数中的偶数、奇数的平均值，用零作\n为终止标记。",
+              "blanks": [
+                {
+                  "ans": [
+                    "x != 0",
+                    "x"
+                  ]
+                },
+                {
+                  "ans": [
+                    "else",
+                    "else  if(x%2==1)",
+                    "else  if(x%2!=0)",
+                    "if(x%2)",
+                    "else if(x%2)",
+                    "if(x%2==1)",
+                    "if(x%2!=0)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "scanf(\"%d\",&x)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "av2=s2/j"
+                  ]
+                }
+              ],
+              "paperNo": "9790"
+            },
+            {
+              "id": "9790-codefill-2",
+              "no": 8,
+              "score": 8,
+              "origNo": "21",
+              "difficulty": "中",
+              "chapterTag": "第1章",
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：将一个字符串中的前N个字符复制到一个字符数组中去，\n不许使用strcpy函数。\n-------------------------------------------------------*/\n#include <stdio.h>\nmain ( )\n{\nchar str1[80],str2[80];\nint i,n;\n/***********SPACE***********/\ngets([[1]]);\nscanf(\"%d\",&n);\n/***********SPACE***********/\nfor (i=0; [[2]] ;i++)\n/***********SPACE***********/\n[[3]];\n/***********SPACE***********/\n[[4]];\nprintf(\"%s\\n\",str2);\n}",
+              "topic": "将一个字符串中的前N个字符复制到一个字符数组中去，\n不许使用strcpy函数。",
+              "blanks": [
+                {
+                  "ans": [
+                    "str1"
+                  ]
+                },
+                {
+                  "ans": [
+                    "i<n",
+                    "n>i",
+                    "i<=n-1",
+                    "n-1>=i"
+                  ]
+                },
+                {
+                  "ans": [
+                    "str2[i]=str1[i]",
+                    "*(str2+i)=*(str1+i)",
+                    "*(str2+i)=str1[i]",
+                    "str2[i]=*(str1+i)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "str2[n]='\\0'",
+                    "str2[i]='\\0'",
+                    "str2[n]=0",
+                    "str2[i]=0",
+                    "*(str2+n)='\\0'",
+                    "*(str2+i)='\\0'",
+                    "*(str2+n)=0",
+                    "*(str2+i)=0"
+                  ]
+                }
+              ],
+              "paperNo": "9790"
+            },
+            {
+              "id": "9790-codefill-4",
+              "no": 9,
+              "score": 8,
+              "origNo": "412",
+              "difficulty": "中",
+              "chapterTag": "第2章",
+              "type": "codefill",
+              "code": "/*-------------------------------------------------------\n【程序填空】\n---------------------------------------------------------\n功能：写一个函数，求一个字符串的长度，在main函数中输入字\n符串，并输出其长度。\n-------------------------------------------------------*/\n#include <stdio.h>\nmain()\n{\nint length(char *p);\nint len;\nchar str[20];\nprintf(\"please input a string:\\n\");\nscanf(\"%s\",str);\n/***********SPACE***********/\nlen=length([[1]]);\nprintf(\"the string has %d characters.\",len);\n}\n/***********SPACE***********/\n[[2]](char *p)\n{\nint n;\nn=0;\nwhile(*p!='\\0')\n{\n/***********SPACE***********/\n[[3]];\n/***********SPACE***********/\n[[4]];\n}\nreturn n;\n}",
+              "topic": "写一个函数，求一个字符串的长度，在main函数中输入字\n符串，并输出其长度。",
+              "blanks": [
+                {
+                  "ans": [
+                    "str"
+                  ]
+                },
+                {
+                  "ans": [
+                    "length",
+                    "int length"
+                  ]
+                },
+                {
+                  "ans": [
+                    "n++",
+                    "++n",
+                    "n=n+1",
+                    "n+=1",
+                    "p++",
+                    "++p",
+                    "p=p+1",
+                    "p+=1",
+                    "n = n + 1",
+                    "n += 1",
+                    "p = p + 1",
+                    "p += 1"
+                  ]
+                },
+                {
+                  "ans": [
+                    "p++",
+                    "++p",
+                    "p=p+1",
+                    "p+=1",
+                    "n++",
+                    "++n",
+                    "n=n+1",
+                    "n+=1",
+                    "p += 1",
+                    "n = n + 1",
+                    "n += 1",
+                    "p = p + 1"
+                  ]
+                }
+              ],
+              "paperNo": "9790"
+            }
+          ]
+        },
+        {
+          "key": "fix",
+          "name": "二、程序改错",
+          "tip": "共 8 题 · 64.0 分",
+          "questions": [
+            {
+              "id": "9773-fix-1",
+              "no": 1,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：求出两个非零正整数的最大公约数，并作为函数值返回。\n例如：若给num1和num2分别输入49和21，则输出的最大公约数为7。\n------------------------------------------------------*/\n#include <stdio.h>\nint fun(int a,int b)\n{\nint r,t;\nif(a<b)\n{\nt=a;\n[[F1]]\nb=a;\n[[F2]]\na=t;\n}\nr=a%b;\nwhile(r!=0)\n{\na=b;\nb=r;\n[[F3]]\nr=a/b;\n}\n[[F4]]\nreturn a;\n}\nmain()\n{\nint num1,num2,a;\nscanf(\"%d%d\",&num1,&num2);\na=fun(num1,num2);\nprintf(\"the maximum common divisor is %d\\n\\n\",a);\n}",
+              "topic": "求出两个非零正整数的最大公约数，并作为函数值返回。\n例如：若给num1和num2分别输入49和21，则输出的最大公约数为7。",
+              "blanks": [
+                {
+                  "ans": [
+                    "a=b;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "b=t;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "r=a%b;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "return b ;",
+                    "return ( b ) ;"
+                  ]
+                }
+              ],
+              "paperNo": "9773"
+            },
+            {
+              "id": "9773-fix-2",
+              "no": 2,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：有一数组内放10个整数,要求找出最小数和它的下标,然后\n把它和数组中最前面的元素即第一个数对换位置.\n------------------------------------------------------*/\n#include <stdio.h>\nmain( )\n{\nint  i,a[10],min,k=0;\nprintf(\"\\n please input array 10 elements\\n\");\nfor(i=0;i<10;i++)\n[[F1]]\nscanf(\"%d\", a[i]);\nfor(i=0;i<10;i++)\nprintf(\"%d\",a[i]);\nmin=a[0];\n[[F2]]\nfor(i=3;i<10;i++)\n[[F3]]\nif(a[i]>min)\n{\nmin=a[i];\nk=i;\n}\n[[F4]]\na[k]=a[i];\na[0]=min;\nprintf(\"\\n after eschange:\\n\");\nfor(i=0;i<10;i++)\nprintf(\"%d\",a[i]);\nprintf(\"\\nk=%d\\nmin=%d\\n\",k,min);\n}",
+              "topic": "有一数组内放10个整数,要求找出最小数和它的下标,然后\n把它和数组中最前面的元素即第一个数对换位置.",
+              "blanks": [
+                {
+                  "ans": [
+                    "scanf(\"%d\",&a[i]);",
+                    "scanf(\"%d\",a+i);"
+                  ]
+                },
+                {
+                  "ans": [
+                    "for(i=1;i<10;i++)",
+                    "for(i=0;i<10;i++)",
+                    "for(i=1;i<=9;i++)",
+                    "for(i=0;i<=9;i++)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "if(a[i]<min)",
+                    "if(*(a+i)<min)",
+                    "if(a[i]<=min)",
+                    "if(*(a+i)<=min)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "a[k]=a[0];"
+                  ]
+                }
+              ],
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-fix-1",
+              "no": 3,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：已知一个数列从第0项开始的前三项分别为0、0、1，以\n后的各项都是其相邻的前三项的和。下列给定程序中，\n函数fun的功能是：计算并输出该数列的前n项的平方根\n之和sum,n的值通过形参传入。\n例如：当n=10时，程序的输出结果应为23.197745。\n------------------------------------------------------*/\n#include <stdio.h>\n#include <math.h>\n[[F1]]\nfun (int n)\n{\ndouble sum,s0,s1,s2,s;\nint k;\n[[F2]]\nsum=0.0;\nif(n<=2) sum=0.0;\ns0=0.0;\ns1=0.0;\n[[F3]]\ns2=0.0;\n[[F4]]\nfor(k=4;k>n;k++)\n{\ns=s0+s1+s2;\nsum+=sqrt(s);\ns0=s1;s1=s2;s2=s;\n}\nreturn sum;\n}\nmain()\n{\nint n;\nscanf(\"%d\",&n);\nprintf(\"%lf\\n\",fun(n));\n}",
+              "topic": "已知一个数列从第0项开始的前三项分别为0、0、1，以\n后的各项都是其相邻的前三项的和。下列给定程序中，\n函数fun的功能是：计算并输出该数列的前n项的平方根\n之和sum,n的值通过形参传入。\n例如：当n=10时，程序的输出结果应为23.197745。",
+              "blanks": [
+                {
+                  "ans": [
+                    "double fun (int n)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "sum=1.0;",
+                    "sum=1;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "s2=1.0;",
+                    "s2=1;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "for ( k=4 ; k<=n ; k++ )",
+                    "for ( k=4 ; n>=k ; k++ )",
+                    "for ( k=4 ; k<n+1 ; k++ )",
+                    "for ( k=4 ; k<1+n ; k++ )",
+                    "for ( k=4 ; n+1>k ; k++ )",
+                    "for ( k=4 ; 1+n>k ; k++ )"
+                  ]
+                }
+              ],
+              "paperNo": "9774"
+            },
+            {
+              "id": "9774-fix-2",
+              "no": 4,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：先从键盘上输入一个3行3列矩阵的各个元素的值，然后输\n出主对角线上的元素之和sum。\n------------------------------------------------------*/\n#include <stdio.h>\nvoid fun()\n{\nint a[3][3],sum;\nint i,j;\n[[F1]]\na=0;\nfor(i=0;i<3;i++)\nfor(j=0;j<3;j++)\n[[F2]]\nscanf(\"%d\",a[i][j]);\nfor(i=0;i<3;i++)\n[[F3]]\nsum=sum+a[i][j];\n[[F4]]\nprintf(\"sum=%f\\n\",sum);\n}\nmain()\n{\nfun();\n}",
+              "topic": "先从键盘上输入一个3行3列矩阵的各个元素的值，然后输\n出主对角线上的元素之和sum。",
+              "blanks": [
+                {
+                  "ans": [
+                    "sum = 0 ;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "scanf(\"%d\",&a[i][j]);"
+                  ]
+                },
+                {
+                  "ans": [
+                    "sum = sum + a[i][i] ;",
+                    "sum + = a[i][i] ;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "printf(\"sum=%d\\n\",sum);",
+                    "printf ( \"sum=%d\\n\" , sum );"
+                  ]
+                }
+              ],
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-fix-1",
+              "no": 5,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：输入一行英文文本，将每一个单词的第一个字母变成大\n写。\n例如：输入\"This is a C program.\"，输出为\"This is A C Program.\"。\n------------------------------------------------------*/\n#include <string.h>\n#include <stdio.h>\n#include <conio.h>\n[[F1]]\nfun(char p)\n{\nint k=0;\n[[F2]]\ndo while(*p=='\\0')\n{\nif(k==0&&*p!=' ')\n{\n*p=toupper(*p);\n[[F3]]\nk=0;\n}\nelse if(*p!=' ')\nk=1;\nelse\nk=0;\n[[F4]]\n*p+;\n}\n}\nmain()\n{\nchar str[81];\nprintf(\"please input a English text line:\");\ngets(str);\nprintf(\"The original text line is :\");\nputs(str);\nfun(str);\nprintf(\"The new text line is :\");\nputs(str);\n}",
+              "topic": "输入一行英文文本，将每一个单词的第一个字母变成大\n写。\n例如：输入\"This is a C program.\"，输出为\"This is A C Program.\"。",
+              "blanks": [
+                {
+                  "ans": [
+                    "fun(char *p)",
+                    "fun(char p[])",
+                    "void fun(char p[])",
+                    "void fun(char *p)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "while(*p!='\\0')",
+                    "while(*p)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "k=1;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "p++;",
+                    "p=1+p;",
+                    "++p;",
+                    "p=p+1;",
+                    "p+=1;"
+                  ]
+                }
+              ],
+              "paperNo": "9775"
+            },
+            {
+              "id": "9775-fix-2",
+              "no": 6,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：求1到20的阶乘的和。\n------------------------------------------------------*/\n#include <stdio.h>\nfun()\n{\nint n,j;\nfloat s=0.0,t=1.0;\nfor(n=1;n<=20;n++)\n{\n[[F1]]\ns=1;\nfor(j=1;j<=n;j++)\n[[F2]]\nt=t*n;\n[[F3]]\ns+t=s;\n}\n[[F4]]\nprintf(\"jiecheng=%d\\n\",s);\n}\nmain()\n{\nfun();\n}",
+              "topic": "求1到20的阶乘的和。",
+              "blanks": [
+                {
+                  "ans": [
+                    "t=1;",
+                    "t=1.0;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "t= t * j ;",
+                    "t*=j;",
+                    "t=j*t;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "s= s + t ;",
+                    "s+=t;",
+                    "s=t+s;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "printf(\"jiecheng=%f\\n\",s);"
+                  ]
+                }
+              ],
+              "paperNo": "9775"
+            },
+            {
+              "id": "9789-fix-1",
+              "no": 7,
+              "score": 8,
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：判断m是否为素数，若是返回1，否则返回0。\n------------------------------------------------------*/\n#include <stdio.h>\n[[F1]]\nvoid  fun( int n)\n{\nint i,k=1;\nif(m<=1) k=0;\n[[F2]]\nfor(i=1;i<m;i++)\n[[F3]]\nif(m%i=0) k=0;\n[[F4]]\nreturn m;\n}\nvoid main()\n{\nint m,k=0;\nfor(m=1;m<100;m++)\nif(fun(m)==1)\n{\nprintf(\"%4d\",m);k++;\nif(k%5==0) printf(\"\\n\");\n}\n}",
+              "topic": "判断m是否为素数，若是返回1，否则返回0。",
+              "blanks": [
+                {
+                  "ans": [
+                    "int  fun( int m)",
+                    "fun( int m)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "for(i=2;i<m;i++)",
+                    "for(i=2;m>i;i++)",
+                    "for(i=2;i<=m-1;i++)",
+                    "for(i=2;m-1>=i;i++)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "if( m%i == 0 ) k=0;"
+                  ]
+                },
+                {
+                  "ans": [
+                    "return k;"
+                  ]
+                }
+              ],
+              "paperNo": "9789"
+            },
+            {
+              "id": "9790-fix-1",
+              "no": 8,
+              "score": 8,
+              "origNo": "4",
+              "difficulty": "易",
+              "chapterTag": "第1章",
+              "type": "fix",
+              "code": "/*------------------------------------------------------\n【程序改错】\n--------------------------------------------------------\n功能：在一个已按升序排列的数组中插入一个数，插入后，数\n组元素仍按升序排列。\n------------------------------------------------------*/\n#include <stdio.h>\n#define N 11\nmain()\n{\nint i,number,a[N]={1,2,4,6,8,9,12,15,149,156};\nprintf(\"please enter an integer to insert in the array:\\n\");\n[[F1]]\nscanf(\"%d\",&number)\nprintf(\"The original array:\\n\");\nfor(i=0;i<N-1;i++)\nprintf(\"%5d\",a[i]);\nprintf(\"\\n\");\n[[F2]]\nfor(i=N-1;i>=0;i--)\nif(number<=a[i])\n[[F3]]\na[i]=a[i-1];\nelse\n{\na[i+1]=number;\n[[F4]]\nexit;\n}\nif(number<a[0]) a[0]=number;\nprintf(\"The result array:\\n\");\nfor(i=0;i<N;i++)\nprintf(\"%5d\",a[i]);\nprintf(\"\\n\");\n}",
+              "topic": "在一个已按升序排列的数组中插入一个数，插入后，数\n组元素仍按升序排列。",
+              "blanks": [
+                {
+                  "ans": [
+                    "scanf(\"%d\",&number);"
+                  ]
+                },
+                {
+                  "ans": [
+                    "for(i=N-2;i>=0;i--)",
+                    "for(i=N-2;0<=i;i--)"
+                  ]
+                },
+                {
+                  "ans": [
+                    "a[ i + 1 ]=a[i];"
+                  ]
+                },
+                {
+                  "ans": [
+                    "break;"
+                  ]
+                }
+              ],
+              "paperNo": "9790"
+            }
+          ]
+        },
+        {
+          "key": "prog",
+          "name": "三、程序设计",
+          "tip": "共 4 题 · 52.0 分",
+          "questions": [
+            {
+              "id": "9773-prog-1",
+              "no": 1,
+              "score": 13,
+              "type": "prog",
+              "code": "/*------------------------------------------------\n【程序设计】\n--------------------------------------------------\n功能：编写函数fun，求任一整数m的n次方。\n------------------------------------------------*/\n#include <stdio.h>\nvoid  wwjt();\nlong fun(int m,int n)\n{\n/**********Program**********/\n/**********  End  **********/\n}\nmain()\n{\nint m,n;\nlong  s;\nlong fun(int,int);\nprintf(\"输入m和n的值:\");\nscanf(\"%d,%d\",&m,&n);\ns=fun(m,n);\nprintf(\"s=%ld\\n\",s);\nwwjt();\n}\nvoid wwjt()\n{\nFILE *IN,*OUT;\nint n;\nint i[2];\nlong o;\nIN=fopen(\"in.dat\",\"r\");\nif(IN==NULL)\n{\nprintf(\"Read FILE Error\");\n}\nOUT=fopen(\"out.dat\",\"w\");\nif(OUT==NULL)\n{\nprintf(\"Write FILE Error\");\n}\nfor(n=0;n<2;n++)\n{\nfscanf(IN,\"%d\",&i[n]);\n}\no = fun(i[0],i[1]);\nfprintf(OUT,\"%ld\\n\",o);\nfclose(IN);\nfclose(OUT);\n}",
+              "topic": "编写函数fun，求任一整数m的n次方。",
+              "ref": "long int x=1;\nint i;\nfor(i=1;i<=n;i++)\nx=x*m;\nreturn x;",
+              "paperNo": "9773"
+            },
+            {
+              "id": "9774-prog-1",
+              "no": 2,
+              "score": 13,
+              "type": "prog",
+              "code": "/*------------------------------------------------\n【程序设计】\n--------------------------------------------------\n功能：求k！（k〈13），所求阶乘的值作为函数值返回。\n（要求使用递归）\n------------------------------------------------*/\n#include <stdio.h>\n#include\"conio.h\"\nvoid  wwjt();\nlong fun(int k)\n{\n/**********Program**********/\n/**********  End  **********/\n}\nmain()\n{\nint m;\nprintf(\"Enter m: \");\nscanf(\"%d\", &m);\nprintf(\"\\nThe result is %ld\\n\", fun(m));\nwwjt();\n}\nvoid wwjt()\n{\nFILE *IN,*OUT;\nint s ;\nint t;\nlong o;\nIN=fopen(\"in.dat\",\"r\");\nif(IN==NULL)\n{\nprintf(\"Read FILE Error\");\n}\nOUT=fopen(\"out.dat\",\"w\");\nif(OUT==NULL)\n{\nprintf(\"Write FILE Error\");\n}\nfor(s=1;s<=5;s++)\n{\nfscanf(IN,\"%d\",&t);\no=fun(t);\nfprintf(OUT,\"%ld\\n\",o);\n}\nfclose(IN);\nfclose(OUT);\n}",
+              "topic": "求k！（k〈13），所求阶乘的值作为函数值返回。\n（要求使用递归）",
+              "ref": "if (k>0)\nreturn(k*fun(k-1));\nelse if(k==0)\nreturn 1L;",
+              "paperNo": "9774"
+            },
+            {
+              "id": "9775-prog-1",
+              "no": 3,
+              "score": 13,
+              "type": "prog",
+              "code": "/*------------------------------------------------\n【程序设计】\n--------------------------------------------------\n功能：对任意输入的 x，用下式计算并输出 y 的值。\n5      x<10\ny=    0      x=10\n-5      x>10\n------------------------------------------------*/\n#include<stdio.h>\nvoid wwjt();\nint fun(int n)\n{\n/**********Program**********/\n/**********  End  **********/\n}\nvoid main ()\n{\nint  x,y;\nprintf(\"enter x:\");\nscanf(\"%d\",&x);\ny=fun(x);\nprintf(\"x=%d,y=%d\\n\",x,y);\nwwjt();\n}\nvoid wwjt()\n{\nFILE *IN,*OUT;\nint i;\nint iIN;\nlong int iOUT;\nIN=fopen(\"in.dat\",\"r\");\nif(IN==NULL)\n{\nprintf(\"Please Verify The Currernt Dir..it May Be Changed\");\n}\nOUT=fopen(\"out.dat\",\"w\");\nif(OUT==NULL)\n{\nprintf(\"Please Verify The Current Dir.. it May Be Changed\");\n}\nfor(i=0;i<5;i++)\n{\nfscanf(IN,\"%d\",&iIN);\niOUT=fun(iIN);\nfprintf(OUT,\"%ld\\n\",iOUT);\n}\nfclose(IN);\nfclose(OUT);\n}",
+              "topic": "对任意输入的 x，用下式计算并输出 y 的值。\n5      x<10\ny=    0      x=10\n-5      x>10",
+              "ref": "写法1：\nint m;\nif(n<10)\nm=5;\nelse\nif(n==10) m=0;\nelse m=-5;\nreturn m;\n写法2：\nint m;\nif(n>=10)\nif(n>10)\nm=-5;\nelse m=0;\nelse m=5;\nreturn m;\n写法3：\nint m;\nif(n>10)\nm=-5;\nif(n==10)\nm=0;\nif(n<10)\nm=5;\nreturn m;",
+              "paperNo": "9775"
+            },
+            {
+              "id": "9790-prog-1",
+              "no": 4,
+              "score": 13,
+              "origNo": "387",
+              "difficulty": "中",
+              "chapterTag": "第2章",
+              "type": "prog",
+              "code": "/*------------------------------------------------\n【程序设计】\n--------------------------------------------------\n功能：求一批数中最大值和最小值的差。\n------------------------------------------------*/\n#define N 30\n#include \"stdlib.h\"\n#include <stdio.h>\nvoid  wwjt();\nint max_min(int a[],int n)\n{\n/**********Program**********/\n/**********  End  **********/\n}\nmain()\n{\nint a[N],i,k;\nfor(i=0;i<N;i++)\na[i]=random(51)+10;\nfor(i=0;i<N;i++)\n{\nprintf(\"%5d\",a[i]);\nif((i+1)%5==0) printf(\"\\n\");\n}\nk=max_min(a,N);\nprintf(\"the result is:%d\\n\",k);\nwwjt();\n}\nvoid wwjt()\n{\nFILE *IN,*OUT;\nint n;\nint i[30];\nint o;\nIN=fopen(\"in.dat\",\"r\");\nif(IN==NULL)\n{\nprintf(\"Read FILE Error\");\n}\nOUT=fopen(\"out.dat\",\"w\");\nif(OUT==NULL)\n{\nprintf(\"Write FILE Error\");\n}\nfor(n=0;n<5;n++)\n{\nfscanf(IN,\"%d\",&i[n]);\n}\no=max_min(i,5);\nfprintf(OUT,\"%d\\n\",o);\nfclose(IN);\nfclose(OUT);\n}",
+              "topic": "求一批数中最大值和最小值的差。",
+              "ref": "int i,max,min;\nmax=min=a[0];\nfor(i=1;i<n;i++)\nif(a[i]>max) max=a[i];\nelse if(a[i]<min) min=a[i];\nreturn(max-min);",
+              "paperNo": "9790"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
