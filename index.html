@@ -310,8 +310,8 @@ $('bookTab').onclick=()=>openWrongBook();
 $('historyTab').onclick=()=>openHistory();
 function footerInfo(kind){
  const body=el('div'),f=FOOTER_INFO;
- if(kind==='联系我们')body.append(el('p','excerpt',f.contact||'尚未设置联系方式。'));
- if(kind==='关于作者')body.append(el('p','excerpt',f.author||'尚未设置作者介绍。'));
+ if(kind==='联系我们')body.append(el('p','excerpt',f.contact||'联系作者：moounod@outlook.com'));
+ if(kind==='关于作者')body.append(el('p','excerpt',f.author||'GitHub:Mounod'));
  if(kind==='关于系统')body.append(el('p','excerpt','Qraft 题测支持单选、多选、判断和填空判分。程序题仅展示参考内容。'));
  if(kind==='友链'){
   const links=String(f.friends||'').split('\n').filter(Boolean);let count=0;
