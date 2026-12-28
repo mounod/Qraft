@@ -1,6 +1,9 @@
 {
     "files":
     [
+        “banks/流浪地球.json”
+        "banks/Java1.json",
+        "banks/Java2.json",
         "banks/ch01.json",
         "banks/ch02.json",
         "banks/ch03.json",
