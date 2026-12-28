@@ -1,1 +1,14 @@
-{"files":["banks/ai-2026-final.json"]}
+{
+    "files":
+    [
+        "banks/ai-2026-final.json",
+        "banks/ch01.json",
+        "banks/ch02.json",
+        "banks/ch03.json",
+        "banks/ch04.json",
+        "banks/ch05.json",
+        "banks/ch06.json",
+        "banks/ch07.json",
+        "banks/ch08.json"
+    ]
+}
