@@ -156,7 +156,7 @@ header #newRound{width:auto;margin:0;text-align:center}
 #questionCard,.quick-item{scroll-margin-top:calc(var(--header-height,64px) + var(--stats-height,42px) + 12px)}
 .nav-track{top:calc(var(--header-height,64px) + var(--stats-height,42px) + 10px)}
 .toolbar>label{display:inline-flex;align-items:center;gap:9px}
-.nav-box>.panel{height:var(--nav-height,var(--nav-available-height,calc(100dvh - 180px)));max-height:var(--nav-available-height,calc(100dvh - 180px));flex:none}
+.nav-box>.panel{height:max(110px,calc(100dvh - var(--header-height,64px) - var(--stats-height,42px) - 22px));max-height:none;flex:none}
 @media(max-width:620px){.nav-box .grid{grid-template-columns:repeat(auto-fill,minmax(25px,1fr))}}
 </style>
 
@@ -207,6 +207,187 @@ header #newRound{width:auto;margin:0;text-align:center}
  .nav-slot,.nav-slot.custom-height{top:calc(var(--header-height,48px) + var(--stats-height,46px))}
  #questionCard,.quick-item{scroll-margin-top:calc(var(--header-height,48px) + var(--stats-height,46px) + var(--mobile-nav-height,52px) + 8px)}
 }
+.shell{width:100%;max-width:1200px;padding-inline:22px}
+header{padding-inline:max(22px,calc((100vw - 1156px)/2))}
+#empty{width:100%;max-width:none;min-width:0;margin:20px auto;padding:clamp(16px,2.5vw,30px)}
+.welcome-list{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:12px;margin-top:18px}
+.welcome-list .paper-tile{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0;padding:14px;text-align:left;min-width:0}
+.paper-tile .tile-title{font-size:15px;font-weight:650;overflow-wrap:anywhere}
+.tile-meta{font-size:12px;color:var(--muted)}.tile-track{height:5px;background:var(--line);border-radius:5px;overflow:hidden}
+.tile-track i{display:block;height:100%;background:var(--accent)}
+#questionCard{max-width:none;min-height:0;padding:clamp(16px,2.5vw,32px)}
+#questionCard .option{max-width:760px}
+.option:has(input:checked):not(.mark-correct):not(.mark-wrong){background:#edf1f6;border-color:#91a1b3}
+.foot{position:static;justify-content:flex-start;gap:10px}
+.option.mark-correct,.option.mark-correct:has(input:checked){background:#e1f1e3;border-color:#79ad81;color:#20532b}
+.option.mark-wrong,.option.mark-wrong:has(input:checked){background:#fbe5e4;border-color:#d57e79;color:#862c28}
+.answer-input.mark-correct{background:#e1f1e3;border-color:#79ad81}
+.answer-input.mark-wrong{background:#fbe5e4;border-color:#d57e79}
+.feedback.feedback-good{background:#e1f1e3;border-color:#9abd9b}
+.feedback.feedback-bad{background:#fbe5e4;border-color:#dca09b}
+.feedback.feedback-part{background:#fff1d7;border-color:#d8b877}
+.code-block{display:flex;width:max-content;max-width:100%;overflow:auto;background:#25332e;color:#edf3ed;border-radius:8px;margin:12px 0;line-height:1.65}
+.code-block pre{margin:0;padding:12px 14px;font:14px/1.65 Consolas,monospace;white-space:pre;background:transparent;overflow:visible;border:0}
+.code-block .line-nums{color:#a1b4aa;border-right:1px solid #536158;text-align:right;user-select:none;padding-right:10px}
+.resize-handle::before{content:"⋮";position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:10px;height:36px;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--muted);font-size:16px;line-height:1}
+.resize-handle:hover::before,.resize-handle:focus-visible::before{border-color:var(--accent);color:var(--accent)}
+.resize-height::after{width:36px;height:8px;border:1px solid var(--line);border-radius:6px;background:var(--paper) radial-gradient(circle,var(--muted) 1px,transparent 1.5px) center/6px 5px repeat-x}
+.resize-height:hover::after,.resize-height:focus-visible::after,.resize-height.dragging::after{border-color:var(--accent)}
+body.practicing .shell{max-width:none}
+@media(max-width:760px){.shell,header{padding-inline:10px}.resize-handle::before{display:none}#questionCard{padding:14px}}
+@media(max-width:760px){.nav-box>.panel{height:auto;max-height:none}}
+.foot{display:grid;grid-template-columns:1fr minmax(0,1fr) 1fr;align-items:center;gap:8px}
+.foot>button:first-child{justify-self:start}.foot>button:last-child{justify-self:end}
+.foot .muted{display:block;text-align:center;overflow-wrap:anywhere}
+@media(min-width:761px){
+ header{flex-wrap:wrap}
+ .header-tools{display:flex;flex:1 1 0;min-width:0;align-items:center;justify-content:space-between;gap:10px}
+ header .toolbar{flex:1 1 0;min-width:0;flex-wrap:nowrap;gap:8px}
+ header .toolbar>label{flex:1 1 180px;min-width:0;white-space:nowrap}
+ header .toolbar select{min-width:0;width:100%;max-width:100%;text-overflow:ellipsis}
+ header .toolbar>button,header .mode-switch,header .actions{flex:none}
+ .layout{align-items:stretch;min-height:max(0px,calc(100dvh - var(--header-height,64px) - var(--stats-height,42px) - var(--footer-height,42px) - var(--shell-padding-y,40px)))}
+ .nav-track{position:absolute;inset:0;top:0;height:100%}
+ .nav-box,.nav-box>.panel{height:100%;min-height:0}
+ .nav-box>.panel{display:flex;flex-direction:column;align-items:stretch;overflow:hidden}
+ .nav-box>.panel>h3,.nav-box>.panel>select{flex:none}
+ #nav{overflow:auto;max-height:max(110px,calc(100dvh - var(--header-height,64px) - var(--stats-height,42px) - 120px))}
+}
+@media(min-width:761px) and (max-width:1100px){
+ .header-tools{flex-basis:100%}
+}
+@media(max-width:480px){.foot{gap:4px}.foot>button{padding:5px 7px}.foot .muted{font-size:11px}}
+.mode-switch button{width:48px;flex:0 0 48px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,185px));justify-content:start;gap:0}
+.stats .stat{display:flex;align-items:baseline;gap:6px;min-width:0}
+.stats .stat strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(min-width:761px){
+ header .toolbar>label{flex:0 0 280px;width:280px;min-width:280px}
+ header .toolbar select{flex:1 1 0;min-width:0;width:0;max-width:none;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:760px){
+ header .toolbar>label{flex:0 0 100%;width:100%;min-width:0}
+ header .toolbar select{flex:1 1 0;min-width:0;width:0;max-width:none}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}
+ .stats .stat:nth-child(odd){border-left:0}
+}
+#clearDialog{width:min(500px,calc(100vw - 28px));max-height:calc(100dvh - 28px);padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:0 18px 60px #19271f30;overflow:auto}
+#clearDialog::backdrop{background:#202c2870;backdrop-filter:blur(3px)}
+.clear-head{display:flex;align-items:center;gap:12px;padding:20px 20px 14px}
+.clear-icon{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:#fbe7e4;color:#a52c2c}
+.clear-head h2{font-size:20px;margin:0;line-height:1.35}
+.clear-head .clear-close{margin-left:auto;align-self:flex-start;padding:0;width:30px;height:30px;border:0;background:transparent;font-size:23px;color:var(--muted);line-height:1}
+.clear-body{padding:0 20px 18px}
+.clear-body p{font-size:14px;color:var(--muted);line-height:1.6}
+.clear-body .clear-summary{background:#faf0ed;border:1px solid #ecd6d0;color:#843b31;padding:10px 12px;border-radius:9px;margin:12px 0}
+#clearDialog label{font-size:13px;font-weight:600;margin:14px 0 5px}
+#clearDialog input{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:white}
+.clear-actions{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:var(--ground)}
+#clearDialog .clear-actions .danger-btn:disabled{opacity:.48}
+.nav-box .num.current{outline:none;box-shadow:inset 0 0 0 2px var(--accent);font-weight:700}
+.nav-box .num:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
+@media(min-width:761px){
+ .nav-box>.panel{display:block;overflow:visible}
+ .nav-content{position:sticky;top:calc(var(--header-height,64px) + var(--stats-height,42px) + 10px);display:flex;flex-direction:column;max-height:max(110px,calc(100dvh - var(--header-height,64px) - var(--stats-height,42px) - 40px));min-height:0}
+ .nav-content>h3,.nav-content>select{flex:none}
+ .nav-content #nav{overflow:auto;min-height:0;max-height:none}
+}
+@media(max-width:760px){
+ .nav-content{display:contents}
+ .nav-content>h3{display:none}
+}
+html{scrollbar-gutter:stable}
+:root{--radius-control:6px;--radius-surface:10px}
+button,select,.answer-input,.drawer-tools input,.drawer-tools select,.more summary,
+.mode-switch,.num,.option,.drawer-close,#clearDialog input,.clear-close,.clear-icon,
+.settings-dialog .danger-btn,.clear-body .clear-summary{border-radius:var(--radius-control)}
+.toolbar,.panel,.card,.drawer-card,.settings-dialog,#clearDialog,.more-menu,
+.notice,.feedback,.quick-intro,.quick-answer,.code-block,.code{border-radius:var(--radius-surface)}
+.stats{grid-auto-rows:28px;align-content:start}
+.stats .stat{height:28px;align-items:center;white-space:nowrap}
+.stats .stat .muted,.stats .stat strong{white-space:nowrap}
+@media(max-width:760px){
+ .stats{grid-auto-rows:24px}
+ .stats .stat{height:24px}
+}
+@media(max-width:380px){
+ .stats .stat{gap:3px;padding-inline:2px}
+ .stats .stat .muted,.stats .stat strong{font-size:10px}
+}
+body.practicing .shell{padding-top:0}
+.stats{width:100%;height:34px;min-height:34px;max-height:34px;grid-template-rows:28px;overflow:hidden}
+.foot{position:sticky;bottom:20px;z-index:3;padding:10px 12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-surface);box-shadow:0 3px 12px #28332f12}
+@media(max-width:760px){
+ .stats{height:56px;min-height:56px;max-height:56px;grid-template-rows:repeat(2,24px)}
+ .foot{bottom:max(10px,env(safe-area-inset-bottom));padding:8px}
+}
+:root{--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px}
+button,select{padding:var(--space-1) var(--space-3)}
+header,.brand-tools,.header-tools,header .toolbar,header .actions,.toolbar>label,
+.actions,.question-head,.drawer-tools,.selection-tools,.export-tools,.book-row{gap:var(--space-2)}
+header .toolbar>label{gap:var(--space-2)}
+.mode-switch{gap:var(--space-1);padding:var(--space-1)}
+.mode-switch button{padding:var(--space-1)}
+.panel{padding:var(--space-3)}
+.nav-content>h3,.nav-content>select{margin:0 0 var(--space-2)}
+.nav-box .section{margin-top:var(--space-4)}
+.nav-box .section:first-child{margin-top:var(--space-1)}
+.nav-box .section h3{margin-bottom:var(--space-1)}
+.nav-box .grid{gap:var(--space-1)}
+.stats .stat{gap:var(--space-1);padding-inline:var(--space-3)}
+.question-head{margin-bottom:var(--space-4)}
+#questionCard{padding:var(--space-6)}
+.question{margin:var(--space-4) 0}
+.option{gap:var(--space-2);padding:var(--space-2) var(--space-3);margin:0 0 var(--space-2)}
+.option input{margin:0;flex:none;align-self:baseline}
+.field{gap:var(--space-2);margin:var(--space-2) 0}
+.field label{min-width:0}
+.check,.drawer-card .pick{gap:var(--space-2)}
+.footer-links,.site-footer .footer-links{gap:var(--space-2) var(--space-3)}
+.drawer-tools,.selection-tools,.export-tools{gap:var(--space-2)}
+.answer-input{padding:var(--space-1) var(--space-2)}
+.inline-input{margin:0 var(--space-1)}
+#questionCard>.actions{margin-top:var(--space-4)}
+.foot{gap:var(--space-2);padding:var(--space-2) var(--space-3);margin-top:var(--space-4)}
+.feedback,.quick-intro,.quick-answer,.code-block{margin-top:var(--space-3)}
+.feedback{padding:var(--space-3)}
+.quick-item{padding:var(--space-4) 0}
+.quick-item .option{margin:0 0 var(--space-2);padding:var(--space-2) var(--space-3)}
+.welcome-list{gap:var(--space-3);margin-top:var(--space-4)}
+.welcome-list .paper-tile{gap:var(--space-2);padding:var(--space-4)}
+#empty .welcome-actions{gap:var(--space-2);margin:var(--space-4) 0}
+.drawer-body,.clear-body{padding-inline:var(--space-4)}
+.drawer-card{padding:var(--space-3);margin:var(--space-2) 0}
+.clear-head{gap:var(--space-3);padding:var(--space-4)}
+.clear-actions{gap:var(--space-2);padding:var(--space-3) var(--space-4)}
+@media(min-width:761px){
+ .nav-content{display:grid;grid-template-rows:auto auto minmax(0,1fr);overflow:hidden}
+ .nav-content>h3,.nav-content>select{position:relative;z-index:1;background:var(--paper)}
+ .nav-content #nav{position:relative;overflow-y:auto;overscroll-behavior:contain;scroll-padding-block:var(--space-1)}
+}
+@media(max-width:760px){
+ header,.header-tools,header .toolbar,header .actions{gap:var(--space-2)}
+ #questionCard{padding:var(--space-4)}
+ .stats .stat{gap:var(--space-1);padding-inline:var(--space-1)}
+ .stats .stat{padding-inline:var(--space-1)}
+ .nav-box .panel{gap:var(--space-1);padding:var(--space-1) 0}
+ .nav-content>select{margin:0}
+ .nav-box .section{margin:0;gap:var(--space-1)}
+ .nav-box .section h3{margin:0}
+ .nav-box .num{padding:var(--space-1) 0}
+ .foot{padding:var(--space-2);gap:var(--space-1)}
+}
+@media(min-width:761px){
+ .nav-content{display:flex;flex-direction:column;height:min(100%,max(110px,calc(100dvh - var(--header-height,64px) - var(--stats-height,42px) - 40px)));max-height:none;overflow:hidden}
+ .nav-controls{display:grid;gap:var(--space-2);flex:none;padding-bottom:var(--space-2);background:var(--paper)}
+ .nav-controls h3{margin:0;font-size:15px;font-weight:650}
+ .nav-controls select{width:100%;min-width:0}
+ .nav-content #nav{flex:1 1 0;min-height:0;overflow:auto}
+}
+@media(max-width:760px){
+ .nav-controls{display:contents}
+ .nav-controls h3{display:none}
+}
 </style>
 </head>
 <body>
@@ -215,7 +396,7 @@ header #newRound{width:auto;margin:0;text-align:center}
 <button id="mobileTools" aria-expanded="false" aria-controls="headerTools">工具 ▾</button>
 <div class="header-tools" id="headerTools">
 <div class="toolbar"><label>练习卷  <select id="paper"></select></label>
-<button id="newRound">开始新一轮</button><div class="mode-switch" role="group" aria-label="练习模式"><button id="instant" aria-pressed="true">即时判题</button><button id="deferred" aria-pressed="false">统一结算</button><button id="quick" aria-pressed="false">速览模式</button></div>
+<button id="newRound">开始新一轮</button><div class="mode-switch" role="group" aria-label="练习模式"><button id="instant" aria-pressed="true">即判</button><button id="deferred" aria-pressed="false">统一</button><button id="quick" aria-pressed="false">速览</button></div>
 <button id="settle" hidden>结算本卷</button></div>
 <div class="actions"><button id="exitPractice">退出练习</button><button id="wrongBook">错题库</button><details class="more"><summary>更多 ▾</summary><div class="more-menu"><button id="managePapers">管理题单</button><button id="history">练习历史</button><button id="backup">导出进度</button><button id="restore">恢复进度</button><button id="clearCache" class="danger">清空缓存</button></div></details></div>
 </div></header>
@@ -225,16 +406,21 @@ header #newRound{width:auto;margin:0;text-align:center}
 <div id="workspace" hidden>
 <div class="stats" id="stats"></div>
 <div class="layout">
-<div class="nav-slot"><div class="nav-track"><div class="nav-box"><aside class="panel"><h3>题目导航</h3><select id="filter" aria-label="筛选题目"><option value="all">全部题目</option><option value="unanswered">未作答</option><option value="wrong">本轮错误 / 部分正确</option><option value="book">本卷错题库</option><option value="view">提前查看</option><option value="pending">待判题</option></select>
-<div id="nav" role="navigation" aria-label="题目导航"></div></aside>
-<div id="resizeNavHeight" class="resize-height" role="separator" aria-label="调整题目导航长度" aria-orientation="horizontal" aria-valuemin="110" aria-valuemax="2000" tabindex="0" title="拖动调整导航长度，双击恢复自动"></div></div></div></div>
-<div id="resizeNav" class="resize-handle" role="separator" aria-label="调整题目导航宽度" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" tabindex="0" title="拖动调整导航宽度"></div>
+<div class="nav-slot"><div class="nav-track"><div class="nav-box"><aside class="panel"><div class="nav-content"><div class="nav-controls"><h3>题目导航</h3><select id="filter" aria-label="筛选题目"><option value="all">全部题目</option><option value="unanswered">未作答</option><option value="wrong">本轮错误 / 部分正确</option><option value="book">本卷错题库</option><option value="view">提前查看</option><option value="pending">待判题</option></select></div>
+<div id="nav" role="navigation" aria-label="题目导航"></div></div></aside>
+</div></div></div>
+<div id="resizeNav" class="resize-handle" role="separator" aria-label="调整题目导航宽度" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" tabindex="0" title="拖动调整导航宽度，双击恢复默认"></div>
 <article class="card" id="questionCard"></article>
 </div></div>
 <div class="card empty" id="empty"><h2>欢迎使用 Qraft 题测</h2><p>选择已有练习卷继续作答，或导入新的题库。</p><p class="muted">支持 JSON 和 ZIP，题库及进度保存在本机。</p><div class="welcome-actions"><button class="primary" id="emptyLoad">导入题库</button><button id="welcomeManage">管理题单</button></div><div id="welcomeList" class="welcome-list"></div></div>
 </main>
  <footer class="site-footer"><div class="footer-links"><span>Qraft 题测</span><button id="contactLink">联系我们</button><button id="authorLink">关于作者</button><button id="friendsLink">友链</button><button id="aboutLink">关于系统</button></div><p id="saveStatus" class="footer-meta"></p><div id="bankControls" class="footer-links" hidden><span id="bankSyncStatus" role="status"></span><button id="checkBanks">检查题库</button><button id="updateBanks" hidden>更新题库</button></div></footer>
-<dialog id="clearDialog" class="settings-dialog"><h2>清空本系统缓存</h2><p class="danger">此操作将删除本机保存的题库、作答进度、练习历史、错题库和页面设置。删除后无法撤销。</p><p class="muted">建议先导出进度，并关闭其他打开本系统的页面。</p><label>输入“清空”以确认<input id="clearPhrase" autocomplete="off"></label><div class="actions"><button id="cancelClear">取消</button><button id="confirmClear" class="danger-btn" disabled>永久清空</button></div></dialog>
+ <dialog id="clearDialog" class="settings-dialog" aria-labelledby="clearTitle" aria-describedby="clearDescription">
+ <div class="clear-head"><span class="clear-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7M14 10v7"/></svg></span><h2 id="clearTitle">清空本地数据</h2><button id="closeClear" class="clear-close" aria-label="关闭">×</button></div>
+ <div class="clear-body"><p id="clearDescription">将删除当前浏览器保存的题单、作答进度、练习历史、错题和设置。</p>
+ <p class="clear-summary">删除后无法恢复，请先备份进度。</p>
+ <label for="clearPhrase">输入“清空”以确认</label><input id="clearPhrase" autocomplete="off" placeholder="清空" spellcheck="false"></div>
+ <div class="clear-actions"><button id="cancelClear">取消</button><button id="confirmClear" class="danger-btn" disabled>永久清空</button></div></dialog>
 
 <div id="notice" class="notice" hidden role="status" aria-live="polite"></div>
 <aside id="dialog" class="drawer" hidden aria-label="练习记录">
@@ -313,8 +499,9 @@ function evaluate(q){const a=answer(q);let parts=[],earned=0;
  const ok=parts.every(Boolean);return {points:session().revealed[q.id]?0:round(earned),parts,ok,locked:!!session().revealed[q.id]}}
 function grade(q,log=true){if(!scored(q))return;const r=evaluate(q);const s=session();s.gradedBefore??={};if(!r.locked&&answered(q))s.gradedBefore[q.id]=true;s.results[q.id]=r;if(answered(q))recordWrong(paper(),q,r,answer(q));if(!$('dialog').hidden&&$('dialogTitle').textContent==='错题库')drawerRefresh?.();if(log)event('判题',q,{answer:structuredClone(answer(q)),result:r});return r}
 function status(q){const s=session(),r=s.results[q.id];if(!scored(q))return 'display';if(s.revealed[q.id])return 'view';if(!state.instant&&!s.settled)return answered(q)?'draft':'plain';if(r)return r.ok?'good':r.parts.some(Boolean)?'part':'bad';return answered(q)?'draft':'plain'}
-function updateAnswer(q,a){cancelAdvance();const s=session(),before=status(q),hadResult=!!s.results[q.id],wasSettled=s.settled;s.answers[q.id]=a;delete s.results[q.id];s.settled=false;queueDraftSave();if(before!==status(q)||hadResult||wasSettled){renderNav();renderStats()}const f=$('feedback');if(f)f.remove();}
-function commit(q){event('作答',q,{answer:structuredClone(answer(q))});save()}
+function clearAnswerMarks(){for(const n of $('questionCard').querySelectorAll('.mark-correct,.mark-wrong')){n.classList.remove('mark-correct','mark-wrong');n.removeAttribute('aria-invalid')}}
+function updateAnswer(q,a){cancelAdvance();clearAnswerMarks();const s=session(),before=status(q),hadResult=!!s.results[q.id],wasSettled=s.settled;s.answers[q.id]=a;delete s.results[q.id];s.settled=false;queueDraftSave();if(before!==status(q)||hadResult||wasSettled){renderNav();renderStats()}const f=$('feedback');if(f)f.remove();}
+function commit(q){save()}
 function showDialog(title,body){drawerRefresh=null;$('drawerTabs').hidden=!['错题库','练习历史'].includes(title);$('dialogTitle').textContent=title;$('dialogBody').replaceChildren(body);$('dialog').hidden=false;$('dialogBody').scrollTop=0;$('bookTab').setAttribute('aria-current',title==='错题库'?'page':'false');$('historyTab').setAttribute('aria-current',title==='练习历史'?'page':'false')}
 function closeDrawer(){$('dialog').hidden=true;drawerRefresh=null}
 $('closeDialog').onclick=closeDrawer;
@@ -334,6 +521,7 @@ function footerInfo(kind){
 }
 for(const [id,kind] of [['contactLink','联系我们'],['authorLink','关于作者'],['friendsLink','友链'],['aboutLink','关于系统']])$(id).onclick=()=>footerInfo(kind);
 $('clearCache').onclick=()=>{cancelAdvance();$('clearPhrase').value='';$('confirmClear').disabled=true;$('clearDialog').showModal();$('clearPhrase').focus()};
+$('closeClear').onclick=()=>$('clearDialog').close();
 $('clearPhrase').oninput=()=>{$('confirmClear').disabled=$('clearPhrase').value.trim()!=='清空'};
 $('cancelClear').onclick=()=>$('clearDialog').close();
 $('confirmClear').onclick=async()=>{
@@ -349,23 +537,29 @@ $('confirmClear').onclick=async()=>{
 function statsData(){const qs=questions(),s=session(),g=qs.filter(scored);let points=0,good=0,bad=0,part=0,graded=0;
  for(const q of g){const r=s.results[q.id];if(r){graded++;points+=r.points;if(s.revealed[q.id])continue;if(r.ok)good++;else if(r.parts.some(Boolean))part++;else bad++}}
  return {total:round(g.reduce((n,q)=>n+score(q),0)),points:round(points),done:g.filter(answered).length,count:g.length,good,bad,part,graded}}
-function renderStats(){if(!paper())return;const d=statsData(),s=session(),box=$('stats');box.replaceChildren();
- const show=state.instant||s.settled;const items=[['当前得分',show?d.points+' / '+d.total:'待结算 / '+d.total],['已作答',d.done+' / '+d.count],['正确 / 部分 / 错误',show?d.good+' / '+d.part+' / '+d.bad:'待结算'],['练习轮次','第 '+s.round+' 轮']];
- for(const [k,v] of items){const n=el('div','stat');n.append(el('span','muted',k),el('strong','',v));box.append(n)}
+function renderStats(){if(!paper())return;const d=statsData(),s=session(),box=$('stats');
+ const items=[['当前得分',d.points+' / '+d.total],['已作答',d.done+' / '+d.count],['正确 / 部分 / 错误',d.good+' / '+d.part+' / '+d.bad],['练习轮次','第 '+s.round+' 轮']];
+ if(box.children.length!==items.length){box.replaceChildren();for(const [k,v] of items){const n=el('div','stat');n.append(el('span','muted',k),el('strong','',v));box.append(n)}}
+ else items.forEach(([,v],i)=>{box.children[i].querySelector('strong').textContent=v});
+ box.title='得分和对错统计仅包含已判题目，未结算的作答计入已作答。';
  const p=paper();$('saveStatus').title='原卷标注总分 '+(p.declaredTotal??p.total??'未知')+'；可判分满分 '+d.total;
 }
 function filtered(q){if(quickView)return true;switch($('filter').value){case 'unanswered':return scored(q)&&!answered(q);case 'wrong':return ['bad','part'].includes(status(q));case 'book':return inBook(q);case 'view':return status(q)==='view';case 'pending':return status(q)==='draft';default:return true}}
 function revealMobileNav(){
- if(!mobileLayout.matches)return;
  const box=$('nav'),active=box.querySelector('.num.current');if(!active)return;
  const b=box.getBoundingClientRect(),a=active.getBoundingClientRect();
- if(a.left<b.left)box.scrollLeft+=a.left-b.left-3;
- else if(a.right>b.right)box.scrollLeft+=a.right-b.right+3
+ if(mobileLayout.matches){
+  if(a.left<b.left)box.scrollLeft+=a.left-b.left-3;
+  else if(a.right>b.right)box.scrollLeft+=a.right-b.right+3
+ }else{
+  if(a.top<b.top)box.scrollTop+=a.top-b.top-3;
+  else if(a.bottom>b.bottom)box.scrollTop+=a.bottom-b.bottom+3
+ }
 }
 function renderNav(){const p=paper();$('wrongBook').textContent='错题库'+(Object.values(state.wrongBook||{}).filter(e=>['choice','multiple','judge','blank'].includes(e.type)).length?' · '+Object.values(state.wrongBook).filter(e=>['choice','multiple','judge','blank'].includes(e.type)).length:'');if(!p)return;const box=$('nav'),left=box.scrollLeft;box.replaceChildren();let i=0;
  for(const sec of p.sections){const wrap=el('div','section'),grid=el('div','grid');wrap.append(el('h3','',sec.name));for(const q of sec.questions){const idx=i++;if(!filtered(q))continue;const b=button(q.no,()=>go(idx),'num '+status(q)+(idx===(quickView?quickCursor:session().cursor)?' current':''));b.dataset.qi=idx;b.title=labels[q.type]+' '+q.no+' · '+({good:'正确',bad:'错误',part:'部分正确',draft:'待判',view:'已查看',display:'仅展示',plain:'未作答'}[status(q)]||'展示');grid.append(b)}if(grid.children.length){wrap.append(grid);box.append(wrap)}}
  if(!box.children.length)box.append(el('p','muted','没有符合筛选条件的题目。'));
- if(mobileLayout.matches){box.scrollLeft=left;requestAnimationFrame(revealMobileNav)}
+ if(mobileLayout.matches)box.scrollLeft=left;requestAnimationFrame(revealMobileNav)
 }
 function neighbor(direction){const qs=questions();for(let i=session().cursor+direction;i>=0&&i<qs.length;i+=direction)if(filtered(qs[i]))return i;return -1}
 function markQuickNav(){for(const b of $('nav').querySelectorAll('.num'))b.classList.toggle('current',Number(b.dataset.qi)===quickCursor);revealMobileNav()}
@@ -388,38 +582,49 @@ $('resizeNav').onpointerdown=e=>{if(e.button!==0)return;draggingNav=true;e.curre
 $('resizeNav').onpointermove=e=>{if(!draggingNav)return;const r=document.querySelector('.layout').getBoundingClientRect();if(r.width)state.navWidth=applyNavWidth((e.clientX-r.left)/r.width*100)};
 function finishResize(){if(!draggingNav)return;draggingNav=false;$('resizeNav').classList.remove('dragging');save()}
 $('resizeNav').onpointerup=finishResize;$('resizeNav').onpointercancel=finishResize;$('resizeNav').onlostpointercapture=finishResize;
+$('resizeNav').ondblclick=()=>{delete state.navWidth;applyNavWidth(20);save()};
 $('resizeNav').onkeydown=e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();e.stopPropagation();const {min,max}=navWidthLimits(),current=Number($('resizeNav').getAttribute('aria-valuenow'))||20;state.navWidth=applyNavWidth(e.key==='Home'?min:e.key==='End'?max:current+(e.key==='ArrowLeft'?-2:2));save()};
 window.addEventListener('resize',()=>{if(paper())applyNavWidth(state.navWidth||20)});
-function applyNavHeight(value){
- const slot=document.querySelector('.nav-slot'),handle=$('resizeNavHeight');
- if(!value){slot.style.removeProperty('--nav-height');slot.classList.remove('custom-height');handle.removeAttribute('aria-valuenow');return}
- const h=Math.max(110,Math.min(2000,Number(value)||110));slot.style.setProperty('--nav-height',h+'px');slot.classList.add('custom-height');handle.setAttribute('aria-valuenow',String(Math.round(h)));handle.setAttribute('aria-valuetext',Math.round(h)+' 像素')
-}
-let navHeightDrag=null,navAvailableHeight=400;
-$('resizeNavHeight').onpointerdown=e=>{
- if(e.button!==0)return;const panel=document.querySelector('.nav-box>.panel');
- navHeightDrag={y:e.clientY,height:panel.getBoundingClientRect().height};
- e.currentTarget.setPointerCapture(e.pointerId);e.currentTarget.classList.add('dragging');e.preventDefault()
-};
-function maxNavHeight(){
- return Math.max(110,Math.min(2000,navAvailableHeight))
-}
-$('resizeNavHeight').onpointermove=e=>{
- if(!navHeightDrag)return;state.navHeight=Math.max(110,Math.min(maxNavHeight(),navHeightDrag.height+e.clientY-navHeightDrag.y));applyNavHeight(state.navHeight)
-};
-function finishNavHeight(){if(!navHeightDrag)return;navHeightDrag=null;$('resizeNavHeight').classList.remove('dragging');save()}
-$('resizeNavHeight').onpointerup=finishNavHeight;$('resizeNavHeight').onpointercancel=finishNavHeight;$('resizeNavHeight').onlostpointercapture=finishNavHeight;
-$('resizeNavHeight').ondblclick=()=>{delete state.navHeight;applyNavHeight(null);save()};
-$('resizeNavHeight').onkeydown=e=>{
- if(!['ArrowUp','ArrowDown','Home','End'].includes(e.key))return;e.preventDefault();e.stopPropagation();
- const current=document.querySelector('.nav-box>.panel').getBoundingClientRect().height;
- state.navHeight=Math.max(110,Math.min(maxNavHeight(),e.key==='Home'?110:e.key==='End'?maxNavHeight():current+(e.key==='ArrowUp'?-20:20)));applyNavHeight(state.navHeight);save()
-};
 function addInline(parent,text,q,code){const re=code?/\[\[(?:F)?(\d+)\]\]/g:/【(\d+)】/g;let last=0,m;while((m=re.exec(text))){parent.append(document.createTextNode(text.slice(last,m.index)));const i=Number(m[1])-1;if(i>=0&&i<q.blanks.length)parent.append(makeInput(q,i,true));else parent.append(document.createTextNode(m[0]));last=re.lastIndex}parent.append(document.createTextNode(text.slice(last)))}
-function makeInput(q,i,inline){const input=el('input','answer-input'+(inline?' inline-input':''));input.type='text';input.autocomplete='off';input.spellcheck=false;input.value=answer(q)[i]??'';input.setAttribute('aria-label','第 '+(i+1)+' 空');input.placeholder=inline?'第'+(i+1)+'空':'输入答案';
- input.oninput=()=>{const a=[...answer(q)];a[i]=input.value;updateAnswer(q,a)};input.onchange=()=>commit(q);input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();if(state.instant)checkQuestion(q)}};return input}
+function makeInput(q,i,inline){const input=el('input','answer-input'+(inline?' inline-input':''));input.type='text';input.dataset.blankIndex=i;input.autocomplete='off';input.spellcheck=false;input.value=answer(q)[i]??'';input.setAttribute('aria-label','第 '+(i+1)+' 空');input.placeholder=inline?'第'+(i+1)+'空':'输入答案';
+ input.oninput=()=>{const a=[...answer(q)];a[i]=input.value;updateAnswer(q,a)};input.onchange=()=>commit(q);
+ input.onkeydown=e=>{
+  if(e.key!=='Enter'||e.isComposing||e.keyCode===229)return;
+  e.preventDefault();e.stopPropagation();
+  const inputs=[...$('questionCard').querySelectorAll('.answer-input[data-blank-index]')];
+  const next=inputs.filter(n=>Number(n.dataset.blankIndex)>i).sort((a,b)=>Number(a.dataset.blankIndex)-Number(b.dataset.blankIndex))[0];
+  if(next){next.focus();next.select();return}
+  if(state.instant)checkQuestion(q);
+  else if(!answered(q))notice('请先作答，再提交答案。');
+  else{commit(q);notice('答案已保存，统一结算时判题。')}
+ };
+ return input}
 function answerText(q){if(isBlank(q))return q.blanks.map((b,i)=>(i+1)+'：'+b.ans.join(' / ')).join('\n');if(q.type==='judge')return q.answer==='Y'?'正确':'错误';if(q.type==='multiple')return q.answer.map(k=>{const o=q.options.find(o=>o.key===k);return k+(o?' · '+o.text:'')}).join('\n');if(q.type==='choice'){const o=q.options.find(o=>o.key===q.answer);return q.answer+(o?' · '+o.text:'')}return q.ref||'暂无参考答案'}
-function feedback(q,reveal=false){let f=$('feedback');if(f)f.remove();f=el('div','feedback');f.id='feedback';const r=session().results[q.id];f.append(el('h3','',reveal?'参考答案':r?(r.locked?'已提前查看，本轮 0 分':(r.ok?'正确':r.parts.some(Boolean)?'部分正确':'错误')+' · '+r.points+' / '+score(q)+' 分'):'参考答案'));
+function codeBlock(text){
+ const box=el('div','code-block'),lines=String(text??'').split('\n');
+ const nums=el('pre','line-nums',lines.map((_,i)=>i+1).join('\n'));nums.setAttribute('aria-hidden','true');
+ box.append(nums,el('pre','',text??''));return box
+}
+function paintAnswerMarks(q,r,reveal=false){
+ if(!r&&!reveal)return;
+ const box=$('questionCard');clearAnswerMarks();
+ if(['choice','multiple','judge'].includes(q.type)){
+  const correct=new Set(q.type==='multiple'?q.answer:[q.answer]),a=answer(q),selected=new Set(Array.isArray(a)?a:[a]);
+  for(const option of box.querySelectorAll('.option[data-option-key]')){
+   const key=option.dataset.optionKey,good=correct.has(key),wrong=selected.has(key)&&!good;
+   if(!good&&!wrong)continue;
+   option.classList.add(good?'mark-correct':'mark-wrong');
+  }
+ }else if(q.type==='blank'&&r){
+  for(const input of box.querySelectorAll('.answer-input[data-blank-index]')){
+   const ok=r.parts[Number(input.dataset.blankIndex)];input.classList.add(ok?'mark-correct':'mark-wrong');
+   input.setAttribute('aria-invalid',String(!ok))
+  }
+ }
+}
+function feedback(q,reveal=false){let f=$('feedback');if(f)f.remove();const r=session().results[q.id];paintAnswerMarks(q,r,reveal);f=el('div','feedback');f.id='feedback';
+ if(r&&!reveal&&!r.locked)f.classList.add(r.ok?'feedback-good':r.parts.some(Boolean)?'feedback-part':'feedback-bad');
+ f.append(el('h3','',reveal?'参考答案':r?(r.locked?'已提前查看，本轮 0 分':(r.ok?'正确':r.parts.some(Boolean)?'部分正确':'错误')+' · '+r.points+' / '+score(q)+' 分'):'参考答案'));
  if(r&&isBlank(q)&&!reveal)f.append(el('p','',r.parts.map((ok,i)=>'第 '+(i+1)+' 空 '+(ok?'✓':'✗')).join('　')));
  f.append(el('p','', '参考答案\n'+answerText(q)));if(q.explain){if(q.explainFormat==='markdown'){f.append(el('p','','解析'),markdown(q.explain))}else f.append(el('p','', '解析\n'+q.explain))}$('questionCard').querySelector('.foot').before(f)}
 function checkQuestion(q){cancelAdvance();if(!scored(q))return;if(!answered(q)){notice('请先作答，再检查答案。');return}notice('');const r=grade(q);save();renderNav();renderStats();feedback(q);
@@ -438,7 +643,7 @@ function renderQuickView(){
    const head=el('div','question-head');head.append(el('h3','',labels[q.type]+' · 第 '+q.no+' 题'),el('span','badge',scored(q)?score(q)+' 分':'仅展示'));item.append(head);
    if(['codefill','fix','prog'].includes(q.type)){
     item.append(el('div','question',q.topic||''));
-    const code=el('pre','code');code.textContent=(q.code||'').replace(/\[\[(?:F)?(\d+)\]\]/g,(_,n)=>'（'+n+'）______');item.append(code);
+    item.append(codeBlock((q.code||'').replace(/\[\[(?:F)?(\d+)\]\]/g,(_,n)=>'（'+n+'）______')));
    }else{
     item.append(stemView(q));
     if(q.type==='choice'||q.type==='multiple')for(const o of q.options)item.append(el('div','option',o.key+'. '+o.text));
@@ -456,48 +661,61 @@ function renderQuestion(){if(quickView){renderQuickView();return}const box=$('qu
  if(q.type==='choice'||q.type==='judge'){
   box.append(stemView(q));
   const opts=q.type==='judge'?[{key:'Y',text:'正确'},{key:'N',text:'错误'}]:q.options;
-  for(const o of opts){const l=el('label','option'),inp=el('input');inp.type='radio';inp.name='choice';inp.checked=answer(q)===o.key;inp.onchange=()=>{updateAnswer(q,o.key);commit(q);if(state.instant)checkQuestion(q);else renderQuestion()};l.append(inp,el('span','',q.type==='choice'?o.key+'. '+o.text:o.text));box.append(l)}
+  for(const o of opts){const l=el('label','option'),inp=el('input');l.dataset.optionKey=o.key;inp.type='radio';inp.name='choice';inp.checked=answer(q)===o.key;inp.onchange=()=>{updateAnswer(q,o.key);commit(q);if(state.instant)checkQuestion(q);else renderQuestion()};l.append(inp,el('span','',q.type==='choice'?o.key+'. '+o.text:o.text));box.append(l)}
  }else if(q.type==='multiple'){
   box.append(stemView(q),el('p','muted','可选择多个选项，完成后检查答案或统一结算。'));
   for(const o of q.options){
-   const l=el('label','option'),inp=el('input');inp.type='checkbox';inp.checked=answer(q).includes(o.key);
+   const l=el('label','option'),inp=el('input');l.dataset.optionKey=o.key;inp.type='checkbox';inp.checked=answer(q).includes(o.key);
    inp.onchange=()=>{const chosen=new Set(answer(q));if(inp.checked)chosen.add(o.key);else chosen.delete(o.key);updateAnswer(q,q.options.filter(x=>chosen.has(x.key)).map(x=>x.key));commit(q)};
    l.append(inp,el('span','',o.key+'. '+o.text));box.append(l)
   }
  }else if(q.type==='blank'){const body=el('div','question');if(q.format==='markdown'){const md=markdown(q.stem);const walker=document.createTreeWalker(md,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);for(const n of nodes){const frag=document.createDocumentFragment();addInline(frag,n.textContent,q,false);n.replaceWith(frag)}body.append(md)}else addInline(body,q.stem,q,false);box.append(body);if(!/【\d+】/.test(q.stem))q.blanks.forEach((_,i)=>{const f=el('div','field');f.append(el('label','','第 '+(i+1)+' 空'),makeInput(q,i,false));box.append(f)})}
  else if(['codefill','fix','prog'].includes(q.type)){
-  box.append(el('div','question',q.topic||''));const pre=el('pre','code');
-  pre.textContent=q.type==='prog'?(q.code||''):(q.code||'').replace(/\[\[(?:F)?(\d+)\]\]/g,(_,i)=>'（'+i+'）______');box.append(pre);
+  box.append(el('div','question',q.topic||''));
+  box.append(codeBlock(q.type==='prog'?(q.code||''):(q.code||'').replace(/\[\[(?:F)?(\d+)\]\]/g,(_,i)=>'（'+i+'）______')));
   box.append(el('p','muted','本题仅展示，可查看参考答案，不计分。'))
  }
  
- const actions=el('div','actions');if(scored(q)){if(state.instant)actions.append(button('检查答案',()=>checkQuestion(q),'primary'));actions.append(button('清除本题答案',()=>{const s=session();delete s.answers[q.id];delete s.results[q.id];s.settled=false;event('清除答案',q);save();render()}))}
+ const actions=el('div','actions');if(scored(q)){if(state.instant)actions.append(button('检查答案',()=>checkQuestion(q)));actions.append(button('清除本题答案',()=>{const s=session();delete s.answers[q.id];delete s.results[q.id];s.settled=false;event('清除答案',q);save();render()}))}
  actions.append(button('查看答案 / 解析',()=>reveal(q)));box.append(actions);
  const foot=el('div','foot'),before=neighbor(-1),after=neighbor(1);const prev=button('← 上一题',()=>go(before));prev.disabled=before<0;const next=button('下一题 →',()=>go(after));next.disabled=after<0;foot.append(prev,el('span','muted',q.type==='blank'?'填写后检查答案':'使用 ← → 换题'),next);box.append(foot);
  if(scored(q)&&session().results[q.id]&&(state.instant||session().settled))feedback(q);
+ if(q.type==='blank')requestAnimationFrame(()=>{
+  const first=[...box.querySelectorAll('.answer-input[data-blank-index]')].sort((a,b)=>Number(a.dataset.blankIndex)-Number(b.dataset.blankIndex))[0];
+  if(first?.isConnected&&current()?.id===q.id){first.focus({preventScroll:true});first.select()}
+ });
 }
 function renderWelcome(){
  const list=$('welcomeList');list.replaceChildren();
  const papers=state.papers.slice().sort((a,b)=>Number(b.id===state.lastActive)-Number(a.id===state.lastActive));
- for(const p of papers){const s=state.sessions[p.id],label=p.name+(s?' · 第 '+s.round+' 轮':' · 开始练习');list.append(button(label,()=>enterPaper(p.id)))}
+ for(const p of papers){
+  const s=state.sessions[p.id],qs=p.sections.flatMap(x=>x.questions),graded=qs.filter(scored);
+  const done=graded.filter(q=>{const a=s?.answers?.[q.id];return Array.isArray(a)?a.some(v=>String(v).trim()!==''):a!==undefined&&String(a).trim()!==''}).length;
+  const total=round(graded.reduce((n,q)=>n+score(q),0)),points=round(graded.reduce((n,q)=>n+(s?.results?.[q.id]?.points||0),0));
+  const tile=button('',()=>enterPaper(p.id),'paper-tile');
+  tile.append(el('span','tile-title',p.name),el('span','tile-meta',qs.length+' 题 · 可判分 '+total+' 分'),
+   el('span','tile-meta',(s?'第 '+s.round+' 轮':'尚未开始')+' · 已作答 '+done+' / '+graded.length+' · '+points+' 分'));
+  const track=el('span','tile-track'),bar=el('i');bar.style.width=(graded.length?done/graded.length*100:0)+'%';track.append(bar);tile.append(track);list.append(tile)
+ }
 }
 function render(){
- const p=paper();$('empty').hidden=!!p;$('workspace').hidden=!p;const select=$('paper');select.replaceChildren();
+ const p=paper();document.body.classList.toggle('practicing',!!p);$('empty').hidden=!!p;$('workspace').hidden=!p;const select=$('paper');select.replaceChildren();
+ select.title=p?.name||'选择练习卷';
  if(!p){const o=el('option','','选择练习卷');o.value='';o.disabled=true;o.selected=true;select.append(o)}
- for(const x of state.papers){const o=el('option','',x.name);o.value=x.id;o.selected=x.id===state.active;select.append(o)}
+ for(const x of state.papers){const o=el('option','',x.name);o.value=x.id;o.title=x.name;o.selected=x.id===state.active;select.append(o)}
  select.disabled=!state.papers.length;$('instant').setAttribute('aria-pressed',String(!quickView&&state.instant));$('deferred').setAttribute('aria-pressed',String(!quickView&&!state.instant));$('quick').setAttribute('aria-pressed',String(quickView));
  $('instant').disabled=$('deferred').disabled=$('quick').disabled=!p;$('filter').disabled=quickView;$('settle').hidden=quickView||state.instant||!p;$('settle').disabled=!p;$('newRound').disabled=!p||quickView;$('exitPractice').disabled=!p;
- applyNavWidth(state.navWidth||20);applyNavHeight(state.navHeight);
+ applyNavWidth(state.navWidth||20);
  if(p){const s=session();s.cursor=Math.max(0,Math.min(s.cursor||0,questions().length-1));renderStats();renderNav();renderQuestion()}else renderWelcome()
 }
 $('paper').onchange=()=>enterPaper($('paper').value);
-$('exitPractice').onclick=()=>{cancelAdvance();if(!paper())return;quickView=false;closeMobileTools();state.lastActive=state.active;state.active='';state.welcome=true;closeDrawer();save();render();notice('已退出练习，进度已保留。')};
+function scrollWelcomeTop(){requestAnimationFrame(()=>window.scrollTo({top:0,behavior:'instant'}))}
+$('exitPractice').onclick=()=>{cancelAdvance();if(!paper())return;quickView=false;closeMobileTools();state.lastActive=state.active;state.active='';state.welcome=true;closeDrawer();save();render();scrollWelcomeTop();notice('已退出练习，进度已保留。')};
 $('filter').onchange=()=>{cancelAdvance();renderNav();if(paper())renderQuestion()};
 function setMode(instant){cancelAdvance();const leaving=quickView;if(leaving){session().cursor=quickCursor;quickView=false}state.instant=instant;save();render();if(leaving)$('questionCard').scrollIntoView({block:'start'})}
 function setQuickView(){
  if(!paper()||quickView)return;cancelAdvance();
  const s=session(),unseen=questions().filter(q=>scored(q)&&!s.results[q.id]&&!s.gradedBefore?.[q.id]&&!s.revealed[q.id]);
- if(unseen.length&&!confirm('速览将展开全卷答案和解析。尚未判题的 '+unseen.length+' 道题本轮将计 0 分。是否进入？'))return;
  for(const q of unseen)s.revealed[q.id]=true;
  quickCursor=s.cursor||0;quickView=true;$('filter').value='all';closeMobileTools();
  event('进入速览',null,{revealedCount:unseen.length});save();render();
@@ -697,10 +915,19 @@ function eventCard(e){
 function openHistory(){
  cancelAdvance();const body=el('div'),tools=el('div','drawer-tools'),scope=el('select'),kind=el('select'),list=el('div');
  for(const [v,t] of [['current','当前练习卷'],['all','全部练习卷']]){const o=el('option','',t);o.value=v;scope.append(o)}
+ if(!state.active)scope.value='all';
  for(const [v,t] of [['all','全部记录'],['grades','判题与结算'],['rounds','轮次记录']]){const o=el('option','',t);o.value=v;kind.append(o)}
  tools.append(scope,kind);body.append(tools,list);
  let limit=60;
- function fill(){list.replaceChildren();const events=state.events.filter(e=>(scope.value==='all'||!state.active||e.paper===state.active)&&(kind.value==='all'||(kind.value==='grades'?['判题','统一结算'].includes(e.kind):['结束本轮','开始新一轮','题库更新'].includes(e.kind)))).slice().reverse();
+ function fill(){list.replaceChildren();
+  const recentGrades=new Map(),unique=[];
+  for(const e of state.events.slice().reverse()){
+   const key=JSON.stringify([e.paper,e.round,e.question,e.answer]),time=Date.parse(e.time);
+   if(e.kind==='判题')recentGrades.set(key,time);
+   if(e.kind==='作答'&&recentGrades.has(key)&&recentGrades.get(key)-time>=0&&recentGrades.get(key)-time<10000)continue;
+   unique.push(e);
+  }
+  const events=unique.filter(e=>(scope.value==='all'||e.paper===state.active)&&(kind.value==='all'||(kind.value==='grades'?['判题','统一结算'].includes(e.kind):['结束本轮','开始新一轮','题库更新'].includes(e.kind))));
   list.append(el('p','muted','共 '+events.length+' 条记录'));
   let group='';for(const e of events.slice(0,limit)){const g=e.paper+' · 第 '+e.round+' 轮';if(g!==group){group=g;const p=state.papers.find(p=>p.id===e.paper);list.append(el('h3','drawer-group',(p?.name||e.paper)+' · 第 '+e.round+' 轮'))}list.append(eventCard(e))}
   if(events.length>limit)list.append(button('加载更多',()=>{limit+=60;fill()}));
@@ -715,9 +942,9 @@ function deletePaper(id){
  for(const [key,entry] of Object.entries(state.wrongBook||{}))if(entry.paper===id)delete state.wrongBook[key];
  state.ignoredPapers=(state.ignoredPapers||[]).filter(x=>x.id!==id);state.ignoredPapers.push({id,name:p.name});
  hostedUpdates=hostedUpdates.filter(x=>x.id!==id);$('updateBanks').hidden=!hostedUpdates.length;
- if(state.active===id){quickView=false;state.active='';state.welcome=true}
+ const leaving=state.active===id;if(leaving){quickView=false;state.active='';state.welcome=true}
  if(state.lastActive===id)state.lastActive=state.active||state.papers[0]?.id||'';
- save();render();notice('已删除题单：'+p.name);
+ save();render();if(leaving)scrollWelcomeTop();notice('已删除题单：'+p.name);
 }
 function openPaperManager(){
  cancelAdvance();const body=el('div'),list=el('div');body.append(el('p','muted','单独删除题单会同时删除该卷的作答、历史和错题记录。在线题单删除后不会自动重新载入。'),list);
@@ -784,7 +1011,7 @@ function openWrongBook(){
 $('wrongBook').onclick=()=>{closeMobileTools();openWrongBook()};
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&!$('dialog').hidden){closeDrawer();return}
- if(e.target===$('resizeNav')||e.target===$('resizeNavHeight')||document.querySelector('dialog[open]'))return;
+ if(e.target===$('resizeNav')||document.querySelector('dialog[open]'))return;
  if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||(!$('dialog').hidden&&$('dialog').contains(e.target))||!paper()||quickView||!current()||current().type==='blank')return;
  if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
  const target=e.target,tag=target?.tagName;
@@ -823,12 +1050,11 @@ function markdown(text){const out=el('div','md'),lines=String(text||'').split('\
 }
 function updateWorkspaceMeasurements(){
  const root=document.documentElement,header=document.querySelector('header'),footer=document.querySelector('.site-footer'),shell=document.querySelector('.shell'),stats=$('stats');
- const headerHeight=header.getBoundingClientRect().height,footerHeight=footer.getBoundingClientRect().height;
- const shellStyle=getComputedStyle(shell),statsStyle=getComputedStyle(stats);
- const padding=parseFloat(shellStyle.paddingTop)+parseFloat(shellStyle.paddingBottom);
+ const headerHeight=header.getBoundingClientRect().height,statsStyle=getComputedStyle(stats),shellStyle=getComputedStyle(shell);
  const statsHeight=stats.getBoundingClientRect().height+(parseFloat(statsStyle.marginTop)||0)+(parseFloat(statsStyle.marginBottom)||0);
- navAvailableHeight=Math.max(110,Math.floor(window.innerHeight-headerHeight-footerHeight-padding-statsHeight-14));
- root.style.setProperty('--header-height',headerHeight+'px');root.style.setProperty('--stats-height',statsHeight+'px');root.style.setProperty('--nav-available-height',navAvailableHeight+'px');
+ root.style.setProperty('--header-height',headerHeight+'px');root.style.setProperty('--stats-height',statsHeight+'px');
+ root.style.setProperty('--footer-height',footer.getBoundingClientRect().height+'px');
+ root.style.setProperty('--shell-padding-y',((parseFloat(shellStyle.paddingTop)||0)+(parseFloat(shellStyle.paddingBottom)||0))+'px');
  root.style.setProperty('--mobile-nav-height',document.querySelector('.nav-slot').getBoundingClientRect().height+'px')
 }
 const workspaceObserver=new ResizeObserver(updateWorkspaceMeasurements);
@@ -844,6 +1070,5 @@ openDatabase().finally(()=>{
  syncHostedBanks();
 });
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9b0a470a934e489eb3266efab80b8d68"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
