@@ -680,9 +680,9 @@ function renderQuestion(){if(quickView){renderQuickView();return}const box=$('qu
  actions.append(button('查看答案 / 解析',()=>reveal(q)));box.append(actions);
  const foot=el('div','foot'),before=neighbor(-1),after=neighbor(1);const prev=button('← 上一题',()=>go(before));prev.disabled=before<0;const next=button('下一题 →',()=>go(after));next.disabled=after<0;foot.append(prev,el('span','muted',q.type==='blank'?'填写后检查答案':'使用 ← → 换题'),next);box.append(foot);
  if(scored(q)&&session().results[q.id]&&(state.instant||session().settled))feedback(q);
- if(q.type==='blank')requestAnimationFrame(()=>{
+ if(q.type==='blank'&&!answered(q))requestAnimationFrame(()=>{
   const first=[...box.querySelectorAll('.answer-input[data-blank-index]')].sort((a,b)=>Number(a.dataset.blankIndex)-Number(b.dataset.blankIndex))[0];
-  if(first?.isConnected&&current()?.id===q.id){first.focus({preventScroll:true});first.select()}
+  if(first?.isConnected&&current()?.id===q.id&&!answered(q)){first.focus({preventScroll:true});first.select()}
  });
 }
 function renderWelcome(){
